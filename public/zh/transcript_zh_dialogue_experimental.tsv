@@ -40256,10 +40256,10 @@ You should go and see my sons in the village. I think they have something for yo
 Hello, Bwana! We three have finally returned to the village!	你好，先生！我们三个终于回到村子了！	dialogue	Tai Bwo Wannai Trio	Tiadeche
 So I see.	我看到了。	dialogue	Tai Bwo Wannai Trio	Player
 I wish to reward you in return for helping me.	我想报答你帮助我的恩情。	dialogue	Tai Bwo Wannai Trio	Tiadeche
-I have been attempting to cook the Karambwan. As we all know, they are poisonous if not cooked properly.	我一直在尝试烹饪卡拉姆瓦鱼。众所周知，如果烹饪不当，它们是有毒的。	dialogue	Tai Bwo Wannai Trio	Tiadeche
+I have been attempting to cook the Karambwan. As we all know, they are poisonous if not cooked properly.	我一直在尝试烹饪卡拉姆班鱼。众所周知，如果烹饪不当，它们是有毒的。	dialogue	Tai Bwo Wannai Trio	Tiadeche
 Yes. It's how I, or rather Tamayu, killed the Shaikahan.	是的。我就是用这个，或者说塔马尤用这个，杀死了沙伊卡汉狮。	dialogue	Tai Bwo Wannai Trio	Player
 Indeed. I have determined precisely how long to cook them for so that they are edible.	确实。我已经精确确定了烹饪它们所需的时间，这样它们就可以食用了。	dialogue	Tai Bwo Wannai Trio	Tiadeche
-Thanks to you, Lubufu's Karambwan monopoly is over. If you ever need some, then come to me and not the store in Brimhaven.	多亏了你，卢布夫的卡拉姆瓦鱼垄断结束了。如果你需要的话，来找我，而不是去布尔哈文镇的商店。	dialogue	Tai Bwo Wannai Trio	Tiadeche
+Thanks to you, Lubufu's Karambwan monopoly is over. If you ever need some, then come to me and not the store in Brimhaven.	多亏了你，卢布夫的卡拉姆班鱼垄断结束了。如果你需要的话，来找我，而不是去布尔哈文镇的商店。	dialogue	Tai Bwo Wannai Trio	Tiadeche
 Braaar! Your meals are truly excellent, Bwana ...	布拉尔！你的饭菜真是棒极了，先生……	dialogue	Tai Bwo Wannai Trio	Tinsay
 ... but there are some areas which could use some ... improvement.	……但有些地方还可以……改进一下。	dialogue	Tai Bwo Wannai Trio	Tinsay
 Let me show you.	让我给你看看。	dialogue	Tai Bwo Wannai Trio	Tinsay
@@ -43090,7 +43090,7 @@ Why? Was the first batch not good enough?	为什么？第一批不够好？	dial
 Well no, I was just being greedy and wanted another batch for no good reason.	不，我只是贪心，没什么理由就想要一批。	dialogue	The Feud	Player
 Well if that's the case, no! I have better things to be doing than continuously brewing poisons for people who have no use for it.	如果是这样，那可不行！我还有其他事要做，不会一直给用不上毒药的人熬毒。	dialogue	The Feud	Ali the Hag
 I lost the first batch.	第一批我弄丢了。	dialogue	The Feud	Player
-What? How do you just lose a batch of the most potent poison in all of Gielinor? It's even more deadly than the jungle karambwan.	什么？你怎么能把整个吉莱诺最厉害的毒药弄丢？它比丛林卡拉姆万还致命。	dialogue	The Feud	Ali the Hag
+What? How do you just lose a batch of the most potent poison in all of Gielinor? It's even more deadly than the jungle karambwan.	什么？你怎么能把整个吉莱诺最厉害的毒药弄丢？它比丛林卡拉姆班还致命。	dialogue	The Feud	Ali the Hag
 It's a long and not very interesting story.	说来话长，而且没什么意思。	dialogue	The Feud	Player
 Well alright, I'll give you another batch this once.	好吧，这次我就再给你一批。	dialogue	The Feud	Ali the Hag
 Have you good reason to disturb me again?	你又有充足的理由来打扰我？	dialogue	The Feud	Ali the Hag
@@ -67945,7 +67945,7 @@ Don't taunt me because I will, once I find time to get around to it!	别激我�
 Now what do you want from the Old hag of Pollnivneach? To hex someone? Power, beauty, eternal youth or something else drab like that?	那么，你想从波尼尼镇的老巫婆这里要什么？诅咒某人？力量、美貌、永生，还是其他类似的乏味东西？	dialogue	Ali the Hag	Ali the Hag
 Well if that's the case, no! I have better things to be doing than continiously brewing poison for people who have no use for it.	如果是这样，免谈！我有更好的事要做，没空一直给用不上毒药的人调配毒药。	dialogue	Ali the Hag	Ali the Hag
 Well don't come back until you have it.	好吧，等你弄到了再回来。	dialogue	Ali the Hag	Ali the Hag
-What? How do you just lose a batch of the most potent poison in all Gielinor? It's even more deadly than the jungle karambwan.	什么？你怎么能弄丢一批整个吉莉诺尔最厉害的毒药？它比丛林的卡拉姆万还要致命。	dialogue	Ali the Hag	Ali the Hag
+What? How do you just lose a batch of the most potent poison in all Gielinor? It's even more deadly than the jungle karambwan.	什么？你怎么能弄丢一批整个吉莉诺尔最厉害的毒药？它比丛林的卡拉姆班还要致命。	dialogue	Ali the Hag	Ali the Hag
 Well ok, I'll give you another batch this time.	好吧，这次我再给你一批。	dialogue	Ali the Hag	Ali the Hag
 That's right, I have been keeping track of your progress. It was impressive.	没错，我一直在关注你的进展。令人印象深刻。	dialogue	Menaphite Leader	Menaphite Leader
 The bandits? A mere nuisance, insignificant in my overall plans.	那些强盗？不过是些小麻烦，在我的整体计划中微不足道。	dialogue	Menaphite Leader	Menaphite Leader
@@ -69225,7 +69225,7 @@ You've probably got it stored somewhere. Have another look for it.	你大概把�
 No worries mate.	没事，伙计。	dialogue	Thurgo	Thurgo
 That would be clever, yes.	那会很聪明，没错。	dialogue	Thurgo	Thurgo
 Just leave a depressed fish hunter alone...	就让一个沮丧的鱼猎人待着吧...	dialogue	Tiadeche	Tiadeche
-I'll never be able to catch a Karambwan...	我永远也抓不到卡拉布万鱼了……	dialogue	Tiadeche	Tiadeche
+I'll never be able to catch a Karambwan...	我永远也抓不到卡拉姆班鱼了……	dialogue	Tiadeche	Tiadeche
 Go away! Can't you see I'm concentrating?	走开！你没看到我在专心吗？	dialogue	Tiadeche	Tiadeche
 If you ever lose your armour, come back to me to reclaim it.	如果你的盔甲丢了，就回到我这里来取回。	dialogue	Toby	Toby
 There are no cheats in Old School RuneScape! Never visit websites promising otherwise!	Old School RuneScape 没有作弊方法！绝对不要访问声称有作弊的网站！	dialogue	Town crier	Town crier
@@ -85929,7 +85929,7 @@ Kaqemeex gives you a half full wine jug.	卡基米克斯给了你一个半满的
 Kaqemeex hands you another hood for your skillcape.	卡基米克斯递给你另一个技能斗篷兜帽。	dialogue	ptbr_import	ptbr
 Kaqemeex sent me. He and the druids are having trouble with their ritual. The altar isn't responding to their chants.	是卡基米克斯派我来的。他和德鲁伊们的仪式出了麻烦。祭坛对他们的吟唱没有反应。	dialogue	ptbr_import	ptbr
 Kaqemeex's business.	卡基米克斯的事。	dialogue	ptbr_import	ptbr
-Karambwan.	卡拉姆万。	dialogue	ptbr_import	ptbr
+Karambwan.	卡拉姆班。	dialogue	ptbr_import	ptbr
 Karamja Dungeon.	卡拉姆詹岛地牢。	dialogue	ptbr_import	ptbr
 Karamja Spirits Bar.	卡拉姆詹岛烈酒酒吧。	dialogue	ptbr_import	ptbr
 Kardia is busy talking to her cat.	卡迪亚正忙着跟她的猫说话。	dialogue	ptbr_import	ptbr
@@ -89910,7 +89910,7 @@ Talk about Caranock	谈谈卡拉诺克	dialogue	ptbr_import	ptbr
 Talk about Demon Slayer.	谈谈恶魔杀手。	dialogue	ptbr_import	ptbr
 Talk about Eve.	谈谈夏娃。	dialogue	ptbr_import	ptbr
 Talk about Halloween event.	谈谈万圣节活动。	dialogue	ptbr_import	ptbr
-Talk about Karambwan...	谈谈卡拉布万……	dialogue	ptbr_import	ptbr
+Talk about Karambwan...	谈谈卡拉姆班……	dialogue	ptbr_import	ptbr
 Talk about Kelda hop seeds.	谈谈凯尔达啤酒花种子。	dialogue	ptbr_import	ptbr
 Talk about Making Friends with My Arm.	谈谈与“我的手臂”交朋友。	dialogue	ptbr_import	ptbr
 Talk about Monkey Madness II.	谈谈疯狂的猴子 II。	dialogue	ptbr_import	ptbr
@@ -113945,7 +113945,7 @@ Start Crab Quest?	开始螃蟹任务？	dialogue	wiki_rescrape	wiki_rescrape
 An artifact of this power needs a test before we try it on our precious looty!	拥有这种力量的器物需要先测试一下，才能用在咱们珍贵的战利品上！	dialogue	wiki_rescrape	wiki_rescrape
 Neite! Nooo!	奈特！不——！	dialogue	wiki_rescrape	wiki_rescrape
 Hey there, little guy! Aww, look at you! You're so cute!	嘿，小家伙！哎呀，看看你！你真可爱！	dialogue	wiki_rescrape	wiki_rescrape
-Back again are we? Well, stand in front of your opponent and eat a shark and karambwan once you get hurt!	又回来了？好吧，站在对手面前，受伤后吃一条鲨鱼和一条卡兰姆万！	dialogue	wiki_rescrape	wiki_rescrape
+Back again are we? Well, stand in front of your opponent and eat a shark and karambwan once you get hurt!	又回来了？好吧，站在对手面前，受伤后吃一条鲨鱼和一条卡拉姆班！	dialogue	wiki_rescrape	wiki_rescrape
 I suppose I can, but I must admit, I thought the work would be more... scientific.	我想我可以，但我必须承认，我以为这工作会更……科学一些。	dialogue	wiki_rescrape	wiki_rescrape
 I obtained this half from the Black Arm Gang. I wonder if the Phoenix Gang might have the other half.	我从黑臂帮获得了这一半。不知道凤凰帮是否持有另一半。	dialogue	wiki_rescrape	wiki_rescrape
 You have met a glorious death in battle.	你在战斗中迎来了光荣的死亡。	dialogue	wiki_rescrape	wiki_rescrape
@@ -114338,7 +114338,7 @@ The arm cannot be rotated while the claw is down.	爪子放下时手臂无法旋
 You must have a lot of faith in your process.	你一定对自己的方法很有信心。	dialogue	wiki_rescrape	wiki_rescrape
 Sorry, but I'm trying to talk to [player name]. However, she appears to be ignoring me...	抱歉，我想和[player name]说话。但她似乎在无视我……	dialogue	wiki_rescrape	wiki_rescrape
 Lucien will use the Stone to do as the gods once did. He will upset the balance so drastically, that it may not recover. This cannot be allowed to happen.	卢西安会利用石头做神明曾经做过的事。他会如此剧烈地扰乱平衡，以至于可能无法恢复。这绝不能发生。	dialogue	wiki_rescrape	wiki_rescrape
-Some food can be eaten much faster than others. For example, karambwan. When your opponent hits you, eat a shark and then a karambwan quickly, in that order!	有些食物可以比其他食物吃得快得多。例如，卡兰姆万。当对手攻击你时，先吃一条鲨鱼，然后迅速吃一个卡兰姆万，就按这个顺序！	dialogue	wiki_rescrape	wiki_rescrape
+Some food can be eaten much faster than others. For example, karambwan. When your opponent hits you, eat a shark and then a karambwan quickly, in that order!	有些食物可以比其他食物吃得快得多。例如，卡拉姆班。当对手攻击你时，先吃一条鲨鱼，然后迅速吃一个卡拉姆班，就按这个顺序！	dialogue	wiki_rescrape	wiki_rescrape
 My mission must be successful!	我的任务必须成功！	dialogue	wiki_rescrape	wiki_rescrape
 Impressive, you may actually challenge me.	令人印象深刻，你或许真的能挑战我。	dialogue	wiki_rescrape	wiki_rescrape
 Every 100 years.	每100年。	dialogue	wiki_rescrape	wiki_rescrape
@@ -115667,7 +115667,7 @@ Enter.	进入。	dialogue	wiki_rescrape	wiki_rescrape
 Do you think you could help me find a mage?	你觉得你能帮我找个法师吗？	dialogue	wiki_rescrape	wiki_rescrape
 Guile? As in Sarius Guile? But she's Vanescula Drakan's servant... Curious... Was Vanescula herself nearby?	盖尔？是萨里乌斯.盖尔吗？但她是瓦内斯库拉.德雷坎的仆从……奇怪……瓦内斯库拉本人当时就在附近吗？	dialogue	wiki_rescrape	wiki_rescrape
 You're still hunting fire giants; you have 87 to go. Come back when you've finished your task.	你还在猎杀火焰巨人；你还剩87只。完成任务后再回来。	dialogue	wiki_rescrape	wiki_rescrape
-I wish to reward you for helping me. Thanks to you, Lubufu's Karambwan monopoly is over. If you ever need some, come to me, not the store in Brimhaven.	我想奖励你帮助了我。多亏了你，卢布富的卡拉姆詹鱼垄断结束了。如果你需要一些，就来找我，别去布尔哈文镇的商店。	dialogue	wiki_rescrape	wiki_rescrape
+I wish to reward you for helping me. Thanks to you, Lubufu's Karambwan monopoly is over. If you ever need some, come to me, not the store in Brimhaven.	我想奖励你帮助了我。多亏了你，卢布富的卡拉姆班鱼垄断结束了。如果你需要一些，就来找我，别去布尔哈文镇的商店。	dialogue	wiki_rescrape	wiki_rescrape
 Dive into the sea.	潜入海中。	dialogue	wiki_rescrape	wiki_rescrape
 Let's go to the rat pits in Ardougne. I think I fancy a fight!	我们去阿多尼城的鼠坑吧。我想打一架！	dialogue	wiki_rescrape	wiki_rescrape
 Paper.	纸。	dialogue	wiki_rescrape	wiki_rescrape
@@ -117262,7 +117262,7 @@ I'll pass on your compliments to the chef.	我会把你的赞美转达给厨师�
 Ah, but you don't have space for the book right now. Come back when you do!	啊，可你现在没有空间放这本书。等你腾出空间再来吧！	dialogue	wiki_rescrape	wiki_rescrape
 Well, you can say no of course, but I really do think just a few more bones would take these displays from being good, to being fantastic!	当然，你当然可以拒绝，但我真的觉得只要再多几根骨头，这些展示柜就能从不错变成绝妙！	dialogue	wiki_rescrape	wiki_rescrape
 Oh dear, you have taken so long that the cube has replicated.	天哪，你花了太长时间，立方体已经复制了。	dialogue	wiki_rescrape	wiki_rescrape
-This blasted Karambwan just falls off the spear! My life is becoming such a grind...	这条该死的卡拉姆万鱼就是会从长矛上掉下来！我的生活变得如此枯燥……	dialogue	wiki_rescrape	wiki_rescrape
+This blasted Karambwan just falls off the spear! My life is becoming such a grind...	这条该死的卡拉姆班鱼就是会从长矛上掉下来！我的生活变得如此枯燥……	dialogue	wiki_rescrape	wiki_rescrape
 Well, just grab a pot, add some vinegar, stick the bones in, then boil them on a fire or range. I get my vinegar from a Wine Merchant in Draynor called Fortunato.	嗯，拿个罐子，加点醋，把骨头放进去，然后在火或炉灶上煮沸。我的醋是从德雷诺一个叫福图纳托的酒商那里买的。	dialogue	wiki_rescrape	wiki_rescrape
 I think that water might achieve the opposite of what I want.	我觉得那水可能会产生与我所愿相反的效果。	dialogue	wiki_rescrape	wiki_rescrape
 Pheww! What a race.	呼！真是一场激烈的比赛。	dialogue	wiki_rescrape	wiki_rescrape
@@ -117342,7 +117342,7 @@ Ah, good, you're here. Now, my bed very much needs making, so...	啊，很好，
 I think it's time for you to get started! Why don't you head on through that door over there and speak to your first instructor?	我想你该开始行动了！你何不穿过那边那扇门，去和你的第一位导师谈谈？	dialogue	wiki_rescrape	wiki_rescrape
 No, and you never will like that! You're not even using a net!	不，而且你永远也抓不到！你连网都没用！	dialogue	wiki_rescrape	wiki_rescrape
 Well, I just wonder... what if we had even more bones!	嗯，我只是在想……要是我们有更多骨头会怎样！	dialogue	wiki_rescrape	wiki_rescrape
-Tinsay trains you in cooking technique. You learn how to cook Karambwan properly.	廷赛教你烹饪技巧。你学会了如何正确烹饪卡拉姆万。	dialogue	wiki_rescrape	wiki_rescrape
+Tinsay trains you in cooking technique. You learn how to cook Karambwan properly.	廷赛教你烹饪技巧。你学会了如何正确烹饪卡拉姆班。	dialogue	wiki_rescrape	wiki_rescrape
 That's me, young thingummywut. What brings you here?	就是我，小家伙。什么风把你吹来了？	dialogue	wiki_rescrape	wiki_rescrape
 The Church of Brassica you said this was from? I'll have to pop over and visit Dennis some time and ask more about it.	你说这是来自卷心菜教会？我改天得去拜访一下丹尼斯，多问问这件事。	dialogue	wiki_rescrape	wiki_rescrape
 Then why can't you stop it?	那你为什么阻止不了它？	dialogue	wiki_rescrape	wiki_rescrape
@@ -117688,7 +117688,7 @@ Come on, you're only a little gnome with little gnome legs how could you possibl
 Could you maybe... tell me what you were doing before this conversation?	你能不能……告诉我在这场对话之前你在做什么？	dialogue	wiki_rescrape	wiki_rescrape
 I was unaware that cabbages had their own god...	我不知道卷心菜还有自己的神……	dialogue	wiki_rescrape	wiki_rescrape
 Well you never know, now can I get back please?	谁知道呢，现在能让我回去吗？	dialogue	wiki_rescrape	wiki_rescrape
-... but as a cook, you clearly have much to learn! Now, I have been attempting to cook the Karambwan. As we all know, they are poisonous if not cooked properly.	……但作为一名厨师，你显然还有很多要学的！我一直在尝试烹饪卡拉姆万。众所周知，如果烹饪不当，它们是有毒的。	dialogue	wiki_rescrape	wiki_rescrape
+... but as a cook, you clearly have much to learn! Now, I have been attempting to cook the Karambwan. As we all know, they are poisonous if not cooked properly.	……但作为一名厨师，你显然还有很多要学的！我一直在尝试烹饪卡拉姆班。众所周知，如果烹饪不当，它们是有毒的。	dialogue	wiki_rescrape	wiki_rescrape
 Hello, Chase. Could you take this dog back, please?	你好，蔡斯。能请你把这只狗带回去吗？	dialogue	wiki_rescrape	wiki_rescrape
 Ah, that's never fun. I remember when I was dead once! Got proper good by a thingummywut. I decided it wasn't for me though. Very boring.	啊，那可从来不好玩。我记得我有一次也死了！被一个什么什么玩意儿给好好收拾了一顿。不过我决定那不适合我。太无聊了。	dialogue	wiki_rescrape	wiki_rescrape
 Rebuild me... Make me whole once more... The silence approaches... and we both have a part to play.	重建我……让我再次完整……寂静正在逼近……而我们都有各自的角色要扮演。	dialogue	wiki_rescrape	wiki_rescrape
