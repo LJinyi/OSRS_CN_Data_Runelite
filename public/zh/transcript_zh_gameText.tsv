@@ -3657,7 +3657,7 @@ You need to fill the still before using it.	使用前你需要先装满蒸馏器
 You have unlocked a new music track: @mes_hl_red@Natural	你已解锁新音乐曲目：@mes_hl_red@自然	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Faerie	你已解锁新音乐曲目：@mes_hl_red@妖精	gameText	wiki_rescrape	wiki_rescrape
 ~ You're a Beginner! ~	~ 你是个新手！ ~	gameText	wiki_rescrape	wiki_rescrape
-Eventually the chompy is cooked.	最终这只咀嚼鸟被烤熟了。	gameText	wiki_rescrape	wiki_rescrape
+Eventually the chompy is cooked.	最终这只食人鸟被烤熟了。	gameText	wiki_rescrape	wiki_rescrape
 You pick the lock on the trapdoor.	你撬开了活板门上的锁。	gameText	wiki_rescrape	wiki_rescrape
 Level 40 Mining: Gold	40级采矿：金子	gameText	wiki_rescrape	wiki_rescrape
 You squeeze through.	你挤了过去。	gameText	wiki_rescrape	wiki_rescrape
@@ -4117,7 +4117,7 @@ You have unlocked a new music track: @mes_hl_red@High Spirits	你已解锁新音
 You salvage all you can from the shipwreck before it is reclaimed by the sea.	在沉船被大海收回之前，你尽可能打捞了一切。	gameText	wiki_rescrape	wiki_rescrape
 You walk across the fixed bridge.	你走过已修复的桥。	gameText	wiki_rescrape	wiki_rescrape
 You've started a new quest: @q_mes@Haunted Mine	你开始了一个新任务：@q_mes@闹鬼矿场	gameText	wiki_rescrape	wiki_rescrape
-You need 1 x Any Artefact from Pyramid Plunder.	你需要1 x 来自金字塔掠夺物的任意文物。	gameText	wiki_rescrape	wiki_rescrape
+You need 1 x Any Artefact from Pyramid Plunder.	你需要1 x 来自金字塔掠夺的任意文物。	gameText	wiki_rescrape	wiki_rescrape
 You start concentrating the @mes_hl_pur@Alco-augmentator...	你开始浓缩@mes_hl_pur@酒精增效剂……	gameText	wiki_rescrape	wiki_rescrape
 New item added to your collection log: Brimhaven voucher	新物品已加入你的收藏日志：布尔哈文镇代金券	gameText	wiki_rescrape	wiki_rescrape
 You start homogenising the @mes_hl_pur@Liplack liquor...	你开始均质化@mes_hl_pur@利普拉克酒……	gameText	wiki_rescrape	wiki_rescrape
@@ -4340,7 +4340,7 @@ Irvig Senay: Corrupted are we now Viyeldi is slain..	伊尔维格.塞奈：维�
 You have unlocked a new music track: @mes_hl_red@The Part Where You Die	你已解锁新音乐曲目：@mes_hl_red@你死去的那一刻	gameText	wiki_rescrape	wiki_rescrape
 You must be using the Ancient spellbook to use this lectern.	你必须使用远古魔法书才能使用这个讲台。	gameText	wiki_rescrape	wiki_rescrape
 You have no items in your inventory that can be stored in the pouch.	你的物品栏里没有可以存入袋子的物品。	gameText	wiki_rescrape	wiki_rescrape
-Level 30 Cooking: Roasted chompy (members-only)	30级烹饪：烤咀嚼鸟（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
+Level 30 Cooking: Roasted chompy (members-only)	30级烹饪：烤食人鸟（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
 Your bow isn't powerful enough for those arrows.	你的弓威力不足以使用那些箭。	gameText	wiki_rescrape	wiki_rescrape
 This is a hops patch. The soil has not been treated. The patch has something growing in it.	这是啤酒花种植地。土壤尚未处理。种植地里种有东西。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Poles Apart	你已解锁新音乐曲目：@mes_hl_red@天差地别	gameText	wiki_rescrape	wiki_rescrape
@@ -5198,7 +5198,7 @@ Torag's legs have degraded slightly.	托拉格的腿已轻微磨损。	gameText	
 You have unlocked a new music track: @mes_hl_red@TzHaar!	你已解锁新音乐曲目：@mes_hl_red@特扎尔！	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_blu@Bees are very active on this bush and there are unpollinated flowers. You carefully apply your pollen with the help of your bee then extract some from the bush.	@mes_hl_blu@蜜蜂在这丛灌木上非常活跃，而且还有未授粉的花朵。你在蜜蜂的帮助下小心地涂抹花粉，然后从灌木中提取了一些。	gameText	wiki_rescrape	wiki_rescrape
 Level 3 Smithing: Bronze medium helms	3级锻造：青铜中盔	gameText	wiki_rescrape	wiki_rescrape
-Level 30 Cooking: Roasted chompy	30级烹饪：烤咀嚼鸟	gameText	wiki_rescrape	wiki_rescrape
+Level 30 Cooking: Roasted chompy	30级烹饪：烤食人鸟	gameText	wiki_rescrape	wiki_rescrape
 Oak hull materials: @mes_hl_red@Oak hull parts x 10, @mes_hl_red@Iron nails x 300, @mes_hl_red@Swamp tar x 20.	橡木船体材料：@mes_hl_red@橡木船体部件 x 10，@mes_hl_red@铁钉 x 300，@mes_hl_red@沼泽焦油 x 20。	gameText	wiki_rescrape	wiki_rescrape
 Group settings unavailable. Try again later.	群组设置不可用。请稍后再试。	gameText	wiki_rescrape	wiki_rescrape
 You plant a huasca seed in the herb patch.	你在草药种植地种下了一颗死藤种子。	gameText	wiki_rescrape	wiki_rescrape
@@ -5915,7 +5915,7 @@ Level 43 Fishing: Cormorant's glove	等级 43 钓鱼：鸬鹚手套	gameText	wik
 You can't log into a non-members' world while you're standing here.	你站在这里时无法登录非会员世界。	gameText	wiki_rescrape	wiki_rescrape
 Level 21 Crafting: Vegetable sack	等级 21 制作：蔬菜麻袋	gameText	wiki_rescrape	wiki_rescrape
 You have finished the @sail_txt@Brimhaven rum delivery port task and been given @sail_txt@1 x Tiny port coin bag as payment.	你完成了@sail_txt@布尔哈文镇朗姆酒运送港口任务，并获得了@sail_txt@1 x 微型港口金币袋作为报酬。	gameText	wiki_rescrape	wiki_rescrape
-Level 15 Sailing: Skiff	等级 15 航海：小帆船	gameText	wiki_rescrape	wiki_rescrape
+Level 15 Sailing: Skiff	等级 15 航海：小艇	gameText	wiki_rescrape	wiki_rescrape
 Level 25 Thieving: Sorceress's Garden minigame - Spring	等级 25 偷窃：女巫花园小游戏 - 春季	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Out at the Mines	你已解锁新音乐曲目：@mes_hl_red@矿场之外	gameText	wiki_rescrape	wiki_rescrape
 You empty the vial.	你倒空了小瓶。	gameText	wiki_rescrape	wiki_rescrape
@@ -6969,7 +6969,7 @@ Some of the sack's contents fell on the ground.	麻袋里的一些东西掉在�
 @mes_hl_red@Your Eclipse Moon tassets has degraded slightly.	@mes_hl_red@你的月蚀裙甲略有磨损。	gameText	wiki_rescrape	wiki_rescrape
 You need at least level 46 Ranged to wield this crossbow.	你需要至少 46 级远程才能使用这把弩。	gameText	wiki_rescrape	wiki_rescrape
 Your crewmate on the salvaging hook cannot salvage as the shipwreck is in hazardous waters.	你在打捞钩上的船员无法打捞，因为沉船位于危险水域。	gameText	wiki_rescrape	wiki_rescrape
-Bronze keel (skiff): 10 x Bronze keel parts	青铜龙骨（小帆船）：10 x 青铜龙骨部件	gameText	wiki_rescrape	wiki_rescrape
+Bronze keel (skiff): 10 x Bronze keel parts	青铜龙骨（小艇）：10 x 青铜龙骨部件	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_red@Your Eclipse Moon helm has degraded slightly.	@mes_hl_red@你的月蚀头盔略有磨损。	gameText	wiki_rescrape	wiki_rescrape
 Level 77 Cooking: Rainbow crab	77 级烹饪：彩虹蟹	gameText	wiki_rescrape	wiki_rescrape
 You don't have any more shark to cook.	你没有更多鲨鱼可以烹饪了。	gameText	wiki_rescrape	wiki_rescrape
@@ -7015,7 +7015,7 @@ You should pick up your follower before entering building mode.	进入建造模�
 You are eligible to take loot from either Branda the Fire Queen or Eldric the Ice King.	你有资格从火之女王布兰达或冰之王埃尔德里克处拾取战利品。	gameText	wiki_rescrape	wiki_rescrape
 Charting complete: @sail_txt@Find evidence of an experiment on Chinchompa Island.	制图完成：@sail_txt@寻找炸弹鼠岛上实验的证据。	gameText	wiki_rescrape	wiki_rescrape
 You manage to escape from the stone!	你成功从石头中逃脱了！	gameText	wiki_rescrape	wiki_rescrape
-You have accepted the @sail_txt@Port Khazard bow delivery port task.	你已接受@sail_txt@卡扎德港船首配送港口任务。	gameText	wiki_rescrape	wiki_rescrape
+You have accepted the @sail_txt@Port Khazard bow delivery port task.	你已接受@sail_txt@卡扎德港弓运送港口任务。	gameText	wiki_rescrape	wiki_rescrape
 You need to have an Attack level of 70 and a Magic level of 75 in order to wield that.	你需要达到70级攻击和75级魔法才能装备它。	gameText	wiki_rescrape	wiki_rescrape
 You've been awarded @mes_hl_blu@8 piles of @mes_hl_blu@Leaves.	你获得了@mes_hl_blu@8堆@mes_hl_blu@叶子。	gameText	wiki_rescrape	wiki_rescrape
 You pay the gardener one basket of oranges to protect the patch.	你付给园丁一篮子橙子来保护该地块。	gameText	wiki_rescrape	wiki_rescrape
@@ -7031,7 +7031,7 @@ Perhaps I shouldn't do this here, I think another bandit will see me.	也许我�
 You have unlocked a new music track: @mes_hl_red@Monkey Sadness	你解锁了一首新曲目：@mes_hl_red@猴子的悲伤	gameText	wiki_rescrape	wiki_rescrape
 You use the mould to shape the dough into a rough bowl.	你用模具把面团塑成一个粗糙的碗。	gameText	wiki_rescrape	wiki_rescrape
 The system was unavailable. Please try again.	系统不可用。请重试。	gameText	wiki_rescrape	wiki_rescrape
-You manage to noose a razor-backed kebbit that is hiding in the bush.	你成功用套索套住了一只藏在灌木丛中的剃背凯比特兔。	gameText	wiki_rescrape	wiki_rescrape
+You manage to noose a razor-backed kebbit that is hiding in the bush.	你成功用套索套住了一只藏在灌木丛中的刃背凯比特兔。	gameText	wiki_rescrape	wiki_rescrape
 You swing your pickaxe at the rocks...	你挥动镐子敲击岩石……	gameText	wiki_rescrape	wiki_rescrape
 You've started a new quest: @q_mes@Dream Mentor	你开始了一个新任务：@q_mes@梦境导师	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Brain Battle	你解锁了一首新曲目：@mes_hl_red@大脑之战	gameText	wiki_rescrape	wiki_rescrape
@@ -7066,7 +7066,7 @@ You lose some @tempoross_warn@fish and a @tempoross_warn@Bucket of water to the 
 You need a bucket to do that.	你需要一个桶才能这么做。	gameText	wiki_rescrape	wiki_rescrape
 You dock the boat at the Void Knights' Outpost and disembark.	你把船停靠在虚空骑士前哨站并下船。	gameText	wiki_rescrape	wiki_rescrape
 A completely unassuming plant.	一株完全不起眼的植物。	gameText	wiki_rescrape	wiki_rescrape
-Iron keel (skiff): 10 x Iron keel parts	铁制龙骨（小帆船）：10 x 铁制龙骨部件	gameText	wiki_rescrape	wiki_rescrape
+Iron keel (skiff): 10 x Iron keel parts	铁制龙骨（小艇）：10 x 铁制龙骨部件	gameText	wiki_rescrape	wiki_rescrape
 Untradeable drop: Top of sceptre	不可交易的掉落物：权杖顶部	gameText	wiki_rescrape	wiki_rescrape
 You need a hammer to force these nails into the arrow shafts.	你需要一把锤子才能把这些钉子钉入箭杆。	gameText	wiki_rescrape	wiki_rescrape
 Graceful top: currently costs 55 Marks of Grace.	优雅上衣：当前需要 55 个优雅印记。	gameText	wiki_rescrape	wiki_rescrape
@@ -7092,7 +7092,7 @@ The amulet has 10 charges.	护符有 10 次充能。	gameText	wiki_rescrape	wiki
 @mes_hl_red@When you are ready, please use the option in the supply chest to indicate that you are ready to fight.	@mes_hl_red@当你准备好时，请使用补给箱中的选项来表示你已准备好战斗。	gameText	wiki_rescrape	wiki_rescrape
 You peek into the darkness and everything seems quiet. The cave is empty.	你向黑暗中窥视，一切似乎都很安静。洞穴是空的。	gameText	wiki_rescrape	wiki_rescrape
 You gain a deep understanding of runes.	你对符石有了深刻的理解。	gameText	wiki_rescrape	wiki_rescrape
-Wooden hull (skiff): 10 x Wooden hull parts, 300 x Bronze nails, 20 x Swamp tar	木制船体（小帆船）：10 x 木制船体部件，300 x 青铜钉，20 x 沼泽焦油	gameText	wiki_rescrape	wiki_rescrape
+Wooden hull (skiff): 10 x Wooden hull parts, 300 x Bronze nails, 20 x Swamp tar	木制船体（小艇）：10 x 木制船体部件，300 x 青铜钉，20 x 沼泽焦油	gameText	wiki_rescrape	wiki_rescrape
 You've started a new quest: @q_mes@Clock Tower	你开始了一个新任务：@q_mes@钟楼	gameText	wiki_rescrape	wiki_rescrape
 You add the silver to the mixture...	你把白银加入混合物中……	gameText	wiki_rescrape	wiki_rescrape
 You do not currently appear to have a fight invitation.	你目前似乎没有战斗邀请。	gameText	wiki_rescrape	wiki_rescrape
@@ -7122,7 +7122,7 @@ The shield has no charges.	这面盾牌已无充能。	gameText	wiki_rescrape	wi
 The device is incredibly hot, but colder than last time.	这个装置非常烫，但比上次凉一些。	gameText	wiki_rescrape	wiki_rescrape
 New item added to your collection log: Beekeeper's legs	新物品已加入你的收藏日志：养蜂人腿甲	gameText	wiki_rescrape	wiki_rescrape
 You successfully repair the fishing crane.	你成功修复了钓鱼起重机。	gameText	wiki_rescrape	wiki_rescrape
-You've caught a sabretoothed kyatt!	你捕获了一只剑齿凯亚特！	gameText	wiki_rescrape	wiki_rescrape
+You've caught a sabretoothed kyatt!	你捕获了一只剑齿虎！	gameText	wiki_rescrape	wiki_rescrape
 You don't have any meats that can go into this pouch.	你没有任何可以放入这个袋子的肉类。	gameText	wiki_rescrape	wiki_rescrape
 Current rumour: Prickly Kebbit (Deadfall) | Current hunter: Gilman	当前传闻：带刺凯比特兔（倒木陷阱） | 当前猎人：吉尔曼	gameText	wiki_rescrape	wiki_rescrape
 Adept Contract: Go see Ross, north of the church in East Ardougne.	熟练合约：前往东阿多尼城教堂北面的罗斯处。	gameText	wiki_rescrape	wiki_rescrape
@@ -7132,7 +7132,7 @@ You have unlocked a new music track: @mes_hl_red@Jaws of the Basilisk	你解锁�
 @mes_hl_red@Your Blue Moon chestplate has degraded slightly.	@mes_hl_red@你的蓝月胸甲已轻微磨损。	gameText	wiki_rescrape	wiki_rescrape
 You can't open these doors any further without destroying the front of the building. However, you can walk through the hole quite easily.	再打开这些门就会毁掉建筑正面。不过，你可以轻松地从洞里走过去。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@The Everlasting Slumber	你解锁了一首新音乐曲目：@mes_hl_red@永恒的沉睡	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Tau, south east of the fountain in Falador.	新手契约：前往法拉多城喷泉东南面的陶处。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Tau, south east of the fountain in Falador.	新手合约：前往法拉多城喷泉东南面的陶处。	gameText	wiki_rescrape	wiki_rescrape
 You grind the chocolate to dust.	你把巧克力磨成了粉末。	gameText	wiki_rescrape	wiki_rescrape
 The graahk won't jump the same pit twice in a row.	格拉克不会连续两次跳过同一个坑。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Exposed	你解锁了一首新音乐曲目：@mes_hl_red@暴露	gameText	wiki_rescrape	wiki_rescrape
@@ -7143,7 +7143,7 @@ It tastes ... painful.	尝起来……很痛苦。	gameText	wiki_rescrape	wiki_r
 Charting complete: @sail_txt@Use your spyglass to get a good view of the surrounding sea from Dognose Island.	制图完成：@sail_txt@在多格诺斯岛使用你的望远镜好好观察周围的海域。	gameText	wiki_rescrape	wiki_rescrape
 Someone appears to have vivisected a chinchompa here, with predictable results.	似乎有人在这里解剖了一只炸弹鼠，结果可想而知。	gameText	wiki_rescrape	wiki_rescrape
 Eclipse Moon helm, Eclipse Moon tassets, Eclipse Moon chestplate, Eclipse atlatl.	月蚀头盔、月蚀裙甲、月蚀胸甲、月蚀投矛器。	gameText	wiki_rescrape	wiki_rescrape
-You need some Any item that is alch-able.	你需要一些任何可炼金的物品。	gameText	wiki_rescrape	wiki_rescrape
+You need some Any item that is alch-able.	你需要任何可炼金的物品。	gameText	wiki_rescrape	wiki_rescrape
 You gave a 5/5 rating to a quest: @q_mes@Learning the Ropes	你给一个任务打了5/5的评分：@q_mes@初学航海	gameText	wiki_rescrape	wiki_rescrape
 You attach iron arrowtips to 15 headless arrows.	你将铁箭头装到了15支无镞箭上。	gameText	wiki_rescrape	wiki_rescrape
 You drink some of your magic potion.	你喝了一些魔法药水。	gameText	wiki_rescrape	wiki_rescrape
@@ -7164,7 +7164,7 @@ Adept Contract: Go see Barbara, south of Hosidius, near the mill.	熟练合约�
 You sense a magical presence.	你感应到一股魔法气息。	gameText	wiki_rescrape	wiki_rescrape
 You redeem 24 sawmill coupons to pay for some planks.	你兑换了24张锯木厂券来支付一些木板。	gameText	wiki_rescrape	wiki_rescrape
 You have completed charting a sea: @sail_txt@Strait of Khazard	你已完成一片海域的测绘：@sail_txt@卡扎德海峡	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Larry, north of the fountain in Falador.	新手契约：去见拉里，他在法拉多城喷泉以北。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Larry, north of the fountain in Falador.	新手合约：去见拉里，他在法拉多城喷泉以北。	gameText	wiki_rescrape	wiki_rescrape
 You pay 400 coins and sail to the Karamja Shipyard.	你支付400金币，航行至卡拉姆詹岛造船厂。	gameText	wiki_rescrape	wiki_rescrape
 You dock the boat at Chinchompa Island and disembark.	你将船停靠在炸弹鼠岛并下船。	gameText	wiki_rescrape	wiki_rescrape
 If I drop my waterskin down there I don't think I'm likely to get it back.	如果我把水袋丢到那下面，我觉得我多半是拿不回来了。	gameText	wiki_rescrape	wiki_rescrape
@@ -7194,7 +7194,7 @@ You'll need to free up some inventory space before you can crush that.	你需要
 You haven't got any bottomless compost buckets stored in here.	你这里没有存放任何无底堆肥桶。	gameText	wiki_rescrape	wiki_rescrape
 This is not the red water hopper.	这不是红色水料斗。	gameText	wiki_rescrape	wiki_rescrape
 The magic of this weapon won't activate without the full Eclipse Moon set.	没有完整的月蚀套装，这把武器的魔法将无法激活。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Norman, south of the fountain in Falador.	新手合同：去见诺曼，他在法拉多城喷泉南边。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Norman, south of the fountain in Falador.	新手合约：去见诺曼，他在法拉多城喷泉南边。	gameText	wiki_rescrape	wiki_rescrape
 You hammer the iron and make ten dart tips.	你锤打铁锭，制成了十个飞镖尖。	gameText	wiki_rescrape	wiki_rescrape
 You pay the gardener 10 white berries to protect the patch.	你付给园丁10个白莓来保护地块。	gameText	wiki_rescrape	wiki_rescrape
 A superior revenant has been awoken in the south of the caves..	洞穴南部已唤醒一只高级亡灵。	gameText	wiki_rescrape	wiki_rescrape
@@ -7226,7 +7226,7 @@ You pick a sweetcorn seed.	你摘下一颗甜玉米种子。	gameText	wiki_rescr
 You have finished the @sail_txt@Ardougne fish delivery port task and been given @sail_txt@1 x Tiny port coin bag as payment.	你完成了@sail_txt@阿多尼城鱼类运送港口任务，并获得了@sail_txt@1 x 微型港口金币袋作为报酬。	gameText	wiki_rescrape	wiki_rescrape
 A Duel awaits you! Come to the staging area, upstairs in the Arena hospital.	一场决斗在等着你！到竞技场医院楼上的准备区来。	gameText	wiki_rescrape	wiki_rescrape
 Charting complete: @sail_txt@Find a sealed crate near the Yanille Chain and sample the contents.	制图完成：@sail_txt@在亚尼勒城锁链附近找到一个密封箱并取样其内容物。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Leela, east of the town market in Hosidius.	新手合同：去见莉拉，她在霍西迪乌斯城集市东边。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Leela, east of the town market in Hosidius.	新手合约：去见莉拉，她在霍西迪乌斯城集市东边。	gameText	wiki_rescrape	wiki_rescrape
 You're already equipped for aerial fishing. Try talking to Alry instead.	你已经装备好进行空中钓鱼了。试着去和阿尔里谈谈吧。	gameText	wiki_rescrape	wiki_rescrape
 Pearl fly fishing rod: currently costs 120 Molch pearls.	珍珠飞钓竿：当前价格为120颗莫尔奇珍珠。	gameText	wiki_rescrape	wiki_rescrape
 You eat the spider. Mmmm, crunchy!	你吃掉了蜘蛛。嗯，脆脆的！	gameText	wiki_rescrape	wiki_rescrape
@@ -7254,9 +7254,9 @@ Untradeable drop: Unsealed letter	不可交易的掉落物：未密封好的信�
 You treat the flower patch with supercompost.	你用超级堆肥处理了花卉种植地。	gameText	wiki_rescrape	wiki_rescrape
 You have completed your task! You killed 30 Ghosts. You gained 750 xp.	你完成了任务！你击杀了30个幽灵。你获得了750点经验。	gameText	wiki_rescrape	wiki_rescrape
 You carefully carve the spikes into straight bolts.	你小心地把尖刺削成笔直的弩箭。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Mariah, west of the estate agents in Hosidius.	新手契约：去霍西迪乌斯城地产经纪人以西找玛丽亚。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Mariah, west of the estate agents in Hosidius.	新手合约：去霍西迪乌斯城地产经纪人以西找玛丽亚。	gameText	wiki_rescrape	wiki_rescrape
 You teleport to the Dark Wizards' Tower.	你传送到了黑暗法师塔。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Jess, upstairs of the building south of the church in East Ardougne.	新手契约：去东阿多尼城教堂以南建筑楼上找杰斯。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Jess, upstairs of the building south of the church in East Ardougne.	新手合约：去东阿多尼城教堂以南建筑楼上找杰斯。	gameText	wiki_rescrape	wiki_rescrape
 You don't have enough stardust.	你的星尘不够。	gameText	wiki_rescrape	wiki_rescrape
 You pay the gardener 25 yanillian hops to protect the patch.	你付给园丁25个雅尼利安啤酒花来保护种植地。	gameText	wiki_rescrape	wiki_rescrape
 You use the chisel on the limestone and carve it into a building block.	你用凿子凿刻石灰石，把它雕成一块建筑石块。	gameText	wiki_rescrape	wiki_rescrape
@@ -7356,7 +7356,7 @@ This is a tree patch. The soil has not been treated. The patch (yew tree) is ful
 You plant a Bittercap mushroom spore in the bittercap mushroom patch.	你在苦帽菇种植地种下了一颗苦帽菇孢子。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Soul Fall	你解锁了一首新曲目：@mes_hl_red@灵魂坠落	gameText	wiki_rescrape	wiki_rescrape
 Your blowpipe needs to be loaded with darts.	你的吹箭筒需要装填飞镖。	gameText	wiki_rescrape	wiki_rescrape
-Teak mast and linen sails (skiff): 10 x Teak logs, 40 x Steel nails, 5 x Bolt of canvas	柚木桅杆和亚麻帆（小帆船）：10 x 柚木原木，40 x 钢钉，5 x 帆布卷	gameText	wiki_rescrape	wiki_rescrape
+Teak mast and linen sails (skiff): 10 x Teak logs, 40 x Steel nails, 5 x Bolt of canvas	柚木桅杆和亚麻帆（小艇）：10 x 柚木原木，40 x 钢钉，5 x 帆布卷	gameText	wiki_rescrape	wiki_rescrape
 You lose some @tempoross_warn@fish to the waves.	你有一些@tempoross_warn@鱼被波浪冲走了。	gameText	wiki_rescrape	wiki_rescrape
 1 x Rope, 3 x Lead bar	1 x 绳子，3 x 铅锭	gameText	wiki_rescrape	wiki_rescrape
 You've been awarded @mes_hl_blu@8 piles of @mes_hl_blu@Willow leaves.	你获得了@mes_hl_blu@8堆@mes_hl_blu@柳树叶。	gameText	wiki_rescrape	wiki_rescrape
@@ -7374,7 +7374,7 @@ You gave a 5/5 rating to a quest: @q_mes@Monk's Friend	你给一个任务打了5
 Nieve wants you to stick to your Slayer assignments.	尼芙希望你坚持完成杀戮任务。	gameText	wiki_rescrape	wiki_rescrape
 You replace the lantern lens with the emerald lens.	你把灯笼透镜换成了绿宝石透镜。	gameText	wiki_rescrape	wiki_rescrape
 You need to be blessed before you can cast this spell.	你需要先接受祝福才能施放此法术。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Jeff in the middle of Varrock, west of the museum.	新手契约：去维洛克城中心、博物馆西边找杰夫。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Jeff in the middle of Varrock, west of the museum.	新手合约：去维洛克城中心、博物馆西边找杰夫。	gameText	wiki_rescrape	wiki_rescrape
 You charge your shield using the bottled dragonbreath.	你使用瓶装龙息为你的盾牌充能。	gameText	wiki_rescrape	wiki_rescrape
 This is a flower patch. The soil has been treated with supercompost. The patch has rosemary growing in it and is at state 3/5.	这是一块花卉种植地。土壤已施过超级堆肥。地里种着迷迭香，当前状态为3/5。	gameText	wiki_rescrape	wiki_rescrape
 You have finished the @sail_txt@Pandemonium banana delivery port task and been given @sail_txt@1 x Tiny port coin bag as payment.	你完成了@sail_txt@潘德莫尼姆香蕉运送港口任务，并获得了@sail_txt@1 x 微型港口金币袋作为报酬。	gameText	wiki_rescrape	wiki_rescrape
@@ -7431,7 +7431,7 @@ The bonecrusher necklace has been deactivated, and will not crush bones now.	碎
 @mes_hl_mag@The Nightmare's infection has been passed on to you, making you feel drowsy!	@mes_hl_mag@梦魇的感染已传染给你，让你感到昏昏欲睡！	gameText	wiki_rescrape	wiki_rescrape
 You gave a 5/5 rating to a quest: @q_mes@Children of the Sun	你给一个任务打了5/5分：@q_mes@太阳之子	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Inadequacy	你解锁了一首新的音乐曲目：@mes_hl_red@不足	gameText	wiki_rescrape	wiki_rescrape
-Oak mast and linen sails (skiff): 10 x Oak logs, 40 x Iron nails, 5 x Bolt of linen	橡木桅杆和亚麻帆（小帆船）：10 x 橡木原木，40 x 铁钉，5 x 亚麻布卷	gameText	wiki_rescrape	wiki_rescrape
+Oak mast and linen sails (skiff): 10 x Oak logs, 40 x Iron nails, 5 x Bolt of linen	橡木桅杆和亚麻帆（小艇）：10 x 橡木原木，40 x 铁钉，5 x 亚麻布卷	gameText	wiki_rescrape	wiki_rescrape
 Level 89 Smithing: Rune nails	89级锻造：符文钉	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_red@The Nightmare begins to charge up a devastating attack.	@mes_hl_red@梦魇开始蓄力准备发动毁灭性攻击。	gameText	wiki_rescrape	wiki_rescrape
 You disembark at Port Khazard.	你在卡扎德港下船。	gameText	wiki_rescrape	wiki_rescrape
@@ -7465,7 +7465,7 @@ Your cormorant has spotted some frenzying fish!	你的鸬鹚发现了一些疯�
 You need 1 x Seal of passage.	你需要1 x 通行印章。	gameText	wiki_rescrape	wiki_rescrape
 A broken window. Could be a way in and out.	一扇破损的窗户。也许可以当作进出的通道。	gameText	wiki_rescrape	wiki_rescrape
 You drink the tea, you feel energized!	你喝下茶，感到精力充沛！	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Sarah along the south wall of Varrock.	新手合同：去维洛克城南墙边找莎拉。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Sarah along the south wall of Varrock.	新手合约：去维洛克城南墙边找莎拉。	gameText	wiki_rescrape	wiki_rescrape
 This is a fruit tree patch. The soil has not been treated. The patch (papaya tree) is fully grown.	这是一块果树种植地。土壤尚未处理。种植地（木瓜树）已完全长成。	gameText	wiki_rescrape	wiki_rescrape
 You need to be standing in the doorway.	你需要站在门口。	gameText	wiki_rescrape	wiki_rescrape
 You need 6 x Yew sapling. You don't have any.	你需要6个紫杉树树苗。你一个也没有。	gameText	wiki_rescrape	wiki_rescrape
@@ -7508,7 +7508,7 @@ It's always sad to see a grown woman cry.	看到成年女人哭泣总是令人�
 You do not have the required level to wear Devout boots.	你没有穿戴虔诚靴所需的等级。	gameText	wiki_rescrape	wiki_rescrape
 Your current rumour target is a prickly kebbit. You'll need to bring back some of its fur. Gilman was the source of the rumour.	你当前的传闻目标是带刺凯比特兔。你需要带回一些它的毛皮。传闻的来源是吉尔曼。	gameText	wiki_rescrape	wiki_rescrape
 You cut a Common tench into offcuts.	你把一条普通的丁鲷切成了边角料。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Ross, north of the church in East Ardougne.	新手合同：去见罗斯，他在东阿多尼城教堂北边。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Ross, north of the church in East Ardougne.	新手合约：去见罗斯，他在东阿多尼城教堂北边。	gameText	wiki_rescrape	wiki_rescrape
 Level 70 Ranged: Crystal bows	70级远程：水晶弓	gameText	wiki_rescrape	wiki_rescrape
 You release the sunlight moth.	你放出了日光蛾。	gameText	wiki_rescrape	wiki_rescrape
 New item added to your collection log: Soaked page	新物品已加入你的收藏日志：浸湿的书页	gameText	wiki_rescrape	wiki_rescrape
@@ -7520,7 +7520,7 @@ You've received a holiday item: Vampyre costume top	你收到了一件节日物�
 Bronze salvaging hook: 4 x Plank, 16 x Bronze nails, 6 x Bronze bar, 1 x Rope	青铜打捞钩：4 x 木板，16 x 青铜钉，6 x 青铜锭，1 x 绳子	gameText	wiki_rescrape	wiki_rescrape
 You smelt the magic ore in the furnace.	你在熔炉中熔炼了魔法矿石。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Bolrie's Diary	你解锁了一首新曲目：@mes_hl_red@博尔利的日记	gameText	wiki_rescrape	wiki_rescrape
-Teak hull (skiff): 10 x Teak hull parts, 300 x Steel nails, 20 x Swamp tar, 5 x Lead bar	柚木船体（小帆船）：10 x 柚木船体部件，300 x 钢钉，20 x 沼泽焦油，5 x 铅锭	gameText	wiki_rescrape	wiki_rescrape
+Teak hull (skiff): 10 x Teak hull parts, 300 x Steel nails, 20 x Swamp tar, 5 x Lead bar	柚木船体（小艇）：10 x 柚木船体部件，300 x 钢钉，20 x 沼泽焦油，5 x 铅锭	gameText	wiki_rescrape	wiki_rescrape
 Charting complete: @sail_txt@Use your spyglass to get a good view of the pyramid in Menaphos from the west.	制图完成：@sail_txt@用你的望远镜从西边好好观察梅纳菲斯的金字塔。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@The Terrible Caverns	你解锁了一首新曲目：@mes_hl_red@恐怖洞穴	gameText	wiki_rescrape	wiki_rescrape
 Pearl fishing rod: currently costs 100 Molch pearls.	珍珠鱼竿：目前需要100个莫尔奇珍珠。	gameText	wiki_rescrape	wiki_rescrape
@@ -7533,7 +7533,7 @@ You need 1 x Teasing stick.	你需要1 x 逗弄棒。	gameText	wiki_rescrape	wik
 You have completed your task! You killed 51 Crabs. You gained 3,060 xp.	你完成了你的任务！你杀死了51只蟹。你获得了3,060经验值。	gameText	wiki_rescrape	wiki_rescrape
 Torag's helmet has degraded slightly.	托拉格的头盔略有磨损。	gameText	wiki_rescrape	wiki_rescrape
 You gave a 5/5 rating to a quest: @q_mes@Plague City	你给一个任务打了5/5分：@q_mes@瘟疫之城	gameText	wiki_rescrape	wiki_rescrape
-You have finished the @sail_txt@Port Khazard bow delivery port task and been given @sail_txt@1 x Tiny port coin bag as payment.	你完成了@sail_txt@卡扎德港船首交付港口任务，并获得了@sail_txt@1 x 微型港口金币袋作为报酬。	gameText	wiki_rescrape	wiki_rescrape
+You have finished the @sail_txt@Port Khazard bow delivery port task and been given @sail_txt@1 x Tiny port coin bag as payment.	你完成了@sail_txt@卡扎德港弓运送港口任务，并获得了@sail_txt@1 x 微型港口金币袋作为报酬。	gameText	wiki_rescrape	wiki_rescrape
 You pay 2,400 coins and sail to Musa Point.	你支付2,400金币，航行到穆萨角。	gameText	wiki_rescrape	wiki_rescrape
 Level 70 Ranged: Boots of Brimstone	70级远程：硫磺靴	gameText	wiki_rescrape	wiki_rescrape
 You need a Hunter level of at least 45 to catch this butterfly barehanded.	你需要至少45级狩猎等级才能徒手捕捉这只蝴蝶。	gameText	wiki_rescrape	wiki_rescrape
@@ -7668,7 +7668,7 @@ You attach bronze arrowtips to 15 headless arrows.	你将青铜箭头装到了15
 You mix the meat into the butterfly jar... Don't think too hard about it.	你把肉混入蝴蝶罐中……别想太多。	gameText	wiki_rescrape	wiki_rescrape
 You board the boat and travel to the Island of Stone.	你登上船，前往石头岛。	gameText	wiki_rescrape	wiki_rescrape
 Untradeable drop: Prison key	不可交易掉落物：监狱钥匙	gameText	wiki_rescrape	wiki_rescrape
-You have unlocked a new music track: @mes_hl_red@Elementary	你解锁了一首新曲目：@mes_hl_red@Elementary	gameText	wiki_rescrape	wiki_rescrape
+You have unlocked a new music track: @mes_hl_red@Elementary	你解锁了一首新曲目：@mes_hl_red@基础元素	gameText	wiki_rescrape	wiki_rescrape
 You gave a 5/5 rating to a quest: @q_mes@Death Plateau	你给一个任务打了5/5分：@q_mes@死亡高原	gameText	wiki_rescrape	wiki_rescrape
 Wooden mast and linen sails (raft): 5 x Logs, 20 x Bronze nails, 5 x Bolt of linen	木制桅杆和亚麻帆（木筏）：5 x 原木，20 x 青铜钉，5 x 亚麻布卷	gameText	wiki_rescrape	wiki_rescrape
 You aren't going to be able to fish with that troll there!	有那个巨魔在那里，你可没法钓鱼！	gameText	wiki_rescrape	wiki_rescrape
@@ -7687,7 +7687,7 @@ Untradeable drop: Fishy salvage	不可交易掉落物：鱼类打捞物	gameText
 @mes_hl_mag@The Nightmare puts you in a strange trance, preventing you from moving!	@mes_hl_mag@梦魇使你陷入奇怪的恍惚状态，无法移动！	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_red@You accidentally step in some sticky tar!	@mes_hl_red@你不小心踩到了黏稠的焦油！	gameText	wiki_rescrape	wiki_rescrape
 You are already at that Magic Mushtree.	你已经在那棵魔法蘑菇树旁了。	gameText	wiki_rescrape	wiki_rescrape
-You have unlocked a new music track: @mes_hl_red@Pirates of Peril	你解锁了一首新曲目：@mes_hl_red@Pirates of Peril	gameText	wiki_rescrape	wiki_rescrape
+You have unlocked a new music track: @mes_hl_red@Pirates of Peril	你解锁了一首新曲目：@mes_hl_red@危险海盗	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_gre@Leela seems happy with your work. Talk to her for your reward.	@mes_hl_gre@莉拉似乎对你的工作很满意。与她交谈以领取奖励。	gameText	wiki_rescrape	wiki_rescrape
 You spit-roast the beast meat.	你烤制了野兽肉。	gameText	wiki_rescrape	wiki_rescrape
 You craft a set of two repair kits.	你制作了一套两个修理包。	gameText	wiki_rescrape	wiki_rescrape
@@ -7698,7 +7698,7 @@ The passage appears to have caved in.	通道似乎已经塌陷了。	gameText	wi
 You've started a new quest: @q_mes@Daddy's Home	你开始了一个新任务：@q_mes@父亲的房子	gameText	wiki_rescrape	wiki_rescrape
 You use your strength to push through the wheat in the most efficient fashion.	你运用力量以最高效的方式穿过小麦。	gameText	wiki_rescrape	wiki_rescrape
 You craft some oak hull parts.	你制作了一些橡木船体部件。	gameText	wiki_rescrape	wiki_rescrape
-You have unlocked a new music track: @mes_hl_red@Down and Out	你解锁了一首新曲目：@mes_hl_red@Down and Out	gameText	wiki_rescrape	wiki_rescrape
+You have unlocked a new music track: @mes_hl_red@Down and Out	你解锁了一首新曲目：@mes_hl_red@落魄	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Distillery Hilarity	你解锁了一首新曲目：@mes_hl_red@酿酒厂狂欢	gameText	wiki_rescrape	wiki_rescrape
 Level 11 Cooking: Roasted bird meat (members-only)	11级烹饪：烤鸟肉（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
 The bonecrusher necklace is active and ready to crush bones.	碎骨项链已激活，随时可以碾碎骨头。	gameText	wiki_rescrape	wiki_rescrape
@@ -7714,7 +7714,7 @@ You accidentally burn the bird.	你不小心把鸟烤焦了。	gameText	wiki_res
 You don't have enough inventory space. You need 2 more free slots.	你的物品栏空间不足。你还需要2个空位。	gameText	wiki_rescrape	wiki_rescrape
 Iron keel materials: @mes_hl_red@Iron keel parts x 10.	铁制龙骨材料：@mes_hl_red@铁制龙骨部件 x 10。	gameText	wiki_rescrape	wiki_rescrape
 You need level 48 Herblore to clean the Grimy avantoe.	你需要48级草药学才能清洗未清洗的阿凡托草。	gameText	wiki_rescrape	wiki_rescrape
-You've completed a Farming Guild Contract. You should return to Guildmaster Jane.	你完成了一份农业公会合同。你应该回去找公会会长.简。	gameText	wiki_rescrape	wiki_rescrape
+You've completed a Farming Guild Contract. You should return to Guildmaster Jane.	你完成了一份农业公会合约。你应该回去找公会会长.简。	gameText	wiki_rescrape	wiki_rescrape
 You have completed your task! You killed 23 Skeletons. You gained 552 xp.	你完成了任务！你杀死了23只骷髅。你获得了552点经验。	gameText	wiki_rescrape	wiki_rescrape
 You carefully carve the antler into long, straight bolts.	你小心地把鹿角雕刻成长而直的弩箭。	gameText	wiki_rescrape	wiki_rescrape
 Level 4 Crafting: Candle lantern (members-only)	4级制作：蜡烛灯笼（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
@@ -7737,7 +7737,7 @@ Your protective prayer doesn't seem to work!	你的保护性祈祷似乎不起�
 You've caught a sabre-toothed kyatt!	你捕获了一只剑齿虎！	gameText	wiki_rescrape	wiki_rescrape
 There are no minerals currently available in this rock.	这块岩石中目前没有可用的矿物。	gameText	wiki_rescrape	wiki_rescrape
 You add the flower to the boiling water.	你把花加入沸水中。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Bob in north-east Varrock, opposite the church.	新手合同：去维洛克城东北部教堂对面见鲍勃。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Bob in north-east Varrock, opposite the church.	新手合约：去维洛克城东北部教堂对面见鲍勃。	gameText	wiki_rescrape	wiki_rescrape
 You put the bar of silver into the grinder's hopper.	你把银锭放进了研磨机的料斗。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Mage Arena	你解锁了一首新音乐曲目：@mes_hl_red@魔法师竞技场	gameText	wiki_rescrape	wiki_rescrape
 @mes_hl_gre@Jeff seems happy with your work. Talk to him for your reward.	@mes_hl_gre@杰夫似乎对你的工作很满意。去找他领取奖励吧。	gameText	wiki_rescrape	wiki_rescrape
@@ -7756,7 +7756,7 @@ This is a tree patch. The soil has not been treated. The patch has yew tree grow
 The game has ended.	游戏已结束。	gameText	wiki_rescrape	wiki_rescrape
 Current rumour: Dark Kebbit (Falconry) | Current hunter: Cervus	当前传闻：黑凯比特兔（猎鹰术） | 当前猎人：瑟维尤斯	gameText	wiki_rescrape	wiki_rescrape
 You enter the magic portal...	你进入了魔法传送门……	gameText	wiki_rescrape	wiki_rescrape
-You lose a @tempoross_warn@Bucket of water to the fire.	你损失了一@tempoross_warn@桶水用于灭火。	gameText	wiki_rescrape	wiki_rescrape
+You lose a @tempoross_warn@Bucket of water to the fire.	你损失了一@tempoross_warn@桶水。	gameText	wiki_rescrape	wiki_rescrape
 You fill the cup from the well.	你从井里把杯子装满。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@A Sailor's Dream	你解锁了一首新曲目：@mes_hl_red@水手之梦	gameText	wiki_rescrape	wiki_rescrape
 You feel a chill down your spine as the air in the cave weakens you, the air seems to be getting thicker over time.	你感到脊背发凉，洞穴中的空气使你变得虚弱，空气似乎随着时间推移变得越来越浓稠。	gameText	wiki_rescrape	wiki_rescrape
@@ -7828,7 +7828,7 @@ You gave a 1/5 rating to a quest: @q_mes@Monkey Madness II	你给一个任务打
 Level 7 Magic: Sapphire-tipped crossbow bolts (members-only)	7级魔法：蓝宝石尖弩箭（仅限会员）	gameText	wiki_rescrape	wiki_rescrape
 The gem satchel is empty.	宝石背包是空的。	gameText	wiki_rescrape	wiki_rescrape
 You catch a fresh monkfish.	你钓到了一条新鲜的僧侣鱼。	gameText	wiki_rescrape	wiki_rescrape
-Novice Contract: Go see Barbara, south of Hosidius, near the mill.	新手契约：去见芭芭拉，她在霍西迪乌斯城以南、磨坊附近。	gameText	wiki_rescrape	wiki_rescrape
+Novice Contract: Go see Barbara, south of Hosidius, near the mill.	新手合约：去见芭芭拉，她在霍西迪乌斯城以南、磨坊附近。	gameText	wiki_rescrape	wiki_rescrape
 You have unlocked a new music track: @mes_hl_red@Waking Dream	你解锁了一首新的音乐曲目：@mes_hl_red@梦醒时分	gameText	wiki_rescrape	wiki_rescrape
 You open your small meat pouch.	你打开了你的小肉袋。	gameText	wiki_rescrape	wiki_rescrape
 You gave a 5/5 rating to a quest: @q_mes@Prince Ali Rescue	你给一个任务打了5/5的评分：@q_mes@救援阿里王子	gameText	wiki_rescrape	wiki_rescrape

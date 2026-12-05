@@ -25961,27 +25961,27 @@ That's all, thanks.	就这些，谢谢。	dialogue	Guildmaster Jane	Player
 Do you have any jobs for me?	你有什么工作给我吗？	dialogue	Guildmaster Jane	Player
 Well we always need to rotate the crops we're growing to stop the soil from tiring due to lack of nutrients. It would be great if you could help out with that.	我们总需要轮作作物，防止土壤因缺乏养分而贫瘠。如果你能帮忙那就太好了。	dialogue	Guildmaster Jane	Guildmaster Jane
 What would I need to do?	我需要做什么？	dialogue	Guildmaster Jane	Player
-If you're interested, I can give you a farming contract which tells you what to plant within the guild. Complete the contract, and I'll give you some seeds as a thank you.	如果你感兴趣，我可以给你一份种植合同，告诉你在公会内种什么。完成合同，我会给你一些种子作为感谢。	dialogue	Guildmaster Jane	Guildmaster Jane
+If you're interested, I can give you a farming contract which tells you what to plant within the guild. Complete the contract, and I'll give you some seeds as a thank you.	如果你感兴趣，我可以给你一份种植合约，告诉你在公会内种什么。完成合约，我会给你一些种子作为感谢。	dialogue	Guildmaster Jane	Guildmaster Jane
 Thanks for the information.	谢谢你的信息。	dialogue	Guildmaster Jane	Player
-I'd like a farming contract.	我想要一份种植合同。	dialogue	Guildmaster Jane	Player
-Could I have an easy contract please?	能给我一份简单合同吗？	dialogue	Guildmaster Jane	Player
+I'd like a farming contract.	我想要一份种植合约。	dialogue	Guildmaster Jane	Player
+Could I have an easy contract please?	能给我一份简单合约吗？	dialogue	Guildmaster Jane	Player
 Please could you grow [a/some] [plant(s)] for us? I'll reward you once you have checked [its/their] health.	请为我们种植 [a/some] [plant(s)] 好吗？检查 [its/their] 生长状况后我会给你奖励。	dialogue	Guildmaster Jane	Guildmaster Jane
 Please could you grow some [plant]s for us? I'll reward you once they have been fully harvested.	请为我们种植一些 [plant]s 好吗？全部收获后我会给你奖励。	dialogue	Guildmaster Jane	Guildmaster Jane
-Could I have a medium contract please?	能给我一份中等合同吗？	dialogue	Guildmaster Jane	Player
-Could I have a hard contract please?	能给我一份困难合同吗？	dialogue	Guildmaster Jane	Player
-I've completed my farming contract.	我完成了我的种植合同。	dialogue	Guildmaster Jane	Player
+Could I have a medium contract please?	能给我一份中等合约吗？	dialogue	Guildmaster Jane	Player
+Could I have a hard contract please?	能给我一份困难合约吗？	dialogue	Guildmaster Jane	Player
+I've completed my farming contract.	我完成了我的种植合约。	dialogue	Guildmaster Jane	Player
 You'll be wanting a reward then. Come back when you have some room to take it.	你是来领奖励的吧？等背包有空位再来。	dialogue	Guildmaster Jane	Guildmaster Jane
 You'll be wanting a reward then. Here's a seed pack.	那你想要奖励了。这是种子包。	dialogue	Guildmaster Jane	Guildmaster Jane
 Fair enough. Come back when you want another one.	好吧。想要另一个时再来。	dialogue	Guildmaster Jane	Guildmaster Jane
-What's my current farming contract?	我当前的种植合同是什么？	dialogue	Guildmaster Jane	Player
+What's my current farming contract?	我当前的种植合约是什么？	dialogue	Guildmaster Jane	Player
 We need you to grow [a/some] [plant(s)]. I'll reward you once you have checked [its/their] health.	我们需要你种植 [a/some] [plant(s)]。检查 [its/their] 生长状况后我会给你奖励。	dialogue	Guildmaster Jane	Guildmaster Jane
 We need you to grow some [plant]s. I'll reward you once they've been fully harvested.	我们需要你种植一些 [plant]s。全部收获后我会给你奖励。	dialogue	Guildmaster Jane	Guildmaster Jane
 Do you have anything easier?	有更简单的吗？	dialogue	Guildmaster Jane	Player
 I suppose I could give you a different contract, if you're sure.	我想我可以给你不同的合同，如果你确定。	dialogue	Guildmaster Jane	Guildmaster Jane
 Yes please.	是的，请。	dialogue	Guildmaster Jane	Player
 Thank you.	谢谢。	dialogue	Guildmaster Jane	Player
-How many farming contracts have I completed?	我完成了多少种植合同？	dialogue	Guildmaster Jane	Player
-You've completed [amount] farming contracts.	你完成了 [amount] 份种植合同。	dialogue	Guildmaster Jane	Guildmaster Jane
+How many farming contracts have I completed?	我完成了多少种植合约？	dialogue	Guildmaster Jane	Player
+You've completed [amount] farming contracts.	你完成了 [amount] 份种植合约。	dialogue	Guildmaster Jane	Guildmaster Jane
 Can I trade in some spirit seeds?	我能交易一些灵魂种子吗？	dialogue	Guildmaster Jane	Player
 Of course, I will also take potted spirit seeds and saplings. What would you like to trade in?	当然，我也收盆栽灵魂种子和树苗。你想交易什么？	dialogue	Guildmaster Jane	Guildmaster Jane
 I'm just passing by.	我只是路过。	dialogue	Guildmaster Jane	Player
@@ -25998,22 +25998,22 @@ Tell me about the beginner tier.	跟我讲讲初级层级。	dialogue	Guildmaste
 Tell me about the intermediate tier.	跟我讲讲中级层级。	dialogue	Guildmaster Jane	Guildmaster Jane
 Tell me about the advanced tier.	跟我讲讲高级层级。	dialogue	Guildmaster Jane	Guildmaster Jane
 No thanks.	不用了，谢谢。	dialogue	Guildmaster Jane	Guildmaster Jane
-I'd like a farming contract.	我想要一份种植合同。	dialogue	Guildmaster Jane	Guildmaster Jane
-I've completed my farming contract.	我完成了我的种植合同。	dialogue	Guildmaster Jane	Guildmaster Jane
-What's my current farming contract?	我当前的种植合同是什么？	dialogue	Guildmaster Jane	Guildmaster Jane
+I'd like a farming contract.	我想要一份种植合约。	dialogue	Guildmaster Jane	Guildmaster Jane
+I've completed my farming contract.	我完成了我的种植合约。	dialogue	Guildmaster Jane	Guildmaster Jane
+What's my current farming contract?	我当前的种植合约是什么？	dialogue	Guildmaster Jane	Guildmaster Jane
 That's all, thanks.	就这些，谢谢。	dialogue	Guildmaster Jane	Guildmaster Jane
 Do you have any jobs for me?	你有什么工作给我吗？	dialogue	Guildmaster Jane	Guildmaster Jane
 Thanks for the information.	谢谢你的信息。	dialogue	Guildmaster Jane	Guildmaster Jane
-Easy Contract (Requires 45 Farming)	简单合同(需要45级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
-Medium Contract (Requires 65 Farming)	中等合同(需要65级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
-Hard Contract (Requires 85 Farming	困难合同(需要85级农业	dialogue	Guildmaster Jane	Guildmaster Jane
+Easy Contract (Requires 45 Farming)	简单合约(需要45级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
+Medium Contract (Requires 65 Farming)	中等合约(需要65级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
+Hard Contract (Requires 85 Farming	困难合约(需要85级农业	dialogue	Guildmaster Jane	Guildmaster Jane
 Yes	是	dialogue	Guildmaster Jane	Guildmaster Jane
-Hard Contract (Requires 85 Farming)	困难合同(需要85级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
-Take another [difficulty] contract.	接另一个 [difficulty] 合同。	dialogue	Guildmaster Jane	Guildmaster Jane
+Hard Contract (Requires 85 Farming)	困难合约(需要85级农业)	dialogue	Guildmaster Jane	Guildmaster Jane
+Take another [difficulty] contract.	接另一个 [difficulty] 合约。	dialogue	Guildmaster Jane	Guildmaster Jane
 Do you have anything easier?	有更简单的吗？	dialogue	Guildmaster Jane	Guildmaster Jane
 Yes please.	是的，请。	dialogue	Guildmaster Jane	Guildmaster Jane
 Thank you.	谢谢。	dialogue	Guildmaster Jane	Guildmaster Jane
-How many farming contracts have I completed?	我完成了多少种植合同？	dialogue	Guildmaster Jane	Guildmaster Jane
+How many farming contracts have I completed?	我完成了多少种植合约？	dialogue	Guildmaster Jane	Guildmaster Jane
 Can I trade in some spirit seeds?	我能交易一些灵魂种子吗？	dialogue	Guildmaster Jane	Guildmaster Jane
 I'm just passing by.	我只是路过。	dialogue	Guildmaster Jane	Guildmaster Jane
 Spirit seed	灵魂种子	dialogue	Guildmaster Jane	Guildmaster Jane

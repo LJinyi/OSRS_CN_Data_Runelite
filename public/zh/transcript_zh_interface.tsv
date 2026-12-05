@@ -5328,7 +5328,7 @@ Castle Wars...	城堡战争…	interface	mainTabs	worldSwitcherTab
 Castle Wars <Num0>	城堡战争<Num0>	interface	mainTabs	worldSwitcherTab
 Clan Recruit...	战队招募…	interface	mainTabs	worldSwitcherTab
 Clan Wars - ...	氏族战争 - …	interface	mainTabs	worldSwitcherTab
-Deadman	死亡联赛	interface	mainTabs	worldSwitcherTab
+Deadman	一条命模式	interface	mainTabs	worldSwitcherTab
 Falador Part...	法拉多派对…	interface	mainTabs	worldSwitcherTab
 Fishing Traw...	捕鱼拖网…	interface	mainTabs	worldSwitcherTab
 Forestry	林业	interface	mainTabs	worldSwitcherTab
@@ -15348,7 +15348,7 @@ Chronicle	编年史	interface	generalUI	skillGuide
 Bunny top	兔子上衣	interface	generalUI	skillGuide
 Bunny legs	兔子腿甲	interface	generalUI	skillGuide
 Bunny paws	兔爪	interface	generalUI	skillGuide
-Deadman teleport tablet	死亡联赛用传送术	interface	generalUI	skillGuide
+Deadman teleport tablet	一条命模式用传送术	interface	generalUI	skillGuide
 Cabbage cape	卷心菜斗篷	interface	generalUI	skillGuide
 Cabbage rune	卷心菜符石	interface	generalUI	skillGuide
 Cruciferous codex	十字花科植物图鉴	interface	generalUI	skillGuide
@@ -16255,7 +16255,7 @@ Scythe of vitur	维图尔镰刀	interface	generalUI	skillGuide
 Justiciar faceguard	审判官面罩	interface	generalUI	skillGuide
 Justiciar chestguard	审判官胸甲	interface	generalUI	skillGuide
 Justiciar legguards	审判官腿甲	interface	generalUI	skillGuide
-Deadman starter pack	死亡联赛新手包	interface	generalUI	skillGuide
+Deadman starter pack	一条命模式新手包	interface	generalUI	skillGuide
 Starter sword	新手剑	interface	generalUI	skillGuide
 Starter bow	新手弓	interface	generalUI	skillGuide
 Starter staff	新手法杖	interface	generalUI	skillGuide
@@ -18773,13 +18773,13 @@ Scorching bow	灼热之弓	interface	generalUI	skillGuide
 Duradel's notes	杜拉德尔的笔记	interface	generalUI	skillGuide
 Corrupted dark bow	堕落黑暗弓	interface	generalUI	skillGuide
 Corrupted volatile nightmare staff	堕落不稳定梦魇法杖	interface	generalUI	skillGuide
-Armadyl godsword (deadman)	阿玛杜尔神剑 (死亡联赛)	interface	generalUI	skillGuide
-Voidwaker (deadman)	虚空觉醒者 (死亡联赛)	interface	generalUI	skillGuide
-Volatile nightmare staff (deadman)	不稳定的梦魇法杖 (死亡联赛)	interface	generalUI	skillGuide
-Dark bow (deadman)	黑暗弓 (死亡联赛)	interface	generalUI	skillGuide
-Imbued zamorak cape (deadman)	被强化的扎莫拉克斗篷 (死亡联赛)	interface	generalUI	skillGuide
-Imbued guthix cape (deadman)	被强化的古斯斗篷 (死亡联赛)	interface	generalUI	skillGuide
-Imbued saradomin cape (deadman)	被强化的萨拉多明斗篷 (死亡联赛)	interface	generalUI	skillGuide
+Armadyl godsword (deadman)	阿玛杜尔神剑 (一条命模式)	interface	generalUI	skillGuide
+Voidwaker (deadman)	虚空觉醒者 (一条命模式)	interface	generalUI	skillGuide
+Volatile nightmare staff (deadman)	不稳定的梦魇法杖 (一条命模式)	interface	generalUI	skillGuide
+Dark bow (deadman)	黑暗弓 (一条命模式)	interface	generalUI	skillGuide
+Imbued zamorak cape (deadman)	被强化的扎莫拉克斗篷 (一条命模式)	interface	generalUI	skillGuide
+Imbued guthix cape (deadman)	被强化的古斯斗篷 (一条命模式)	interface	generalUI	skillGuide
+Imbued saradomin cape (deadman)	被强化的萨拉多明斗篷 (一条命模式)	interface	generalUI	skillGuide
 Armageddon rug	末日地毯	interface	generalUI	skillGuide
 Armageddon teleport scroll	末日传送卷轴	interface	generalUI	skillGuide
 Armageddon weapon scroll	末日武器卷轴	interface	generalUI	skillGuide
@@ -19904,7 +19904,7 @@ Crate of fruit	装有水果的箱	interface	generalUI	skillGuide
 Crate of historical artefacts	装有历史文物的箱	interface	generalUI	skillGuide
 Crate of oranges	装有橙子的箱	interface	generalUI	skillGuide
 Crate of ores	装有矿石的箱	interface	generalUI	skillGuide
-Crate of ship parts	装有零件的箱船	interface	generalUI	skillGuide
+Crate of ship parts	装有船用零件的箱子	interface	generalUI	skillGuide
 Crate of staffs	装有法杖的箱	interface	generalUI	skillGuide
 Crate of tokens	装有代币的箱	interface	generalUI	skillGuide
 Crate of vegetables	装有蔬菜的箱	interface	generalUI	skillGuide
@@ -20059,7 +20059,7 @@ Recipe for disaster quest lamp	灾难食谱任务神灯	interface	generalUI	skil
 Annihilation weapon scroll	湮灭武器卷轴	interface	generalUI	skillGuide
 Annihilation blueprints	湮灭蓝图	interface	generalUI	skillGuide
 Annihilation teleport scroll	湮灭传送卷轴	interface	generalUI	skillGuide
-Toxic staff (deadman)	剧毒法杖 (死亡联赛)	interface	generalUI	skillGuide
+Toxic staff (deadman)	剧毒法杖 (一条命模式)	interface	generalUI	skillGuide
 Trinket of avarice	贪婪饰品	interface	generalUI	skillGuide
 Trinket of fortuity (inactive)	幸运饰品 (未激活)	interface	generalUI	skillGuide
 Trinket of fortuity (active)	幸运饰品 (激活)	interface	generalUI	skillGuide
@@ -20069,7 +20069,7 @@ Sigil of automation	自动化符印	interface	generalUI	skillGuide
 Sigil of eternal belief	永恒信仰符印	interface	generalUI	skillGuide
 Sigil of efficiency	效率符印	interface	generalUI	skillGuide
 Starter cape	新手斗篷	interface	generalUI	skillGuide
-Deadman's skull	死亡联赛头骨	interface	generalUI	skillGuide
+Deadman's skull	一条命模式头骨	interface	generalUI	skillGuide
 Hooded slayer helmet	带兜帽杀戮者头盔	interface	generalUI	skillGuide
 Hooded slayer helmet (i)	带兜帽杀戮者头盔 (强化)	interface	generalUI	skillGuide
 Facility bottle (empty)	设施瓶 (空)	interface	generalUI	skillGuide
@@ -22136,11 +22136,11 @@ Abyssal Accumulator	深渊蓄能器	interface	cachedump	cachedump
 Endless Endurance	无尽耐力	interface	cachedump	cachedump
 - Bones dropped by creatures are automatically buried and award 4x XP, this stacks with any existing XP multipliers.<br>- Ensouled heads now drop 2 at a time.<br>- Your prayer drains at 1/2 the speed.	- 生物掉落的骨头会自动被掩埋，并提供4倍经验值，此效果可与任何现有的经验倍率叠加。<br>- 附魂头颅现在一次掉落2个。<br>- 你的祈祷值消耗速度减半。	interface	cachedump	cachedump
 Dark Altar Devotion	黑暗祭坛虔诚	interface	cachedump	cachedump
-- You receive 3 times the normal amount of resources from Mining, Fishing, Woodcutting, Harvesting Herbs, Blast Mining and Farming Contracts. These additional resources do not grant bonus XP.<br>- You receive 3 times as many Molch Pearls from Aerial Fishing.<br>- Farming cycles occur every 1 minute instead of every 5 minutes.	- 从采矿、钓鱼、伐木、采集草药、爆破采矿和农业合同中，你获得3倍于正常数量的资源。这些额外资源不提供额外经验值。<br>- 从空中钓鱼中获得的莫尔奇珍珠数量变为3倍。<br>- 农业周期变为每1分钟一次，而不是每5分钟一次。	interface	cachedump	cachedump
+- You receive 3 times the normal amount of resources from Mining, Fishing, Woodcutting, Harvesting Herbs, Blast Mining and Farming Contracts. These additional resources do not grant bonus XP.<br>- You receive 3 times as many Molch Pearls from Aerial Fishing.<br>- Farming cycles occur every 1 minute instead of every 5 minutes.	- 从采矿、钓鱼、伐木、采集草药、爆破采矿和农业合约中，你获得3倍于正常数量的资源。这些额外资源不提供额外经验值。<br>- 从空中钓鱼中获得的莫尔奇珍珠数量变为3倍。<br>- 农业周期变为每1分钟一次，而不是每5分钟一次。	interface	cachedump	cachedump
 Hardcore Harvester	硬核收割者	interface	cachedump	cachedump
 - All Wintertodt Crates and resources gathered from Mining, Fishing, Woodcutting, Harvesting Crops and Blast Mining are automatically sent to the bank.	- 所有冬将军的板条箱，以及从采矿、钓鱼、伐木、采集作物和爆破采矿中获得的资源，都会自动存入银行。	interface	cachedump	cachedump
 Arcane Courier	奥术信使	interface	cachedump	cachedump
-- When receiving Slayer tasks you can choose what you are assigned, this allows you to select the same task back-to-back.<br>- When receiving Farming contracts, you can now choose what you are assigned however, you cannot choose the same contract back-to-back.	- 接受杀戮任务时，你可以选择被分配的任务，这允许你连续选择相同的任务。<br>- 接受农业合同时，你现在可以选择被分配的任务，但不能连续选择相同的合同。	interface	cachedump	cachedump
+- When receiving Slayer tasks you can choose what you are assigned, this allows you to select the same task back-to-back.<br>- When receiving Farming contracts, you can now choose what you are assigned however, you cannot choose the same contract back-to-back.	- 接受杀戮任务时，你可以选择被分配的任务，这允许你连续选择相同的任务。<br>- 接受农业合约时，你现在可以选择被分配的任务，但不能连续选择相同的合约。	interface	cachedump	cachedump
 Unnatural Selection	非自然选择	interface	cachedump	cachedump
 - You receive 2x XP in Smithing, Cooking, Firemaking, Herblore, Fletching, Crafting and Construction.<br>- This stacks with any existing XP multipliers.	- 你在锻造、烹饪、生火、草药学、制箭、制作和建筑技能中获得2倍经验值。<br>- 此效果可与任何现有的经验倍率叠加。	interface	cachedump	cachedump
 Eye of the Artisan	工匠之眼	interface	cachedump	cachedump
@@ -27101,11 +27101,11 @@ Current Score	当前得分	interface	cachedump	cachedump
 Time Left : 20 Mins	剩余时间：20 分钟	interface	cachedump	cachedump
 Next Game In :	下一局开始于：	interface	cachedump	cachedump
 Players waiting	等待中的玩家	interface	cachedump	cachedump
-Deadman is a <col=ffffff>time-limited game mode</col>. Everyone starts with a <col=ffffff>fresh save</col> which can only be used on a Deadman: Annihilation world. Beware of other players, for the <col=ffffff>majority of Gielinor is dangerous</col>!<br><br>The aim of Deadman is to <col=ffffff>acquire Deadman Points</col> which can be used to purchase <col=ffffff>rewards in the main game</col> at the end of the event. You can find more detail on <col=ffffff>how to earn Deadman Points</col> by <col=ffffff>clicking the Skull icon</col><br>under the Quest tab.<br><br>To begin your journey in Deadman, use the <col=ffffff>Get Started</col> button below. Otherwise you can use the <col=ffffff>Exit</col> button to logout.	死亡联赛是一个<col=ffffff>限时游戏模式</col>。每位玩家都从一个<col=ffffff>全新存档</col>开始，该存档只能在死亡联赛：湮灭世界中使用。小心其他玩家，因为<col=ffffff>吉列诺的大部分地区都很危险</col>！<br><br>死亡联赛的目标是<col=ffffff>获取死亡联赛点数</col>，这些点数可在活动结束时用于购买<col=ffffff>主游戏中的奖励</col>。你可以通过<col=ffffff>点击任务标签页下的头骨图标</col><col=ffffff>来查找关于</col>如何赚取死亡联赛点数<br>的更多细节。<br><br>要开始你的死亡联赛之旅，请使用下方的<col=ffffff>开始</col>按钮。或者，你也可以使用<col=ffffff>退出</col>按钮登出。	interface	cachedump	cachedump
-<col=ffffff>Experience</col> gained in Deadman is significantly boosted. <col=ffffff>Drop rates</col> of unique items are also <col=ffffff>significantly buffed</col>. Some <col=ffffff>quests are completed automatically</col> upon logging in.<br><br>In <col=ffffff>guarded areas</col>, other players <col=ffffff>can't attack you</col>. Guarded areas are indicated by a red circle over the skull icon.<br><br><col=ffffff>Logging out</col> outside of a guarded area will take <col=ffffff>7 seconds</col>. <col=ffffff>Teleporting</col> when skulled will also take <col=ffffff>7 seconds</col>. You receive a <col=ffffff>1 minute grace period </col>when killing another player in a single combat zone. This is lost when logging out or teleporting.	在死亡联赛中获得的<col=ffffff>经验值</col>会大幅提升。独特物品的<col=ffffff>掉落率</col>也<col=ffffff>显著提高</col>。登录后，部分<col=ffffff>任务会自动完成</col>。<br><br>在<col=ffffff>安全区域</col>内，其他玩家<col=ffffff>无法攻击你</col>。安全区域由头骨图标上的红色圆圈标示。<br><br>在安全区域外<col=ffffff>登出</col>需要<col=ffffff>7秒</col>。处于头骨状态时<col=ffffff>传送</col>也需要<col=ffffff>7秒</col>。在单一战斗区域击杀另一名玩家后，你会获得<col=ffffff>1分钟的宽限期</col>。登出或传送会失去此宽限期。	interface	cachedump	cachedump
-The Deadman's skull can be used to <col=ffffff>purchase sigils</col> and unlocks with <col=ffffff>Skull Points</col> you earn. For every <col=ffffff>Deadman Point</col> you earn, you'll also receive a <col=ffffff>Skull Point</col>.<br><br><col=ffffff>Sigils</col> are powerful enhancements similar to League Relics. They provide XP boosts, combat boosts and other benefits. Some sigils are <col=ffffff>unlocked permanently</col>, while others must be <col=ffffff>attuned</col> to take effect. You can have up to <col=ffffff>three PvP combat sigils attuned</col> at the same time.<br><br>You can view the state of all sigils through the <col=ffffff>unlocks view</col> on the <col=ffffff>Deadman's Skull</col>. You <col=ffffff>can also toggle</col> those that allow it through the <col=ffffff>toggle section</col> of the <col=ffffff>unlocks view</col>.	死亡联赛头骨可用于使用你赚取的<col=ffffff>头骨点数</col>来<col=ffffff>购买印记</col>和解锁内容。每获得一个<col=ffffff>死亡联赛点数</col>，你也会获得一个<col=ffffff>头骨点数</col>。<br><br><col=ffffff>印记</col>是类似于联赛遗物的强大增强效果。它们提供经验值加成、战斗加成和其他好处。有些印记是<col=ffffff>永久解锁</col>的，而另一些则必须<col=ffffff>调谐</col>后才能生效。你最多可以同时<col=ffffff>调谐三个PvP战斗印记</col>。<br><br>你可以通过<col=ffffff>死亡联赛头骨</col>上的<col=ffffff>解锁视图</col>查看所有印记的状态。你也可以通过<col=ffffff>解锁视图</col>的<col=ffffff>开关部分</col><col=ffffff>切换</col>允许这样做的印记。	interface	cachedump	cachedump
-To help you get started, you'll receive <col=ffffff>60 minutes of immunity</col> before anyone can attack you. Speak to the <col=ffffff>Doomsayer</col> in Lumbridge to waive your immunity and get on with the killing!<br><br>Once you reach <col=ffffff>combat levels 61, 81 and 96</col>, you will need to move to a higher level bracket world. Each time you move up a bracket, you'll be granted a further <col=ffffff>60 minutes of PvP immunity</col>. <br><br>You'll receive a <col=ffffff>Deadman Starter Pack</col> which holds some handy items for you.	为了帮助你起步，你会获得<col=ffffff>60分钟的免疫时间</col>，在此期间任何人都无法攻击你。与仑桥镇的<col=ffffff>厄运预言者</col>交谈可以放弃免疫，开始杀戮！<br><br>一旦你达到<col=ffffff>战斗等级61、81和96</col>，你将需要转移到更高等级段的世界。每次提升等级段，你都会获得额外的<col=ffffff>60分钟PvP免疫时间</col>。<br><br>你会收到一个<col=ffffff>死亡联赛新手包</col>，里面有一些方便的物品。	interface	cachedump	cachedump
-Beware, at 02:00, 10:00 and 19:00 UTC, a <col=ffffff>Breach</col> will occur, where deadly monsters spawn. You can earn <col=ffffff>unique loot and Deadman Points</col> by fighting these monsters. You can check the next breach time through the <col=ffffff>Breach Check option</col> on the <col=ffffff>Deadman's Skull</col>.<br><br>Speak to <col=ffffff>Nigel</col> in the Lumbridge Graveyard if you seek further information.	注意，在世界协调时间02:00、10:00和19:00，会发生<col=ffffff>裂隙</col>事件，届时会生成致命的怪物。通过战斗这些怪物，你可以获得<col=ffffff>独特战利品和死亡联赛点数</col>。你可以通过<col=ffffff>死亡联赛头骨</col>上的<col=ffffff>检查裂隙选项</col>查看下一次裂隙的时间。<br><br>如需更多信息，请与仑桥镇墓地的<col=ffffff>奈杰尔</col>交谈。	interface	cachedump	cachedump
+Deadman is a <col=ffffff>time-limited game mode</col>. Everyone starts with a <col=ffffff>fresh save</col> which can only be used on a Deadman: Annihilation world. Beware of other players, for the <col=ffffff>majority of Gielinor is dangerous</col>!<br><br>The aim of Deadman is to <col=ffffff>acquire Deadman Points</col> which can be used to purchase <col=ffffff>rewards in the main game</col> at the end of the event. You can find more detail on <col=ffffff>how to earn Deadman Points</col> by <col=ffffff>clicking the Skull icon</col><br>under the Quest tab.<br><br>To begin your journey in Deadman, use the <col=ffffff>Get Started</col> button below. Otherwise you can use the <col=ffffff>Exit</col> button to logout.	一条命模式是一个<col=ffffff>限时游戏模式</col>。每位玩家都从一个<col=ffffff>全新存档</col>开始，该存档只能在一条命模式：湮灭世界中使用。小心其他玩家，因为<col=ffffff>吉列诺的大部分地区都很危险</col>！<br><br>一条命模式的目标是<col=ffffff>获取一条命模式点数</col>，这些点数可在活动结束时用于购买<col=ffffff>主游戏中的奖励</col>。你可以通过<col=ffffff>点击任务标签页下的头骨图标</col><col=ffffff>来查找关于</col>如何赚取一条命模式点数<br>的更多细节。<br><br>要开始你的一条命模式之旅，请使用下方的<col=ffffff>开始</col>按钮。或者，你也可以使用<col=ffffff>退出</col>按钮登出。	interface	cachedump	cachedump
+<col=ffffff>Experience</col> gained in Deadman is significantly boosted. <col=ffffff>Drop rates</col> of unique items are also <col=ffffff>significantly buffed</col>. Some <col=ffffff>quests are completed automatically</col> upon logging in.<br><br>In <col=ffffff>guarded areas</col>, other players <col=ffffff>can't attack you</col>. Guarded areas are indicated by a red circle over the skull icon.<br><br><col=ffffff>Logging out</col> outside of a guarded area will take <col=ffffff>7 seconds</col>. <col=ffffff>Teleporting</col> when skulled will also take <col=ffffff>7 seconds</col>. You receive a <col=ffffff>1 minute grace period </col>when killing another player in a single combat zone. This is lost when logging out or teleporting.	在一条命模式中获得的<col=ffffff>经验值</col>会大幅提升。独特物品的<col=ffffff>掉落率</col>也<col=ffffff>显著提高</col>。登录后，部分<col=ffffff>任务会自动完成</col>。<br><br>在<col=ffffff>安全区域</col>内，其他玩家<col=ffffff>无法攻击你</col>。安全区域由头骨图标上的红色圆圈标示。<br><br>在安全区域外<col=ffffff>登出</col>需要<col=ffffff>7秒</col>。处于头骨状态时<col=ffffff>传送</col>也需要<col=ffffff>7秒</col>。在单一战斗区域击杀另一名玩家后，你会获得<col=ffffff>1分钟的宽限期</col>。登出或传送会失去此宽限期。	interface	cachedump	cachedump
+The Deadman's skull can be used to <col=ffffff>purchase sigils</col> and unlocks with <col=ffffff>Skull Points</col> you earn. For every <col=ffffff>Deadman Point</col> you earn, you'll also receive a <col=ffffff>Skull Point</col>.<br><br><col=ffffff>Sigils</col> are powerful enhancements similar to League Relics. They provide XP boosts, combat boosts and other benefits. Some sigils are <col=ffffff>unlocked permanently</col>, while others must be <col=ffffff>attuned</col> to take effect. You can have up to <col=ffffff>three PvP combat sigils attuned</col> at the same time.<br><br>You can view the state of all sigils through the <col=ffffff>unlocks view</col> on the <col=ffffff>Deadman's Skull</col>. You <col=ffffff>can also toggle</col> those that allow it through the <col=ffffff>toggle section</col> of the <col=ffffff>unlocks view</col>.	一条命模式头骨可用于使用你赚取的<col=ffffff>头骨点数</col>来<col=ffffff>购买印记</col>和解锁内容。每获得一个<col=ffffff>一条命模式点数</col>，你也会获得一个<col=ffffff>头骨点数</col>。<br><br><col=ffffff>印记</col>是类似于联赛遗物的强大增强效果。它们提供经验值加成、战斗加成和其他好处。有些印记是<col=ffffff>永久解锁</col>的，而另一些则必须<col=ffffff>调谐</col>后才能生效。你最多可以同时<col=ffffff>调谐三个PvP战斗印记</col>。<br><br>你可以通过<col=ffffff>一条命模式头骨</col>上的<col=ffffff>解锁视图</col>查看所有印记的状态。你也可以通过<col=ffffff>解锁视图</col>的<col=ffffff>开关部分</col><col=ffffff>切换</col>允许这样做的印记。	interface	cachedump	cachedump
+To help you get started, you'll receive <col=ffffff>60 minutes of immunity</col> before anyone can attack you. Speak to the <col=ffffff>Doomsayer</col> in Lumbridge to waive your immunity and get on with the killing!<br><br>Once you reach <col=ffffff>combat levels 61, 81 and 96</col>, you will need to move to a higher level bracket world. Each time you move up a bracket, you'll be granted a further <col=ffffff>60 minutes of PvP immunity</col>. <br><br>You'll receive a <col=ffffff>Deadman Starter Pack</col> which holds some handy items for you.	为了帮助你起步，你会获得<col=ffffff>60分钟的免疫时间</col>，在此期间任何人都无法攻击你。与仑桥镇的<col=ffffff>厄运预言者</col>交谈可以放弃免疫，开始杀戮！<br><br>一旦你达到<col=ffffff>战斗等级61、81和96</col>，你将需要转移到更高等级段的世界。每次提升等级段，你都会获得额外的<col=ffffff>60分钟PvP免疫时间</col>。<br><br>你会收到一个<col=ffffff>一条命模式新手包</col>，里面有一些方便的物品。	interface	cachedump	cachedump
+Beware, at 02:00, 10:00 and 19:00 UTC, a <col=ffffff>Breach</col> will occur, where deadly monsters spawn. You can earn <col=ffffff>unique loot and Deadman Points</col> by fighting these monsters. You can check the next breach time through the <col=ffffff>Breach Check option</col> on the <col=ffffff>Deadman's Skull</col>.<br><br>Speak to <col=ffffff>Nigel</col> in the Lumbridge Graveyard if you seek further information.	注意，在世界协调时间02:00、10:00和19:00，会发生<col=ffffff>裂隙</col>事件，届时会生成致命的怪物。通过战斗这些怪物，你可以获得<col=ffffff>独特战利品和一条命模式点数</col>。你可以通过<col=ffffff>一条命模式头骨</col>上的<col=ffffff>检查裂隙选项</col>查看下一次裂隙的时间。<br><br>如需更多信息，请与仑桥镇墓地的<col=ffffff>奈杰尔</col>交谈。	interface	cachedump	cachedump
 Lid	盖子	interface	cachedump	cachedump
 THE GODFATHER<br>ATTACKED US.<br> WE HAVE<br>FLED TO SAFETY.<br> IF YOU ARE LOYAL TO <br> HER MAJESTY, FIND<br>US BY USING<br>COORDINATES<br>AIR DLR DJQ AJS	教父<br>攻击了我们。<br> 我们已<br>逃往安全之处。<br> 若你忠于<br>女王陛下，请使用<br>坐标<br>AIR DLR DJQ AJS<br>找到我们	interface	cachedump	cachedump
 COSMIC<br>RUNEe<br>ALTAR	宇宙<br>符文<br>祭坛	interface	cachedump	cachedump
@@ -28209,8 +28209,8 @@ Woodcutting Guild in Hosidius.	霍西迪乌斯城的伐木公会。	interface	ca
 Between Nardah and the Agility Pyramid.	在那尔达城和敏捷金字塔之间。	interface	cachebonus	table15
 Graveyard of Heroes in Shayzien.	谢兹恩城的英雄墓地。	interface	cachebonus	table15
 On the bridge in Falador Park.	在法拉多公园的桥上。	interface	cachebonus	table15
-Deadman Reward Store	死亡联赛奖励商店	interface	cachebonus	table39
-Welcome to the Deadman Reward Store.	欢迎来到死亡联赛奖励商店。	interface	cachebonus	table39
+Deadman Reward Store	一条命模式奖励商店	interface	cachebonus	table39
+Welcome to the Deadman Reward Store.	欢迎来到一条命模式奖励商店。	interface	cachebonus	table39
 Gnome ball field in the Gnome Stronghold.	地精要塞的地精球场。	interface	cachebonus	table15
 Brother Kojo in the Clock Tower.	钟楼里的科乔修士。	interface	cachebonus	table15
 Talk to Miner Magnus on Miscellania, east of the fairy ring CIP.	与仙子环CIP东边的米斯凯尼亚矿工马格努斯交谈。	interface	cachebonus	table15
@@ -29460,7 +29460,7 @@ Whenever you get an Aquanite task, it will be a bigger task.	每当你获得水�
 Can of Wyrms	蛇龙罐	interface	cachebonus	table117
 Whenever you get an Wyrm task, it will be a bigger task.	每当你获得蛇龙任务时，任务的目标数量将会增加。	interface	cachebonus	table117
 Nieve and Duradel will be able to assign Gryphons as your task.	尼芙和杜拉德尔将能够分配狮鹫作为你的任务。	interface	cachebonus	table117
-Deadman's Skull Store	死亡联赛头骨商店	interface	cachebonus	table39
+Deadman's Skull Store	一条命模式头骨商店	interface	cachebonus	table39
 Welcome to the Deadman's Skull Store.	欢迎来到亡灵头骨商店。	interface	cachebonus	table39
 Absolutely Slayin'	绝对杀戮	interface	cachebonus	table117
 Learn how to combine the Slayer skillcape hood (with level 99 Slayer) with your Slayer helmet to show your mastery while slaying.	学习如何将杀戮技能斗篷兜帽（需要99级杀戮）与你的杀戮头盔组合，以展示你在杀戮中的大师身份。	interface	cachebonus	table117
@@ -32552,7 +32552,7 @@ Return to the Temple	返回神庙	interface	wiki_rescrape	wiki_rescrape
 Quest: Sleeping Giants (Members Only)	任务：沉睡的巨人（仅限会员）	interface	wiki_rescrape	wiki_rescrape
 A log basket and sturdy harness will allow it to hold logs.	原木篮和坚固背带可以让它携带原木。	interface	wiki_rescrape	wiki_rescrape
 Fight Arena: Bouncer	战斗竞技场：保镖	interface	wiki_rescrape	wiki_rescrape
-Help Chase & Talia at Ice Mountain to unlock a canine companion! Or sail over to Dognose Island to sample an unusual drink in our second quest of the week: Crab Quest!	在冰山帮助蔡斯和塔莉亚，解锁一位犬类伙伴！或者航行到多格诺斯岛，在我们本周的第二个任务：蟹之任务中品尝一种不寻常的饮品！	interface	wiki_rescrape	wiki_rescrape
+Help Chase & Talia at Ice Mountain to unlock a canine companion! Or sail over to Dognose Island to sample an unusual drink in our second quest of the week: Crab Quest!	在冰山帮助蔡斯和塔莉亚，解锁一位犬类伙伴！或者航行到多格诺斯岛，在我们本周的第二个任务：螃蟹任务中品尝一种不寻常的饮品！	interface	wiki_rescrape	wiki_rescrape
 Investigating	调查中	interface	wiki_rescrape	wiki_rescrape
 Retrieving the orbs	取回宝珠	interface	wiki_rescrape	wiki_rescrape
 Jon, he can be found outside of the Sheared Ram pub.	乔恩，他就在剪毛公羊酒馆外面。	interface	wiki_rescrape	wiki_rescrape
@@ -33311,7 +33311,7 @@ Quest: Gertrude's Cat (Members Only)	任务：格特鲁德的猫（仅限会员�
 Drag Rope onto the + button to create tab 9	将绳子拖到+按钮上以创建第9个标签页	interface	wiki_rescrape	wiki_rescrape
 Ramarno departs for his workshop.	拉马诺前往他的工作室。	interface	wiki_rescrape	wiki_rescrape
 Perhaps you need another player's help...?	也许你需要另一位玩家的帮助……？	interface	wiki_rescrape	wiki_rescrape
-Champions' guild stepping stones	勇士公会踏脚石	interface	wiki_rescrape	wiki_rescrape
+Champions' guild stepping stones	冠军公会踏脚石	interface	wiki_rescrape	wiki_rescrape
 Helping Felkrash	帮助费尔克拉什	interface	wiki_rescrape	wiki_rescrape
 You just completed the task Sticks and stones!	你刚刚完成了任务棍子和石头！	interface	wiki_rescrape	wiki_rescrape
 1 x Scarecrow	1 x 稻草人	interface	wiki_rescrape	wiki_rescrape
@@ -33722,7 +33722,7 @@ Solving the schematic	解算示意图	interface	wiki_rescrape	wiki_rescrape
 Cargo: Crate of logs	货物：装有原木的箱	interface	wiki_rescrape	wiki_rescrape
 How many sets of bolts to enchant?	要附魔多少组弩箭？	interface	wiki_rescrape	wiki_rescrape
 Gnome Crunchies	地精克伦奇	interface	wiki_rescrape	wiki_rescrape
-The Chronicle for teleports to Champions' Guild	用于传送到勇士公会的编年史	interface	wiki_rescrape	wiki_rescrape
+The Chronicle for teleports to Champions' Guild	用于传送到冠军公会的编年史	interface	wiki_rescrape	wiki_rescrape
 Teleport to Jaldraocht Pyramid. Camulet, Pollnivneach house teleport	传送到贾尔德洛克金字塔。骆驼护符，波尼尼镇房屋传送	interface	wiki_rescrape	wiki_rescrape
 1. Basics	1. 基础	interface	wiki_rescrape	wiki_rescrape
 A weapon and armour (melee recommended)	武器和盔甲（推荐近战）	interface	wiki_rescrape	wiki_rescrape
@@ -34715,7 +34715,7 @@ A Mort'ton teleport or Barrows teleport tablet	莫顿镇传送卷轴或巴罗斯
 Members: Obligator	会员：义务者	interface	wiki_rescrape	wiki_rescrape
 Find a sealed crate off the eastern coast of Ape Atoll and sample the contents.	在猿猴岛的东海岸外找到一只密封箱并取样其内容物。	interface	wiki_rescrape	wiki_rescrape
 Draynor Teleport Tablet	德雷诺传送石板	interface	wiki_rescrape	wiki_rescrape
-Farming Contract	农业合同	interface	wiki_rescrape	wiki_rescrape
+Farming Contract	农业合约	interface	wiki_rescrape	wiki_rescrape
 Find the visitors book for the Port Roberts jail.	找到罗伯特港监狱的访客登记簿。	interface	wiki_rescrape	wiki_rescrape
 Ghostly robe (top)	幽灵长袍（上衣）	interface	wiki_rescrape	wiki_rescrape
 Use your spyglass to get a good view of the market in Rellekka from the north.	用你的望远镜从北面好好观察雷勒卡城的集市。	interface	wiki_rescrape	wiki_rescrape
@@ -34885,7 +34885,7 @@ Use your spyglass to get a good view of the castle on Etceteria from the east.	�
 Use the controls on the side-panel	使用侧面板上的控制装置	interface	wiki_rescrape	wiki_rescrape
 (Island) Hazelmere's home	（岛屿）黑兹尔米尔的家	interface	wiki_rescrape	wiki_rescrape
 Test the currents south east of Rantz's cave.	测试兰茨洞穴东南方的水流。	interface	wiki_rescrape	wiki_rescrape
-Farming contract	农业合同	interface	wiki_rescrape	wiki_rescrape
+Farming contract	农业合约	interface	wiki_rescrape	wiki_rescrape
 You must visit Keldagrim before you are allowed to ride mine carts.	你必须先到访凯尔达格林城，才能乘坐矿车。	interface	wiki_rescrape	wiki_rescrape
 Finally, you can see your available bank space and access bank settings here. In the bank settings, you will find various options such as one that allows you to fill your bank with bank fillers, or one that allows you to lock inventory slots you don't want to deposit. One even hides the bank tutorial button!	最后，你可以在这里查看可用的银行空间并访问银行设置。在银行设置中，你会找到各种选项，例如允许你用银行账户填充物填满银行的选项，或允许你锁定不想存入的物品栏槽位的选项。甚至还有一个选项可以隐藏银行教程按钮！	interface	wiki_rescrape	wiki_rescrape
 Drag the bank filler to tab 1	将银行账户填充物拖到标签页1	interface	wiki_rescrape	wiki_rescrape
@@ -35137,7 +35137,7 @@ Skillcape<br>See Captain Harlan in Lumbridge	技能斗篷<br>在仑桥镇找哈�
 Mystic staves	秘术法杖	interface	wiki_rescrape	wiki_rescrape
 Zeal<br>Increases your defence by 25%, strength by 28%, and attack by 25%.	狂热<br>使你的防御提高25%，力量提高28%，攻击提高25%。	interface	wiki_rescrape	wiki_rescrape
 Rock-shell armour	岩壳盔甲	interface	wiki_rescrape	wiki_rescrape
-Roasted chompy	烤奇姆皮	interface	wiki_rescrape	wiki_rescrape
+Roasted chompy	烤食人鸟	interface	wiki_rescrape	wiki_rescrape
 To smith an item, first gather the ore required for the type of metal you want to smith. This is shown in the Smelting tab on the left. Ores can be mined using the	要锻造物品，首先收集你想要锻造的金属类型所需的矿石。这显示在左侧的冶炼标签页中。矿石可以使用	interface	wiki_rescrape	wiki_rescrape
 Crafting Shops, such as the one in Al Kharid, sell basic tools required for crafting items, including Needles, Thread and various jewellery moulds.	制作商店，例如阿尔卡里德城的那家，出售制作物品所需的基本工具，包括针、线和各种首饰模具。	interface	wiki_rescrape	wiki_rescrape
 Steel shortswords<br>1 bar	钢短剑<br>1个锭	interface	wiki_rescrape	wiki_rescrape
@@ -35190,7 +35190,7 @@ Range, such as the one in Lumbridge Castle.	炉灶，例如仑桥镇城堡中的
 Archery Shops, such as the one in Varrock. Captain Harlan outside Lumbridge Castle also offers basic ammunition to get started.	弓箭商店，例如维洛克城的那家。仑桥镇城堡外的哈兰队长也提供基本弹药供你起步。	interface	wiki_rescrape	wiki_rescrape
 Zanaris master	扎纳里斯城大师	interface	wiki_rescrape	wiki_rescrape
 Maximum crewmates: 2	最大船员数：2	interface	wiki_rescrape	wiki_rescrape
-Keris dagger	克里西斯弯刀	interface	wiki_rescrape	wiki_rescrape
+Keris dagger	克里西斯匕首	interface	wiki_rescrape	wiki_rescrape
 Shayzien greaves (3)<br>3 bars	谢兹恩护腿 (3)<br>3个锭	interface	wiki_rescrape	wiki_rescrape
 Level 3 Enchant	3级附魔	interface	wiki_rescrape	wiki_rescrape
 To get started, first complete the	要开始，首先完成	interface	wiki_rescrape	wiki_rescrape
@@ -35353,7 +35353,7 @@ Black honey buzzards<br>Habitat: Woodland	黑蜂鹰<br>栖息地：林地	interf
 The Gwenith Glide - Porth Gwenith	格温尼斯滑翔 - 格温尼斯港	interface	wiki_rescrape	wiki_rescrape
 Maximum rooms: 38	最大房间数：38	interface	wiki_rescrape	wiki_rescrape
 God staves	神杖	interface	wiki_rescrape	wiki_rescrape
-Pyramid Plunder - Room 5	金字塔掠夺物 - 第 5 房间	interface	wiki_rescrape	wiki_rescrape
+Pyramid Plunder - Room 5	金字塔掠夺 - 第 5 房间	interface	wiki_rescrape	wiki_rescrape
 To restore Hitpoints in combat, simply eat food and drink certain potions. Select the	要在战斗中恢复生命值，只需吃食物并饮用某些药水。选择	interface	wiki_rescrape	wiki_rescrape
 8 Air runes per essence	每份精华 8 个风符石	interface	wiki_rescrape	wiki_rescrape
 Marlin: Restores 24 Hitpoints	马林鱼：恢复 24 生命值	interface	wiki_rescrape	wiki_rescrape
@@ -35409,7 +35409,7 @@ Wasp darts	黄蜂飞镖	interface	wiki_rescrape	wiki_rescrape
 Harpie bug lanterns<br>Not a light source	鹰身女妖虫灯笼<br>不是光源	interface	wiki_rescrape	wiki_rescrape
 Killer wasps<br>Habitat: Woodland	杀手黄蜂<br>栖息地：林地	interface	wiki_rescrape	wiki_rescrape
 To assign crew, you first need to recruit them at the location shown in the Crewmates tab. Then, speak to a	要分配船员，你首先需要在船员标签页所示的位置招募他们。然后，与	interface	wiki_rescrape	wiki_rescrape
-Pyramid Plunder - Room 8	金字塔掠夺物 - 第 8 房间	interface	wiki_rescrape	wiki_rescrape
+Pyramid Plunder - Room 8	金字塔掠夺 - 第 8 房间	interface	wiki_rescrape	wiki_rescrape
 To get started, complete the	要开始，完成	interface	wiki_rescrape	wiki_rescrape
 to create Bow Strings and the	来制作弓弦，以及	interface	wiki_rescrape	wiki_rescrape
 Wrath runes	愤怒符石	interface	wiki_rescrape	wiki_rescrape
@@ -35491,7 +35491,7 @@ All: Unlock access to new areas, resources and creatures.	全部：解锁新区�
 Maximum rooms: 34	最大房间数：34	interface	wiki_rescrape	wiki_rescrape
 Shayzien boots (4)<br>1 bar	谢兹恩靴 (4)<br>1 锭	interface	wiki_rescrape	wiki_rescrape
 Lay up to 3 traps at a time	一次最多可放置3个陷阱	interface	wiki_rescrape	wiki_rescrape
-Pyramid Plunder - Room 3	金字塔掠夺物 - 第 3 房间	interface	wiki_rescrape	wiki_rescrape
+Pyramid Plunder - Room 3	金字塔掠夺 - 第 3 房间	interface	wiki_rescrape	wiki_rescrape
 2 Mind runes per essence	每块精华可制作2枚心灵符石	interface	wiki_rescrape	wiki_rescrape
 Maximum crewmates: 4	最大船员数：4	interface	wiki_rescrape	wiki_rescrape
 To activate a Prayer, open the	要激活祈祷，请打开	interface	wiki_rescrape	wiki_rescrape
@@ -35534,7 +35534,7 @@ Seers' Village Flax Keeper	先知村亚麻管理员	interface	wiki_rescrape	wiki
 You don't have enough blessed wine to sacrifice any more shards	你没有足够的祝福之酒来献祭更多碎片了	interface	wiki_rescrape	wiki_rescrape
 Graceful Hood:  +3%	优雅兜帽：+3%	interface	wiki_rescrape	wiki_rescrape
 Boat armour: +200	船体护甲：+200	interface	wiki_rescrape	wiki_rescrape
-Deadman Points	死亡联赛积分	interface	wiki_rescrape	wiki_rescrape
+Deadman Points	一条命模式积分	interface	wiki_rescrape	wiki_rescrape
 Prayer of Deliverance	解救祈祷	interface	wiki_rescrape	wiki_rescrape
 Alfonse went and sold all the fish again so now we need more. Looking for someone to pick some up from Musa Point.	阿尔方斯又把所有鱼都卖掉了，所以我们现在需要更多。正在找人去穆萨角取一些回来。	interface	wiki_rescrape	wiki_rescrape
 You can do so by either clicking<br>in the game world or on your minimap.	你可以通过点击<br>游戏世界或小地图来完成。	interface	wiki_rescrape	wiki_rescrape
@@ -35725,7 +35725,7 @@ You pour some blessed sunfire wine into the libation<br>bowl.	你将一些祝福
 Entering the Dreamland	进入梦境	interface	wiki_rescrape	wiki_rescrape
 To start 'A Tail of Two Cats' you must have:	要开始“双猫记”，你必须具备：	interface	wiki_rescrape	wiki_rescrape
 Boss kill-count messages that you receive in future will not be<br>blocked by the spam filter.	你今后收到的首领击杀数消息将不会<br>被垃圾信息过滤器屏蔽。	interface	wiki_rescrape	wiki_rescrape
-You have one@or4@ bond in your inventory@or4@, bank@or4@ & bond pouch@or4@.	你的物品栏@or4@、银行@or4@和会员债券袋@or4@中共有一张@or4@会员债券。	interface	wiki_rescrape	wiki_rescrape
+You have one@or4@ bond in your inventory@or4@, bank@or4@ & bond pouch@or4@.	你的物品栏@or4@、银行@or4@和债券袋@or4@中共有一张@or4@债券。	interface	wiki_rescrape	wiki_rescrape
 T: Barrows	T：巴罗斯墓穴	interface	wiki_rescrape	wiki_rescrape
 Achievement gallery: @ttip_list@(empty)	成就画廊：@ttip_list@（空）	interface	wiki_rescrape	wiki_rescrape
 R: Harmony Island	R：和谐岛	interface	wiki_rescrape	wiki_rescrape
@@ -35815,7 +35815,7 @@ That skull looks scary. I've got no reason to take it, I think I'll leave<br>it 
 Henceforth it will gather up random metal items while you've got it	从今以后，只要你带着它，它就会收集随机的金属物品	interface	wiki_rescrape	wiki_rescrape
 If Burial at Sea and the ability to go deep sea diving are added, should we add new low- and mid-level Slayer areas as described in the blog? These would feature higher level variants of Cave Crawlers and Infernal Mages (with their own Superior variants and loot tables) as well as regular Jellies.	如果加入海葬和深海潜水能力，我们是否应该按博客所述添加新的低中级杀戮区域？这些区域将包含更高等级的洞穴爬虫和地狱法师变种（拥有各自的高级变种和战利品表）以及普通的果冻怪。	interface	wiki_rescrape	wiki_rescrape
 Rich Man: Events	富人：事件	interface	wiki_rescrape	wiki_rescrape
-To gain entry into the Champions' Guild, you'll need to prove your<br>worth by earning 32 Quest Points. Quest Points are earned by<br>completing quests.	要进入勇士公会，你需要通过获得32点任务点数来证明<br>你的价值。任务点数通过<br>完成任务获得。	interface	wiki_rescrape	wiki_rescrape
+To gain entry into the Champions' Guild, you'll need to prove your<br>worth by earning 32 Quest Points. Quest Points are earned by<br>completing quests.	要进入冠军公会，你需要通过获得32点任务点数来证明<br>你的价值。任务点数通过<br>完成任务获得。	interface	wiki_rescrape	wiki_rescrape
 Sprout looks morose, but accepts reality.	小芽看起来很郁闷，但接受了现实。	interface	wiki_rescrape	wiki_rescrape
 I need someone to bring me some tiger shark livers for a recipe I'm working on. I hear tiger sharks can be found around the Menaphite Sea.	我正在研究一个食谱，需要有人给我带一些虎鲨肝脏来。我听说虎鲨可以在梅纳菲特海附近找到。	interface	wiki_rescrape	wiki_rescrape
 Couldn't put Bumpty Numpty back together again...	再也无法把巴普蒂.纳普蒂拼回去了……	interface	wiki_rescrape	wiki_rescrape
@@ -35884,7 +35884,7 @@ Yama (102)	阎魔（102）	interface	wiki_rescrape	wiki_rescrape
 The Mudfoot's Big Adventure quest can be started	可以开始泥脚的大冒险任务了	interface	wiki_rescrape	wiki_rescrape
 Enable-autotele	启用自动传送	interface	wiki_rescrape	wiki_rescrape
 5: Magic	5：魔法	interface	wiki_rescrape	wiki_rescrape
-New Lunar Spells	新月法术	interface	wiki_rescrape	wiki_rescrape
+New Lunar Spells	月之法术	interface	wiki_rescrape	wiki_rescrape
 Quest Month Rewards Poll	任务月奖励投票	interface	wiki_rescrape	wiki_rescrape
 @qj_highlight@Secrets of the North	@qj_highlight@北方的秘密	interface	wiki_rescrape	wiki_rescrape
 Brimhaven compost delivery	布尔哈文镇堆肥运送	interface	wiki_rescrape	wiki_rescrape
@@ -36165,7 +36165,7 @@ You search the body and find a piece of parchment<br>covered in blood.	你搜索
 Any team cape	任意队伍披风	interface	wiki_rescrape	wiki_rescrape
 Q: West Ardougne	问：西阿多尼城	interface	wiki_rescrape	wiki_rescrape
 Sprout gives you a happy look.	小芽向你露出开心的神情。	interface	wiki_rescrape	wiki_rescrape
-You have 0@or4@ bonds in your inventory@or4@, bank@or4@ & bond pouch@or4@. Visit the store@or4@ or buy bonds from other players@or4@.	你的背包@or4@、银行@or4@和会员袋@or4@中共有 0@or4@ 张会员券。请前往商店@or4@或向其他玩家购买会员券@or4@。	interface	wiki_rescrape	wiki_rescrape
+You have 0@or4@ bonds in your inventory@or4@, bank@or4@ & bond pouch@or4@. Visit the store@or4@ or buy bonds from other players@or4@.	你的背包@or4@、银行@or4@和债券袋@or4@中共有 0@or4@ 张债券。请前往商店@or4@或向其他玩家购买债券@or4@。	interface	wiki_rescrape	wiki_rescrape
 Adamantite nails x 16	精金钉 x 16	interface	wiki_rescrape	wiki_rescrape
 Concentrating deeply, you divine that the sceptre has 9<br>charges left.	你凝神专注，占卜出权杖还剩 9<br>次充能。	interface	wiki_rescrape	wiki_rescrape
 Catch Essence or Eclectic Imp	捕捉精华或杂项小恶魔	interface	wiki_rescrape	wiki_rescrape
@@ -36177,7 +36177,7 @@ Current Sea: Feldip Gulf (Ardent Ocean)	当前海域：费迪普海湾（炽热�
 I need a good matey to collect some goods from Brimhaven for me. Don't worry, it's nothing sinister!	我需要一位可靠的好伙伴替我去布尔哈文镇取些货物。别担心，绝不是什么见不得人的事！	interface	wiki_rescrape	wiki_rescrape
 You deliver the crate of pineapples. There is one more<br>crate of this type to deliver.	你交付了装有菠萝的箱。还有一箱<br>此类箱子需要交付。	interface	wiki_rescrape	wiki_rescrape
 Investigating Slepe	调查斯莱普镇	interface	wiki_rescrape	wiki_rescrape
-You've completed this contract already, Go talk to Amy or one of her<br>assistants for another one.	你已经完成了这个契约，去找艾米或她的<br>助理再接一个吧。	interface	wiki_rescrape	wiki_rescrape
+You've completed this contract already, Go talk to Amy or one of her<br>assistants for another one.	你已经完成了这个合约，去找艾米或她的<br>助理再接一个吧。	interface	wiki_rescrape	wiki_rescrape
 Graceful Boots:  +3%	优雅靴： +3%	interface	wiki_rescrape	wiki_rescrape
 However, on this world, no fee is charged.	不过，在这个世界不收取任何费用。	interface	wiki_rescrape	wiki_rescrape
 The crucible is now full of molten metal, it is ready to be poured<br>into the mould jig.	坩埚现在装满了熔融金属，可以倒入<br>模具夹具了。	interface	wiki_rescrape	wiki_rescrape
@@ -36223,7 +36223,7 @@ Hull type: Oak hull	船体类型：橡木船体	interface	wiki_rescrape	wiki_res
 You rub the lantern and a little voice inside squeaks at you:	你摩擦灯笼，里面有个小声音对你吱吱叫道：	interface	wiki_rescrape	wiki_rescrape
 You feel very strange - as if Hazelmere has started poking around<br>in your head. And yet everything seems a lot clearer.	你感觉非常奇怪——仿佛黑兹尔米尔开始在你的<br>脑中探查。然而一切似乎清晰了许多。	interface	wiki_rescrape	wiki_rescrape
 I can start this quest by talking to @qj_highlight@Fred@qj_normal@ at his farm in northern @qj_highlight@Lumbridge@qj_normal@.	我可以通过与@qj_highlight@弗雷德@qj_normal@交谈来开始这个任务，他在@qj_highlight@仑桥镇@qj_normal@北部的农场里。	interface	wiki_rescrape	wiki_rescrape
-Cargo: Crate of ship parts	货物：装有零件的箱船	interface	wiki_rescrape	wiki_rescrape
+Cargo: Crate of ship parts	货物：装有船用零件的箱子	interface	wiki_rescrape	wiki_rescrape
 @qj_highlight@Death Plateau	@qj_highlight@死亡高原	interface	wiki_rescrape	wiki_rescrape
 Bea gives you 73 supply bags in return for your<br>darts.	比娅用73个补给袋换取了你的<br>飞镖。	interface	wiki_rescrape	wiki_rescrape
 You've successfully repaired the bridge.	你成功修复了桥。	interface	wiki_rescrape	wiki_rescrape
@@ -36347,14 +36347,14 @@ Catherby bull shark bounty	凯瑟比镇牛鲨悬赏	interface	wiki_rescrape	wiki
 Starting diplomacy	开始外交	interface	wiki_rescrape	wiki_rescrape
 M: Battlefront	M：战线	interface	wiki_rescrape	wiki_rescrape
 Blue token:	蓝色代币：	interface	wiki_rescrape	wiki_rescrape
-You pry open the crate and take a bottle of sorodamin's<br>bru to sample.	你撬开箱子，取出一瓶sorodamin的<br>bru来品尝。	interface	wiki_rescrape	wiki_rescrape
+You pry open the crate and take a bottle of sorodamin's<br>bru to sample.	你撬开箱子，取出一瓶索罗达明的<br>布鲁酒来品尝。	interface	wiki_rescrape	wiki_rescrape
 Potion of Brassican	卷心菜药水	interface	wiki_rescrape	wiki_rescrape
 You remove the imbued bonus from the item.	你移除了物品的附魔加成。	interface	wiki_rescrape	wiki_rescrape
 A teak cargo hold for larger vessels.	用于大型船只的柚木货舱。	interface	wiki_rescrape	wiki_rescrape
 You need to be level 75 to steal from the gem stall.	你需要达到75级才能从宝石摊位偷窃。	interface	wiki_rescrape	wiki_rescrape
 In the shipyard, you can board your<br>boat using the gangplank.	在船坞，你可以通过跳板登上你的<br>船。	interface	wiki_rescrape	wiki_rescrape
 Use sorting setting	使用排序设置	interface	wiki_rescrape	wiki_rescrape
-The crate contains a bottle of potterington's marrow<br>wine, but you don't take it as you already have one.	箱子里有一瓶potterington的骨髓<br>酒，但你没有拿，因为你已经有一瓶了。	interface	wiki_rescrape	wiki_rescrape
+The crate contains a bottle of potterington's marrow<br>wine, but you don't take it as you already have one.	箱子里有一瓶波特林顿的骨髓<br>葡萄酒，但你没有拿，因为你已经有一瓶了。	interface	wiki_rescrape	wiki_rescrape
 You don't have enough blessed wine to sacrifice any more shards<br>into the libation bowl.	你没有足够的祝福之酒再向奠酒碗中献祭碎片<br>了。	interface	wiki_rescrape	wiki_rescrape
 Steel nails x 32	钢钉 x 32	interface	wiki_rescrape	wiki_rescrape
 You don't have enough room to take anything from this urn.	你没有足够的空间从这个瓮中取走任何东西。	interface	wiki_rescrape	wiki_rescrape
@@ -36431,7 +36431,7 @@ Using the second Treasure Scroll, I managed to find a Mysterious Orb. I should s
 I searched the Phoenix Gang Headquarters and found half of the Shield of Arrav. I took this Shield Half to the Varrock Museum and Curator Haig Halen confirmed it to be genuine. He then gave me two Half-Certificates and agreed to do the same for any Fellow Adventurer able to recover the other Shield Half. At that point, the Fellow Adventurer and I can swap the Half-Certificates to make a Full Certificate each.	我搜查了凤凰帮总部，找到了阿拉夫之盾的一半。我把这半面盾带到维洛克博物馆，馆长海格.哈伦确认它是真品。随后他给了我两张半份证书，并同意为任何能找回另一半盾的冒险伙伴做同样的事。到那时，那位冒险伙伴和我就可以交换半份证书，各自合成一份完整证书。	journal	wiki_rescrape	wiki_rescrape
 The monkey child said its Aunt would give it a new toy if it picked 'loads' of bananas.	小猴子说，如果它摘了“好多”香蕉，它的阿姨就会给它一个新玩具。	journal	wiki_rescrape	wiki_rescrape
 I have five votes so far	目前我已有五票	journal	wiki_rescrape	wiki_rescrape
-That cheeky ogre Rantz has asked me to cook the chompy for him and his kids, and they want it seasoned as well!	那个厚脸皮的食人魔兰茨让我为他和他的孩子们烹饪咀嚼鸟，而且他们还要加调料！	journal	wiki_rescrape	wiki_rescrape
+That cheeky ogre Rantz has asked me to cook the chompy for him and his kids, and they want it seasoned as well!	那个厚脸皮的食人魔兰茨让我为他和他的孩子们烹饪食人鸟，而且他们还要加调料！	journal	wiki_rescrape	wiki_rescrape
 I have been given King Alvis' ancient axe, old and battered though it is.	我得到了阿尔维斯国王的古老斧头，尽管它又旧又破。	journal	wiki_rescrape	wiki_rescrape
 Lubufu has difficulty collecting bait, due to his age. I have offered to help collect bait. Lubufu has accepted.	卢布富因年事已高，收集鱼饵有困难。我主动提出帮忙收集鱼饵。卢布富接受了。	journal	wiki_rescrape	wiki_rescrape
 I managed to distract Bouncer with the severed leg I received from General Khazard, and kill him again. As he died, I found a shadow sword and received 2,000 Slayer XP.	我用卡扎德将军给我的断腿成功分散了保镖的注意力，并再次杀死了他。他死时，我找到了一把暗影之剑，并获得了2,000点杀戮经验。	journal	wiki_rescrape	wiki_rescrape

@@ -5122,7 +5122,7 @@ Might explode if it hits the ground hard enough.	如果撞击地面足够猛烈�
 A heavy package I must deliver for Little Mo.	我必须为小莫运送的沉重包裹。	examine	item	Package
 A pair of familiar looking claws.	一对看起来很熟悉的爪子。	examine	item	Diango's claws
 This bond can be redeemed for membership.	此债券可兑换会员资格。	examine	item	Old school bond
-This bond can be redeemed for membership. It can be made tradeable again through the membership bonds interface.	此债券可兑换会员资格。它可以通过会员债券界面再次变为可交易。	examine	item	Old school bond (untradeable)
+This bond can be redeemed for membership. It can be made tradeable again through the membership bonds interface.	此债券可兑换会员资格。它可以通过债券界面再次变为可交易。	examine	item	Old school bond (untradeable)
 A pack containing 100 bone crossbow bolts.	一包内含100个骨制弩箭。	examine	item	Bone bolt pack
 Ball taken!	球被抢走了！	examine	item	Oddskull
 Triggers mutation in a serpentine helm.	触发蛇形头盔的变异。	examine	item	Tanzanite mutagen
@@ -8218,10 +8218,10 @@ The ashen wood is warm to the touch.	灰烬木摸起来很温暖。	examine	item
 Fire and lightning sizzle in the brazier.	火焰和闪电在火盆中滋滋作响。	examine	item	Purging staff
 He didn't seem like the type to write.	他看起来不像会写字的人。	examine	item	Duradel's notes
 Deadman rug	亡命者地毯。	examine	item	Deadman rug
-A fearsome yet stylish souvenir from Deadman: Armageddon.	一件来自死亡联赛：末日审判的可怕却时尚的纪念品。	examine	item	Armageddon rug
-A scroll which unlocks the Deadman: Armageddon home teleport animation.	一个解锁死亡联赛：末日审判家园传送动画的卷轴。	examine	item	Armageddon teleport scroll
-Take this to Nigel to give the Armadyl Godsword, Volatile Nightmare Staff, Dark Bow or Voidwaker a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为阿玛杜尔神剑、不稳定的梦魇法杖、黑暗弓或虚空觉醒者添加死亡联赛：末日审判外观主题。	examine	item	Armageddon weapon scroll
-Take this to Nigel to give the imbued Saradomin, Guthix or Zamorak Cape a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为被强化的萨拉多明斗篷、古斯斗篷或扎莫拉克斗篷添加死亡联赛：末日审判外观主题。	examine	item	Armageddon cape fabric
+A fearsome yet stylish souvenir from Deadman: Armageddon.	一件来自一条命模式：末日审判的可怕却时尚的纪念品。	examine	item	Armageddon rug
+A scroll which unlocks the Deadman: Armageddon home teleport animation.	一个解锁一条命模式：末日审判家园传送动画的卷轴。	examine	item	Armageddon teleport scroll
+Take this to Nigel to give the Armadyl Godsword, Volatile Nightmare Staff, Dark Bow or Voidwaker a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为阿玛杜尔神剑、不稳定的梦魇法杖、黑暗弓或虚空觉醒者添加一条命模式：末日审判外观主题。	examine	item	Armageddon weapon scroll
+Take this to Nigel to give the imbued Saradomin, Guthix or Zamorak Cape a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为被强化的萨拉多明斗篷、古斯斗篷或扎莫拉克斗篷添加一条命模式：末日审判外观主题。	examine	item	Armageddon cape fabric
 4 doses of blighted overload potion.	4份被污染的过载药水。	examine	item	Blighted overload (4)
 3 doses of blighted overload potion.	3份被污染的过载药水。	examine	item	Blighted overload (3)
 2 doses of blighted overload potion.	2份被污染的过载药水。	examine	item	Blighted overload (2)
@@ -9610,9 +9610,9 @@ Completes the Dragonkin storyline, up to and including Dragon Slayer 2.	完成�
 Completes the Mahjarrat storyline, up to and including Secrets of the North.	完成玛哈加特故事线，包括北方的秘密。	examine	item	Mahjarrat 2 quest lamp
 Completes the Camelot storyline, up to and including King's Ransom including the training.	完成卡美洛城堡故事线，包括国王的赎金及训练。	examine	item	Camelot quest lamp
 Completes Recipe for Disaster, excluding any pre-quest requirements.	完成灾难食谱，不包括任何前置任务要求。	examine	item	Recipe for disaster quest lamp
-Take this to Nigel to give the Toxic Staff of the Dead, Bow of Faerdhinen (c) or Crystal armour a cosmetic theme from Deadman: Annihilation.	把这个交给奈杰尔，可为剧毒死亡法杖、法尔迪宁之弓 (堕落) 或水晶盔甲添加死亡联赛：湮灭外观主题。	examine	item	Annihilation weapon scroll
+Take this to Nigel to give the Toxic Staff of the Dead, Bow of Faerdhinen (c) or Crystal armour a cosmetic theme from Deadman: Annihilation.	把这个交给奈杰尔，可为剧毒死亡法杖、法尔迪宁之弓 (堕落) 或水晶盔甲添加一条命模式：湮灭外观主题。	examine	item	Annihilation weapon scroll
 Take this to an estate agent and ask them to redecorate your player-owned house for a Wilderness theme.	把这个交给地产代理，让他们将你的玩家房屋重新装饰为荒野主题。	examine	item	Annihilation blueprints
-A scroll which unlocks the Deadman: Annihilation home teleport animation.	一个解锁死亡联赛：湮灭家园传送动画的卷轴。	examine	item	Annihilation teleport scroll
+A scroll which unlocks the Deadman: Annihilation home teleport animation.	一个解锁一条命模式：湮灭家园传送动画的卷轴。	examine	item	Annihilation teleport scroll
 A dog couldn't wield a sword this powerful.	连狗都挥舞不了这么强大的剑。	examine	item	The dogsword
 A magic rock! This one automatically notes and retrieves drops.	一块魔法石！这个能自动记录并取回掉落物。	examine	item	Trinket of avarice
 A magic rock! This one increases the chance of obtaining rare items when active.	一块魔法石！激活时能增加获得稀有物品的几率。	examine	item	Trinket of fortuity (inactive)
@@ -9622,7 +9622,7 @@ When killing an NPC, receive 10% special attack energy. The NPC must be within 1
 When you're within 10 tiles of your cannon and your cannon has 5 cannonballs or less, your cannon will automatically be reloaded, provided you have enough cannonballs.	当你位于大炮10格范围内且大炮剩余5发炮弹或更少时，只要有足够炮弹，大炮将自动装填。	examine	item	Sigil of automation
 Prayer does not drain naturally, but your prayer can still be affected by prayer drain effects like smite.	祈祷值不会自然流失，但仍会受到如祈祷：惩戒等效果的影响。	examine	item	Sigil of eternal belief
 On failing to chop a tree or catch a fish, you will have a separate 50% chance to succeed. Resources from Woodcutting, Fishing and Farming will be doubled.	砍树或捕鱼失败时，你有额外的50% 几率成功。伐木、捕鱼和农业获得的资源将翻倍。	examine	item	Sigil of efficiency
-A Deadman's skull filled with magical power.	一个充满魔法力量的死亡联赛头骨。	examine	item	Deadman's skull
+A Deadman's skull filled with magical power.	一个充满魔法力量的一条命模式头骨。	examine	item	Deadman's skull
 Absolutely slaying.	绝对杀戮。	examine	item	Hooded slayer helmet
 With proper application of directed exhalations, this complicated technology doubles as a folk instrument.	通过正确运用定向呼气，这项复杂的技术还可以作为一种民间乐器。	examine	item	Facility bottle (empty)
 If we can move whole boats in bottles, moving just parts of boats should be easier, right?	如果我们能用瓶子搬运整艘船，那么只搬运船的一部分应该更容易吧？	examine	item	Facility bottle (full)
@@ -12793,7 +12793,7 @@ He's a big fan of history.	他非常喜欢历史。	examine	npc	Jonathan
 So cute!	太可爱了！	examine	npc	Little Parasite
 A huge lump of rock.	一大块岩石。	examine	npc	Boulder
 A digger of graves.	一个挖坟墓的人。	examine	npc	Grave digger
-The master of all bonds.	会员债券大师。	examine	npc	James
+The master of all bonds.	债券大师。	examine	npc	James
 Off-shoots of evil.	邪恶的衍生品。	examine	npc	Growthling
 This is what organic growth looks like!	这就是有机生长的样子！	examine	npc	Bryophyta
 A very small member of Xeric's elite tactical unit.	泽里克精英战术小队的一个非常小的成员。	examine	npc	Vanguard
@@ -23198,7 +23198,7 @@ Tempoross the fishing skill boss was released on 24th March, 2021.	海灵 - 钓�
 Below Ice Mountain is a free-to-play quest which was released on 14th April, 2021.	冰山之下是一个于2021年4月14日发布的免费任务。	examine	object	Below Ice Mountain Display
 The Combat Achievements system was released on 21st July, 2021.	战斗成就系统于2021年7月21日发布。	examine	object	Combat Achievements Display
 A Kingdom Divided is a master level quest which was released on 16th June, 2021.	分裂的王国是一个于2021年6月16日发布的大师级任务。	examine	object	A Kingdom Divided Display
-Deadman: Reborn was a seasonal event released on 25th August, 2021.	死亡联赛：重生是一个于2021年8月25日发布的季节性活动。	examine	object	Deadman: Reborn Display
+Deadman: Reborn was a seasonal event released on 25th August, 2021.	一条命模式：重生是一个于2021年8月25日发布的季节性活动。	examine	object	Deadman: Reborn Display
 The Group Ironman gamemode was released on 6th October, 2021.	组队铁人游戏模式于2021年10月6日发布。	examine	object	Group Ironman Display
 Nex: The Fifth General was released and added to the Godwars Dungeon on 5th January, 2022.	奈克斯：第五将军于2022年1月5日发布并加入神战地牢。	examine	object	Nex Display
 The Shattered Relics League was the third league and was released on 19th January, 2022.	破碎遗物联赛是第三个联赛，于2022年1月19日发布。	examine	object	Shattered League Display

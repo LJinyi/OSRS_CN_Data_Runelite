@@ -6463,7 +6463,7 @@ Chronicle	编年史	name	item	Chronicle
 Bunny top	兔子上衣	name	item	Bunny top
 Bunny legs	兔子腿甲	name	item	Bunny legs
 Bunny paws	兔爪	name	item	Bunny paws
-Deadman teleport tablet	死亡联赛用传送术	name	item	Deadman teleport tablet
+Deadman teleport tablet	一条命模式用传送术	name	item	Deadman teleport tablet
 Cabbage cape	卷心菜斗篷	name	item	Cabbage cape
 Cabbage rune	卷心菜符石	name	item	Cabbage rune
 Cruciferous codex	十字花科植物图鉴	name	item	Cruciferous codex
@@ -7513,7 +7513,7 @@ Scythe of vitur	维图尔镰刀	name	item	Scythe of vitur
 Justiciar faceguard	审判官面罩	name	item	Justiciar faceguard
 Justiciar chestguard	审判官胸甲	name	item	Justiciar chestguard
 Justiciar legguards	审判官腿甲	name	item	Justiciar legguards
-Deadman starter pack	死亡联赛新手包	name	item	Deadman starter pack
+Deadman starter pack	一条命模式新手包	name	item	Deadman starter pack
 Starter sword	新手剑	name	item	Starter sword
 Starter bow	新手弓	name	item	Starter bow
 Starter staff	新手法杖	name	item	Starter staff
@@ -10271,13 +10271,13 @@ Duradel's notes	杜拉德尔的笔记	name	item	Duradel's notes
 Deadman rug	亡命者地毯	name	item	Deadman rug
 Corrupted dark bow	堕落黑暗弓	name	item	Corrupted dark bow
 Corrupted volatile nightmare staff	堕落不稳定梦魇法杖	name	item	Corrupted volatile nightmare staff
-Armadyl godsword (deadman)	阿玛杜尔神剑 (死亡联赛)	name	item	Armadyl godsword (deadman)
-Voidwaker (deadman)	虚空觉醒者 (死亡联赛)	name	item	Voidwaker (deadman)
-Volatile nightmare staff (deadman)	不稳定的梦魇法杖 (死亡联赛)	name	item	Volatile nightmare staff (deadman)
-Dark bow (deadman)	黑暗弓 (死亡联赛)	name	item	Dark bow (deadman)
-Imbued zamorak cape (deadman)	被强化的扎莫拉克斗篷 (死亡联赛)	name	item	Imbued zamorak cape (deadman)
-Imbued guthix cape (deadman)	被强化的古斯斗篷 (死亡联赛)	name	item	Imbued guthix cape (deadman)
-Imbued saradomin cape (deadman)	被强化的萨拉多明斗篷 (死亡联赛)	name	item	Imbued saradomin cape (deadman)
+Armadyl godsword (deadman)	阿玛杜尔神剑 (一条命模式)	name	item	Armadyl godsword (deadman)
+Voidwaker (deadman)	虚空觉醒者 (一条命模式)	name	item	Voidwaker (deadman)
+Volatile nightmare staff (deadman)	不稳定的梦魇法杖 (一条命模式)	name	item	Volatile nightmare staff (deadman)
+Dark bow (deadman)	黑暗弓 (一条命模式)	name	item	Dark bow (deadman)
+Imbued zamorak cape (deadman)	被强化的扎莫拉克斗篷 (一条命模式)	name	item	Imbued zamorak cape (deadman)
+Imbued guthix cape (deadman)	被强化的古斯斗篷 (一条命模式)	name	item	Imbued guthix cape (deadman)
+Imbued saradomin cape (deadman)	被强化的萨拉多明斗篷 (一条命模式)	name	item	Imbued saradomin cape (deadman)
 Armageddon rug	末日地毯	name	item	Armageddon rug
 Armageddon teleport scroll	末日传送卷轴	name	item	Armageddon teleport scroll
 Armageddon weapon scroll	末日武器卷轴	name	item	Armageddon weapon scroll
@@ -11479,7 +11479,7 @@ Crate of fruit	装有水果的箱	name	item	Crate of fruit
 Crate of historical artefacts	装有历史文物的箱	name	item	Crate of historical artefacts
 Crate of oranges	装有橙子的箱	name	item	Crate of oranges
 Crate of ores	装有矿石的箱	name	item	Crate of ores
-Crate of ship parts	装有零件的箱船	name	item	Crate of ship parts
+Crate of ship parts	装有船用零件的箱子	name	item	Crate of ship parts
 Crate of staffs	装有法杖的箱	name	item	Crate of staffs
 Crate of tokens	装有代币的箱	name	item	Crate of tokens
 Crate of vegetables	装有蔬菜的箱	name	item	Crate of vegetables
@@ -11636,7 +11636,7 @@ Recipe for disaster quest lamp	灾难食谱任务神灯	name	item	Recipe for dis
 Annihilation weapon scroll	湮灭武器卷轴	name	item	Annihilation weapon scroll
 Annihilation blueprints	湮灭蓝图	name	item	Annihilation blueprints
 Annihilation teleport scroll	湮灭传送卷轴	name	item	Annihilation teleport scroll
-Toxic staff (deadman)	剧毒法杖 (死亡联赛)	name	item	Toxic staff (deadman)
+Toxic staff (deadman)	剧毒法杖 (一条命模式)	name	item	Toxic staff (deadman)
 Trinket of avarice	贪婪饰品	name	item	Trinket of avarice
 Trinket of fortuity (inactive)	幸运饰品 (未激活)	name	item	Trinket of fortuity (inactive)
 Trinket of fortuity (active)	幸运饰品 (激活)	name	item	Trinket of fortuity (active)
@@ -20834,7 +20834,7 @@ Tempoross Display	海灵展示柜	name	object	Tempoross Display
 Below Ice Mountain Display	冰山之下展示柜	name	object	Below Ice Mountain Display
 Combat Achievements Display	战斗成就展示柜	name	object	Combat Achievements Display
 A Kingdom Divided Display	分裂的王国展示柜	name	object	A Kingdom Divided Display
-Deadman: Reborn Display	死亡联赛：重生展示柜	name	object	Deadman: Reborn Display
+Deadman: Reborn Display	一条命模式：重生展示柜	name	object	Deadman: Reborn Display
 Group Ironman Display	组队铁人展示柜	name	object	Group Ironman Display
 Nex Display	奈克斯展示柜	name	object	Nex Display
 Shattered League Display	破碎联赛展示柜	name	object	Shattered League Display
