@@ -32552,7 +32552,7 @@ Return to the Temple	返回神庙	interface	wiki_rescrape	wiki_rescrape
 Quest: Sleeping Giants (Members Only)	任务：沉睡的巨人（仅限会员）	interface	wiki_rescrape	wiki_rescrape
 A log basket and sturdy harness will allow it to hold logs.	原木篮和坚固背带可以让它携带原木。	interface	wiki_rescrape	wiki_rescrape
 Fight Arena: Bouncer	战斗竞技场：保镖	interface	wiki_rescrape	wiki_rescrape
-Help Chase & Talia at Ice Mountain to unlock a canine companion! Or sail over to Dognose Island to sample an unusual drink in our second quest of the week: Crab Quest!	在冰山帮助蔡斯和塔莉亚，解锁一位犬类伙伴！或者航行到狗鼻岛，在我们本周的第二个任务：蟹之任务中品尝一种不寻常的饮品！	interface	wiki_rescrape	wiki_rescrape
+Help Chase & Talia at Ice Mountain to unlock a canine companion! Or sail over to Dognose Island to sample an unusual drink in our second quest of the week: Crab Quest!	在冰山帮助蔡斯和塔莉亚，解锁一位犬类伙伴！或者航行到多格诺斯岛，在我们本周的第二个任务：蟹之任务中品尝一种不寻常的饮品！	interface	wiki_rescrape	wiki_rescrape
 Investigating	调查中	interface	wiki_rescrape	wiki_rescrape
 Retrieving the orbs	取回宝珠	interface	wiki_rescrape	wiki_rescrape
 Jon, he can be found outside of the Sheared Ram pub.	乔恩，他就在剪毛公羊酒馆外面。	interface	wiki_rescrape	wiki_rescrape
@@ -33717,7 +33717,7 @@ Members: Ascension rocks	会员：飞升岩石	interface	wiki_rescrape	wiki_resc
 Select Short green guy	选择小绿人鸡尾酒	interface	wiki_rescrape	wiki_rescrape
 Karamja Spirits Bar - Completed!	卡拉姆詹岛烈酒酒吧 - 已完成！	interface	wiki_rescrape	wiki_rescrape
 How many claws do terrorbirds have?	骇鸟有几只爪子？	interface	wiki_rescrape	wiki_rescrape
-I can start this quest by drinking from a strange bottle on Dognose Island.	我可以通过在狗鼻岛上饮用一个奇怪的瓶子来开始这个任务。	interface	wiki_rescrape	wiki_rescrape
+I can start this quest by drinking from a strange bottle on Dognose Island.	我可以通过在多格诺斯岛上饮用一个奇怪的瓶子来开始这个任务。	interface	wiki_rescrape	wiki_rescrape
 Solving the schematic	解算示意图	interface	wiki_rescrape	wiki_rescrape
 Cargo: Crate of logs	货物：装有原木的箱	interface	wiki_rescrape	wiki_rescrape
 How many sets of bolts to enchant?	要附魔多少组弩箭？	interface	wiki_rescrape	wiki_rescrape
@@ -35504,4 +35504,4 @@ Prison of Ræun Course	雷恩监狱训练场	interface	wiki_rescrape	wiki_rescra
 or on a	或在	interface	wiki_rescrape	wiki_rescrape
 Cut zenyte	切割泽尼特	interface	wiki_rescrape	wiki_rescrape
 Craft a Sunstone Golem on Wyrmscraig	在蛇龙崖制作一个太阳石魔像	interface	wiki_rescrape	wiki_rescrape
-I can start this quest by drinking from a <colNum0>strange bottle<colNum1> on <colNum2>Dognose Island<colNum3>.	我可以通过在<colNum2>狗鼻岛<colNum3>上饮用一个<colNum0>奇怪的瓶子<colNum1>来开始这个任务。	interface	ingame_colour	ingame_colour
+I can start this quest by drinking from a <colNum0>strange bottle<colNum1> on <colNum2>Dognose Island<colNum3>.	我可以通过在<colNum2>多格诺斯岛<colNum3>上饮用一个<colNum0>奇怪的瓶子<colNum1>来开始这个任务。	interface	ingame_colour	ingame_colour
