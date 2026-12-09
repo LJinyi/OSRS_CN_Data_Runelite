@@ -5122,7 +5122,7 @@ Might explode if it hits the ground hard enough.	如果撞击地面足够猛烈�
 A heavy package I must deliver for Little Mo.	我必须为小莫运送的沉重包裹。	examine	item	Package
 A pair of familiar looking claws.	一对看起来很熟悉的爪子。	examine	item	Diango's claws
 This bond can be redeemed for membership.	此债券可兑换会员资格。	examine	item	Old school bond
-This bond can be redeemed for membership. It can be made tradeable again through the membership bonds interface.	此债券可兑换会员资格。它可以通过会员债券界面再次变为可交易。	examine	item	Old school bond (untradeable)
+This bond can be redeemed for membership. It can be made tradeable again through the membership bonds interface.	此债券可兑换会员资格。它可以通过债券界面再次变为可交易。	examine	item	Old school bond (untradeable)
 A pack containing 100 bone crossbow bolts.	一包内含100个骨制弩箭。	examine	item	Bone bolt pack
 Ball taken!	球被抢走了！	examine	item	Oddskull
 Triggers mutation in a serpentine helm.	触发蛇形头盔的变异。	examine	item	Tanzanite mutagen
@@ -8218,10 +8218,10 @@ The ashen wood is warm to the touch.	灰烬木摸起来很温暖。	examine	item
 Fire and lightning sizzle in the brazier.	火焰和闪电在火盆中滋滋作响。	examine	item	Purging staff
 He didn't seem like the type to write.	他看起来不像会写字的人。	examine	item	Duradel's notes
 Deadman rug	亡命者地毯。	examine	item	Deadman rug
-A fearsome yet stylish souvenir from Deadman: Armageddon.	一件来自死亡联赛：末日审判的可怕却时尚的纪念品。	examine	item	Armageddon rug
-A scroll which unlocks the Deadman: Armageddon home teleport animation.	一个解锁死亡联赛：末日审判家园传送动画的卷轴。	examine	item	Armageddon teleport scroll
-Take this to Nigel to give the Armadyl Godsword, Volatile Nightmare Staff, Dark Bow or Voidwaker a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为阿玛杜尔神剑、不稳定的梦魇法杖、黑暗弓或虚空觉醒者添加死亡联赛：末日审判外观主题。	examine	item	Armageddon weapon scroll
-Take this to Nigel to give the imbued Saradomin, Guthix or Zamorak Cape a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为被强化的萨拉多明斗篷、古斯斗篷或扎莫拉克斗篷添加死亡联赛：末日审判外观主题。	examine	item	Armageddon cape fabric
+A fearsome yet stylish souvenir from Deadman: Armageddon.	一件来自一条命模式：末日审判的可怕却时尚的纪念品。	examine	item	Armageddon rug
+A scroll which unlocks the Deadman: Armageddon home teleport animation.	一个解锁一条命模式：末日审判家园传送动画的卷轴。	examine	item	Armageddon teleport scroll
+Take this to Nigel to give the Armadyl Godsword, Volatile Nightmare Staff, Dark Bow or Voidwaker a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为阿玛杜尔神剑、不稳定的梦魇法杖、黑暗弓或虚空觉醒者添加一条命模式：末日审判外观主题。	examine	item	Armageddon weapon scroll
+Take this to Nigel to give the imbued Saradomin, Guthix or Zamorak Cape a cosmetic theme from Deadman: Armageddon.	把这个交给奈杰尔，可为被强化的萨拉多明斗篷、古斯斗篷或扎莫拉克斗篷添加一条命模式：末日审判外观主题。	examine	item	Armageddon cape fabric
 4 doses of blighted overload potion.	4份被污染的过载药水。	examine	item	Blighted overload (4)
 3 doses of blighted overload potion.	3份被污染的过载药水。	examine	item	Blighted overload (3)
 2 doses of blighted overload potion.	2份被污染的过载药水。	examine	item	Blighted overload (2)
@@ -9542,7 +9542,7 @@ The tentacle of an armoured kraken.	装甲克拉肯海怪的触须。	examine	it
 The tentacle of a vampyre kraken.	吸血克拉肯海怪的触须。	examine	item	Vampyre kraken tentacle
 The fin of an eagle ray.	鹰鳐的鳍。	examine	item	Eagle ray fin
 The fin of a butterfly ray.	蝴蝶鳐的鳍。	examine	item	Butterfly ray fin
-The fin of a stingray.	魟鱼的鳍。	examine	item	Stingray fin
+The fin of a stingray.	黄貂鱼的鳍。	examine	item	Stingray fin
 The fin of a manta ray.	蝠鲼的鳍。	examine	item	Manta ray fin
 The feather of a tern.	燕鸥的羽毛。	examine	item	Tern feather
 The feather of an osprey.	鱼鹰的羽毛。	examine	item	Osprey feather
@@ -9561,7 +9561,7 @@ The ink sac of an armoured kraken.	装甲克拉肯海怪的墨囊。	examine	ite
 The ink sac of a vampyre kraken.	吸血克拉肯海怪的墨囊。	examine	item	Vampyre kraken ink sac
 The skin of an eagle ray.	鹰鳐的皮。	examine	item	Eagle ray skin
 The skin of a butterfly ray.	蝴蝶鳐的皮。	examine	item	Butterfly ray skin
-The skin of a stingray.	魟鱼的皮。	examine	item	Stingray skin
+The skin of a stingray.	黄貂鱼的皮。	examine	item	Stingray skin
 The skin of a manta ray.	蝠鲼的皮。	examine	item	Manta ray skin
 The beak of a tern.	燕鸥的喙。	examine	item	Tern beak
 The beak of an osprey.	鱼鹰的喙。	examine	item	Osprey beak
@@ -9610,9 +9610,9 @@ Completes the Dragonkin storyline, up to and including Dragon Slayer 2.	完成�
 Completes the Mahjarrat storyline, up to and including Secrets of the North.	完成玛哈加特故事线，包括北方的秘密。	examine	item	Mahjarrat 2 quest lamp
 Completes the Camelot storyline, up to and including King's Ransom including the training.	完成卡美洛城堡故事线，包括国王的赎金及训练。	examine	item	Camelot quest lamp
 Completes Recipe for Disaster, excluding any pre-quest requirements.	完成灾难食谱，不包括任何前置任务要求。	examine	item	Recipe for disaster quest lamp
-Take this to Nigel to give the Toxic Staff of the Dead, Bow of Faerdhinen (c) or Crystal armour a cosmetic theme from Deadman: Annihilation.	把这个交给奈杰尔，可为剧毒死亡法杖、法尔迪宁之弓 (堕落) 或水晶盔甲添加死亡联赛：湮灭外观主题。	examine	item	Annihilation weapon scroll
+Take this to Nigel to give the Toxic Staff of the Dead, Bow of Faerdhinen (c) or Crystal armour a cosmetic theme from Deadman: Annihilation.	把这个交给奈杰尔，可为剧毒死亡法杖、法尔迪宁之弓 (堕落) 或水晶盔甲添加一条命模式：湮灭外观主题。	examine	item	Annihilation weapon scroll
 Take this to an estate agent and ask them to redecorate your player-owned house for a Wilderness theme.	把这个交给地产代理，让他们将你的玩家房屋重新装饰为荒野主题。	examine	item	Annihilation blueprints
-A scroll which unlocks the Deadman: Annihilation home teleport animation.	一个解锁死亡联赛：湮灭家园传送动画的卷轴。	examine	item	Annihilation teleport scroll
+A scroll which unlocks the Deadman: Annihilation home teleport animation.	一个解锁一条命模式：湮灭家园传送动画的卷轴。	examine	item	Annihilation teleport scroll
 A dog couldn't wield a sword this powerful.	连狗都挥舞不了这么强大的剑。	examine	item	The dogsword
 A magic rock! This one automatically notes and retrieves drops.	一块魔法石！这个能自动记录并取回掉落物。	examine	item	Trinket of avarice
 A magic rock! This one increases the chance of obtaining rare items when active.	一块魔法石！激活时能增加获得稀有物品的几率。	examine	item	Trinket of fortuity (inactive)
@@ -9622,7 +9622,7 @@ When killing an NPC, receive 10% special attack energy. The NPC must be within 1
 When you're within 10 tiles of your cannon and your cannon has 5 cannonballs or less, your cannon will automatically be reloaded, provided you have enough cannonballs.	当你位于大炮10格范围内且大炮剩余5发炮弹或更少时，只要有足够炮弹，大炮将自动装填。	examine	item	Sigil of automation
 Prayer does not drain naturally, but your prayer can still be affected by prayer drain effects like smite.	祈祷值不会自然流失，但仍会受到如祈祷：惩戒等效果的影响。	examine	item	Sigil of eternal belief
 On failing to chop a tree or catch a fish, you will have a separate 50% chance to succeed. Resources from Woodcutting, Fishing and Farming will be doubled.	砍树或捕鱼失败时，你有额外的50% 几率成功。伐木、捕鱼和农业获得的资源将翻倍。	examine	item	Sigil of efficiency
-A Deadman's skull filled with magical power.	一个充满魔法力量的死亡联赛头骨。	examine	item	Deadman's skull
+A Deadman's skull filled with magical power.	一个充满魔法力量的一条命模式头骨。	examine	item	Deadman's skull
 Absolutely slaying.	绝对杀戮。	examine	item	Hooded slayer helmet
 With proper application of directed exhalations, this complicated technology doubles as a folk instrument.	通过正确运用定向呼气，这项复杂的技术还可以作为一种民间乐器。	examine	item	Facility bottle (empty)
 If we can move whole boats in bottles, moving just parts of boats should be easier, right?	如果我们能用瓶子搬运整艘船，那么只搬运船的一部分应该更容易吧？	examine	item	Facility bottle (full)
@@ -12793,7 +12793,7 @@ He's a big fan of history.	他非常喜欢历史。	examine	npc	Jonathan
 So cute!	太可爱了！	examine	npc	Little Parasite
 A huge lump of rock.	一大块岩石。	examine	npc	Boulder
 A digger of graves.	一个挖坟墓的人。	examine	npc	Grave digger
-The master of all bonds.	会员债券大师。	examine	npc	James
+The master of all bonds.	债券大师。	examine	npc	James
 Off-shoots of evil.	邪恶的衍生品。	examine	npc	Growthling
 This is what organic growth looks like!	这就是有机生长的样子！	examine	npc	Bryophyta
 A very small member of Xeric's elite tactical unit.	泽里克精英战术小队的一个非常小的成员。	examine	npc	Vanguard
@@ -21145,7 +21145,7 @@ The Godwars Dungeon was added to the game on October 16th, 2013.	神战地牢于
 The Corporeal Beast was added to the game on October 16th, 2014.	实体巨兽于2014年10月16日加入游戏。	examine	object	Corporeal Beast display
 The construction expansion was added on August 25th, 2016.	建造扩展于2016年8月25日加入。	examine	object	Gilded Adventure Log
 The Wintertodt was released on September 8th, 2016.	冬将军于2016年9月8日发布。	examine	object	Burning brazier
-Deadman mode was added on October 29th, 2015.	死亡模式于2015年10月29日加入。	examine	object	Deadman display
+Deadman mode was added on October 29th, 2015.	一条命模式于2015年10月29日加入。	examine	object	Deadman display
 The in-game world map was added to the game on May 25th, 2017.	游戏内世界地图于2017年5月25日加入游戏。	examine	object	World map display
 A map of Fossil Island. This came into the game on September 7th, 2017.	一张化石岛地图，于2017年9月7日加入游戏。	examine	object	Fossil Island display case
 They can't trade others. By the way, this mode was added to the game on October 13th, 2014.	他们不能与他人交易，顺便说一下，此模式于2014年10月13日加入游戏。	examine	object	Ironman & Ultimate Ironwoman
@@ -22702,14 +22702,14 @@ This is jam, right?	这是果酱，对吧？	examine	object	Web sack
 Future web developers.	未来的网页开发者。	examine	object	Spider eggs
 It's covered in spider webs.	它覆盖着蛛网。	examine	object	Tree
 There's a single crystal acorn on the bench. It seems to be gazing wistfully, somehow.	长凳上有一颗水晶橡子。不知何故，它似乎在惆怅地凝视着。	examine	object	Bench
-Stage 1 of the DMM21 finals.	死亡模式21决赛第1阶段。	examine	object	Banner
-Stage 2 of the DMM21 finals.	死亡模式21决赛第2阶段。	examine	object	Banner
-Stage 3 of the DMM21 finals.	死亡模式21决赛第3阶段。	examine	object	Banner
-Stage 4 of the DMM21 finals.	死亡模式21决赛第4阶段。	examine	object	Banner
-Stage 5 of the DMM21 finals.	死亡模式21决赛第5阶段。	examine	object	Banner
-Welcome to the round of 16 of the DMM21 finals!	欢迎来到死亡模式21决赛16强！	examine	object	Banner
-Welcome to the QUARTER-FINALS of the DMM21 tournement!	欢迎来到死亡模式21锦标赛四分之一决赛！	examine	object	Banner
-Welcome to the SEMI-FINALS of the DMM21 tournement!	欢迎来到死亡模式21锦标赛半决赛！	examine	object	Banner
+Stage 1 of the DMM21 finals.	一条命模式21决赛第1阶段。	examine	object	Banner
+Stage 2 of the DMM21 finals.	一条命模式21决赛第2阶段。	examine	object	Banner
+Stage 3 of the DMM21 finals.	一条命模式21决赛第3阶段。	examine	object	Banner
+Stage 4 of the DMM21 finals.	一条命模式21决赛第4阶段。	examine	object	Banner
+Stage 5 of the DMM21 finals.	一条命模式21决赛第5阶段。	examine	object	Banner
+Welcome to the round of 16 of the DMM21 finals!	欢迎来到一条命模式21决赛16强！	examine	object	Banner
+Welcome to the QUARTER-FINALS of the DMM21 tournement!	欢迎来到一条命模式21锦标赛四分之一决赛！	examine	object	Banner
+Welcome to the SEMI-FINALS of the DMM21 tournement!	欢迎来到一条命模式21锦标赛半决赛！	examine	object	Banner
 Welcome to the finale.	欢迎来到决赛。	examine	object	Banner
 A portal to Lumbridge.	一个通往仑桥镇的传送门。	examine	object	Portal
 A portal to The Node.	一个通往节点的传送门。	examine	object	Portal
@@ -23198,7 +23198,7 @@ Tempoross the fishing skill boss was released on 24th March, 2021.	海灵 - 钓�
 Below Ice Mountain is a free-to-play quest which was released on 14th April, 2021.	冰山之下是一个于2021年4月14日发布的免费任务。	examine	object	Below Ice Mountain Display
 The Combat Achievements system was released on 21st July, 2021.	战斗成就系统于2021年7月21日发布。	examine	object	Combat Achievements Display
 A Kingdom Divided is a master level quest which was released on 16th June, 2021.	分裂的王国是一个于2021年6月16日发布的大师级任务。	examine	object	A Kingdom Divided Display
-Deadman: Reborn was a seasonal event released on 25th August, 2021.	死亡联赛：重生是一个于2021年8月25日发布的季节性活动。	examine	object	Deadman: Reborn Display
+Deadman: Reborn was a seasonal event released on 25th August, 2021.	一条命模式：重生是一个于2021年8月25日发布的季节性活动。	examine	object	Deadman: Reborn Display
 The Group Ironman gamemode was released on 6th October, 2021.	组队铁人游戏模式于2021年10月6日发布。	examine	object	Group Ironman Display
 Nex: The Fifth General was released and added to the Godwars Dungeon on 5th January, 2022.	奈克斯：第五将军于2022年1月5日发布并加入神战地牢。	examine	object	Nex Display
 The Shattered Relics League was the third league and was released on 19th January, 2022.	破碎遗物联赛是第三个联赛，于2022年1月19日发布。	examine	object	Shattered League Display
@@ -24027,7 +24027,7 @@ A broken furnace.	一个破损的熔炉。	examine	object	Broken furnace
 A well slept-in bed.	一张舒适的床。	examine	object	Bed
 A barrel full of an unknown liquid. I hope it's orange juice.	一个装满未知液体的桶，希望是橙汁。	examine	object	Barrel
 Quite loose indeed.	确实相当松动。	examine	object	Loose Railing
-A rug adorned with the icon of Deadman.	一块装饰着死亡模式图标的毯子。	examine	object	Rug
+A rug adorned with the icon of Deadman.	一块装饰着一条命模式图标的毯子。	examine	object	Rug
 Someone's left it open.	有人让它开着。	examine	object	Chest
 Doesn't seem overly relevant to me.	对我来说似乎不太相关。	examine	object	Scroll
 Looks like he's been here a while.	看起来他在这里有一段时间了。	examine	object	Skeleton
@@ -26230,7 +26230,7 @@ Once used to honour the archivists, now awarded to those who defend their work. 
 It's very bitey, but displays great potential as a rope.	它很爱咬人，但作为绳子显示出巨大潜力。	examine	wiki_rescrape	wiki_rescrape
 More energy than a puppy.	比小狗还有活力。	examine	wiki_rescrape	wiki_rescrape
 Portable.	便携式。	examine	wiki_rescrape	wiki_rescrape
-Heir to the Wyrmscraig supply shop fortune.	怀姆斯克雷格补给店财富的继承人。	examine	wiki_rescrape	wiki_rescrape
+Heir to the Wyrmscraig supply shop fortune.	蛇龙崖补给店财富的继承人。	examine	wiki_rescrape	wiki_rescrape
 Corrupted by imperfect magic.	被不完美的魔法所腐蚀。	examine	wiki_rescrape	wiki_rescrape
 Vibing.	惬意放松。	examine	wiki_rescrape	wiki_rescrape
 Otherworldly...	超凡脱俗……	examine	wiki_rescrape	wiki_rescrape
@@ -26391,7 +26391,7 @@ A space for a future Living Record.	一个留给未来活体记录的空间。	e
 A young wizard.	一个年轻的魔法师。	examine	wiki_rescrape	wiki_rescrape
 Brutal, savage, recked.	残暴、野蛮、被摧毁。	examine	wiki_rescrape	wiki_rescrape
 Your protector.	你的保护者。	examine	wiki_rescrape	wiki_rescrape
-Beware of currents and karambwans!	小心水流和卡兰姆万鱼！	examine	wiki_rescrape	wiki_rescrape
+Beware of currents and karambwans!	小心水流和卡拉姆班鱼！	examine	wiki_rescrape	wiki_rescrape
 Conspiring to commit basalt and battery.	密谋实施玄武岩袭击。	examine	wiki_rescrape	wiki_rescrape
 At peace exploring the world.	安然自在地探索世界。	examine	wiki_rescrape	wiki_rescrape
 I wonder if he brines it himself.	我想知道他是不是自己腌制的。	examine	wiki_rescrape	wiki_rescrape
@@ -26478,7 +26478,7 @@ A stout lad.	一个结实的小伙子。	examine	wiki_rescrape	wiki_rescrape
 Somehow a very slippery stepping stone in the desert.	不知怎的，这是沙漠里一块非常滑的踏脚石。	examine	wiki_rescrape	wiki_rescrape
 A cannonball landed here.	一颗炮弹落在这里。	examine	wiki_rescrape	wiki_rescrape
 A collection of written notes on paper!	一叠写在纸上的笔记！	examine	wiki_rescrape	wiki_rescrape
-Normally found at The Old Nite.	通常可在The Old Nite找到。	examine	wiki_rescrape	wiki_rescrape
+Normally found at The Old Nite.	通常可在老奈特找到。	examine	wiki_rescrape	wiki_rescrape
 An impressive druidess, armed and ready to lead.	一位令人印象深刻的德鲁伊女祭司，全副武装，随时准备领队。	examine	wiki_rescrape	wiki_rescrape
 Enchanted bolts chiselled from powerful crystals, tipped with diamond.	由强大水晶凿制、镶有钻石的附魔弩箭。	examine	wiki_rescrape	wiki_rescrape
 A golem with all sides shaped.	一个各面都已成形的魔像。	examine	wiki_rescrape	wiki_rescrape
@@ -26560,3 +26560,226 @@ A blood-covered knife found in the butcher's home in Land's End.	在兰兹角村
 A basic training shortsword.	一把基础训练用短剑。	examine	wiki_rescrape	wiki_rescrape
 Goblins... Such curious creatures.	哥布林……真是奇怪的生物。	examine	wiki_rescrape	wiki_rescrape
 A letter found in the mouth of Betty's uncle near Hosidius.	在霍西迪乌斯城附近贝蒂叔叔嘴里发现的一封信。	examine	wiki_rescrape	wiki_rescrape
+A pretty shortsword.	一把漂亮的短剑。	examine	wiki_rescrape	wiki_rescrape
+A pile of fresh leaves. A snail's favourite treat!	一堆新鲜的叶子。蜗牛最爱的美食！	examine	wiki_rescrape	wiki_rescrape
+A dew-soaked branch. The dew might be useful.	一根沾满露水的树枝。露水也许有用。	examine	wiki_rescrape	wiki_rescrape
+A pretty shortbow.	一把漂亮的短弓。	examine	wiki_rescrape	wiki_rescrape
+If this is the point of the wasp, I can see why many people don't like them.	如果这就是黄蜂的尖刺，我明白为什么很多人不喜欢它们了。	examine	wiki_rescrape	wiki_rescrape
+Some dry wooden sticks. They look sturdy.	一些干燥的木棍。看起来很结实。	examine	wiki_rescrape	wiki_rescrape
+A pretty kiteshield.	一面漂亮的鸢盾。	examine	wiki_rescrape	wiki_rescrape
+A box full of stinging insects.	一个装满会蜇人的昆虫的箱子。	examine	wiki_rescrape	wiki_rescrape
+A deadly throwing dart with a killer wasp stinger tip. Bea will trade these for supplies.	一支致命的投掷飞镖，镖尖是杀手黄蜂的毒刺。比娅会用这些来换取补给品。	examine	wiki_rescrape	wiki_rescrape
+For catching insects....	用来捕捉昆虫……	examine	wiki_rescrape	wiki_rescrape
+Its favourite flavour is sting.	它最喜欢的口味是刺。	examine	wiki_rescrape	wiki_rescrape
+A deadly throwing dart with a wasp stinger tip. Bea will trade these for supplies.	一支带有黄蜂毒刺尖端的致命飞镖。比娅会用补给品交换这些。	examine	wiki_rescrape	wiki_rescrape
+Makes sure no bees get in your eyes!	确保没有蜜蜂飞进你的眼睛！	examine	wiki_rescrape	wiki_rescrape
+For catching insects.	用于捕捉昆虫。	examine	wiki_rescrape	wiki_rescrape
+Full of the good stuff.	满满的都是好东西。	examine	wiki_rescrape	wiki_rescrape
+A sack of supplies for helping Bea on her farm.	一袋补给品，用来感谢你帮比娅打理农场。	examine	wiki_rescrape	wiki_rescrape
+The buzzing is wasps in its belly.	嗡嗡声是它肚子里的黄蜂发出的。	examine	wiki_rescrape	wiki_rescrape
+A pink snail shell helmet.	一顶粉色蜗牛壳头盔。	examine	wiki_rescrape	wiki_rescrape
+Perfectly engineered to cause sadness and pain.	经过完美设计，专门用来制造悲伤和痛苦。	examine	wiki_rescrape	wiki_rescrape
+The most flavourful flavour leaves.	最有风味的调味叶子。	examine	wiki_rescrape	wiki_rescrape
+Radiates comfort.	散发着温暖舒适的气息。	examine	wiki_rescrape	wiki_rescrape
+A restorative root from the Archive.	来自档案馆的一根恢复之根。	examine	wiki_rescrape	wiki_rescrape
+Looks sturdy enough to hold exactly 28 sets of bones!	看起来足够结实，正好能装下28套骨头！	examine	wiki_rescrape	wiki_rescrape
+Well, this pot is certainly full of vinegar, make no mistake.	嗯，这罐子里确实装满了醋，没错。	examine	wiki_rescrape	wiki_rescrape
+Only for consumption by pre-blessed brassican plants. Do not mix with fish eggs.	仅供预先祝福过的卷心菜植物食用。请勿与鱼卵混合。	examine	wiki_rescrape	wiki_rescrape
+Observations on some sort of condition.	关于某种病症的观察记录。	examine	wiki_rescrape	wiki_rescrape
+Looks large enough to hold exactly 28 sets of bones! Currently open.	看起来足够大，正好能装下 28 组骨头！当前为打开状态。	examine	wiki_rescrape	wiki_rescrape
+What could be more perfect than a cabbage? A perfect cabbage of course.	还有什么比卷心菜更完美的？当然是完美的卷心菜。	examine	wiki_rescrape	wiki_rescrape
+There is a message carved into this cabbage. Luckily, the first bite is with the eye.	这棵卷心菜上刻着一条信息。幸运的是，第一口是用眼睛品尝的。	examine	wiki_rescrape	wiki_rescrape
+Also known as a brussels scout.	又名抱子甘蓝侦察兵。	examine	wiki_rescrape	wiki_rescrape
+A Gatestone.	一块门石。	examine	wiki_rescrape	wiki_rescrape
+These need a good polish.	这些需要好好打磨一下。	examine	wiki_rescrape	wiki_rescrape
+This book contains many detailed and seemingly useless potions that use cabbage leaves as their base herb.	这本书里记载了许多详细却看似无用的药水，它们都以卷心菜叶作为基础草药。	examine	wiki_rescrape	wiki_rescrape
+Though the compost emits a divine glow, it still smells pretty rotten.	虽然这堆肥散发着神圣的光芒，但闻起来还是相当腐烂。	examine	wiki_rescrape	wiki_rescrape
+Starch's final form.	斯塔奇的最终形态。	examine	wiki_rescrape	wiki_rescrape
+One fancy bottle away from being a high cost diet smoothie.	只差一个精致瓶子就能成为高价减肥冰沙。	examine	wiki_rescrape	wiki_rescrape
+This belongs in a museum!	这该放进博物馆！	examine	wiki_rescrape	wiki_rescrape
+These belong in a museum!	这些该放进博物馆！	examine	wiki_rescrape	wiki_rescrape
+A nice pot of bony vinegar.	一罐上好的骨头醋。	examine	wiki_rescrape	wiki_rescrape
+The first volume of the holy book of Brassica Prime.	卷心菜至尊圣典的第一卷。	examine	wiki_rescrape	wiki_rescrape
+Planting this will return you to the Farming Guild.	种下它就能把你送回农业公会。	examine	wiki_rescrape	wiki_rescrape
+A prayer to Brassica Prime that humbly requests that your crops will grow faster.	向卷心菜至尊祈祷，谦卑地请求你的作物生长得更快。	examine	wiki_rescrape	wiki_rescrape
+A Shayzien detective.	一名谢兹恩城侦探。	examine	wiki_rescrape	wiki_rescrape
+An outlaw with a staff who has failed to blend in.	一个手持法杖、未能成功伪装的亡命徒。	examine	wiki_rescrape	wiki_rescrape
+Clearly a big fan.	显然是个超级粉丝。	examine	wiki_rescrape	wiki_rescrape
+I can't get through this.	我过不去这里。	examine	wiki_rescrape	wiki_rescrape
+A servant to the Duke of Lumbridge.	仑桥镇公爵的仆从。	examine	wiki_rescrape	wiki_rescrape
+Also known as a cloud of ouch, ouch, ouch.	也被称为“哎哟哎哟哎哟”云。	examine	wiki_rescrape	wiki_rescrape
+Probably best not to drink that.	最好别喝那个。	examine	wiki_rescrape	wiki_rescrape
+A deep and dark pit.	一个又深又暗的坑。	examine	wiki_rescrape	wiki_rescrape
+Friendly, at least when outside the Wilderness.	很友好，至少在荒野之外是这样。	examine	wiki_rescrape	wiki_rescrape
+The prow could make a good crossing point if it is chopped down.	如果把它砍倒，船首也许能成为一个不错的过河点。	examine	wiki_rescrape	wiki_rescrape
+A conveniently placed stone.	一块位置恰到好处的石头。	examine	wiki_rescrape	wiki_rescrape
+What was this used for?	这是用来做什么的？	examine	wiki_rescrape	wiki_rescrape
+Well known for a combo or two.	以连招闻名。	examine	wiki_rescrape	wiki_rescrape
+The Lumbridge Castle steward.	仑桥镇城堡的管家。	examine	wiki_rescrape	wiki_rescrape
+Just looking at it makes you feel very uncomfortable.	光是看着它就让你感到非常不适。	examine	wiki_rescrape	wiki_rescrape
+Theres lots at steak for him here.	他这里可是 stakes（风险/牛排）重重。	examine	wiki_rescrape	wiki_rescrape
+I think I can can crawl under this.	我想我能从这下面爬过去。	examine	wiki_rescrape	wiki_rescrape
+His load is a lot lighter now.	他的负担现在轻多了。	examine	wiki_rescrape	wiki_rescrape
+This should lead me outside.	这应该能带我出去。	examine	wiki_rescrape	wiki_rescrape
+A snelm enthusiast.	一个蜗牛头盔爱好者。	examine	wiki_rescrape	wiki_rescrape
+Cut down in his prime.	英年早逝。	examine	wiki_rescrape	wiki_rescrape
+A vandal has scratched "Benny Harvey RIP" onto it.	有破坏者在上头刻了“Benny Harvey RIP”。	examine	wiki_rescrape	wiki_rescrape
+Minion of the three captains.	三位船长的爪牙。	examine	wiki_rescrape	wiki_rescrape
+An expert in swordplay.	一位剑术专家。	examine	wiki_rescrape	wiki_rescrape
+There's a plank covering a gap at the top of it.	顶部有一块木板盖住了一道缝隙。	examine	wiki_rescrape	wiki_rescrape
+Spiky. I wonder where and what it came from.	尖尖的。我想知道它来自哪里，又是什么东西的。	examine	wiki_rescrape	wiki_rescrape
+Went down with the ship.	随船沉没了。	examine	wiki_rescrape	wiki_rescrape
+An outlaw with a bow who is trying to blend in.	一个手持弓、试图混入人群的亡命徒。	examine	wiki_rescrape	wiki_rescrape
+A master of tasks.	一位任务大师。	examine	wiki_rescrape	wiki_rescrape
+A bee in the hand is worth two in the hive.	手中一蜂胜过巢中两蜂。	examine	wiki_rescrape	wiki_rescrape
+The warband stands ready to live or die fighting.	战团已准备好为战斗而生或死。	examine	wiki_rescrape	wiki_rescrape
+Uses fast attacking weapons, until he doesn't.	使用快速攻击武器，直到他不再使用。	examine	wiki_rescrape	wiki_rescrape
+It's a large rack of ribs.	这是一大架肋骨。	examine	wiki_rescrape	wiki_rescrape
+Some fine armour should be here.	这里应该有些上好的盔甲。	examine	wiki_rescrape	wiki_rescrape
+A one way climb.	单向攀爬。	examine	wiki_rescrape	wiki_rescrape
+It's made of bones.	它是用骨头做的。	examine	wiki_rescrape	wiki_rescrape
+An outlaw with a sword and shield who has failed to blend in.	一个手持剑与盾、未能成功融入人群的亡命徒。	examine	wiki_rescrape	wiki_rescrape
+Never split from your party.	永远不要离开你的队伍。	examine	wiki_rescrape	wiki_rescrape
+A little salty, but readable.	有点咸，但还能读。	examine	wiki_rescrape	wiki_rescrape
+Puts the law in lawn maintenance.	把法律带进草坪维护。	examine	wiki_rescrape	wiki_rescrape
+There's some blood on them.	上面有些血迹。	examine	wiki_rescrape	wiki_rescrape
+Looks like he could use a hand.	看来他需要帮忙。	examine	wiki_rescrape	wiki_rescrape
+I might be able to get down from here.	我也许能从这儿下去。	examine	wiki_rescrape	wiki_rescrape
+A mysterious ghostly energy guiding me somewhere...	一股神秘的幽灵能量正指引我去某个地方……	examine	wiki_rescrape	wiki_rescrape
+I might be able to get up from here.	我也许能从这儿上去。	examine	wiki_rescrape	wiki_rescrape
+More waves than words.	波浪多过言语。	examine	wiki_rescrape	wiki_rescrape
+Some things are harder to leave behind than others.	有些东西比其他的更难抛下。	examine	wiki_rescrape	wiki_rescrape
+He'll get back up, right?	他会重新站起来的，对吧？	examine	wiki_rescrape	wiki_rescrape
+A fabric that can be used to change the design of your sails.	一种可用于改变帆的设计的织物。	examine	wiki_rescrape	wiki_rescrape
+The final lock now keeping RÃ¦un bound again.	如今最后一道锁再次将Ræun束缚住。	examine	wiki_rescrape	wiki_rescrape
+Sealed shut.	封死了。	examine	wiki_rescrape	wiki_rescrape
+Seeping through from the ocean above.	从上方海洋渗漏下来。	examine	wiki_rescrape	wiki_rescrape
+One of the inhabitants of Rellekka.	雷勒卡城的居民之一。	examine	wiki_rescrape	wiki_rescrape
+Chained by RÃ¦un and forced to serve.	被Ræun用锁链束缚，被迫服役。	examine	wiki_rescrape	wiki_rescrape
+He has a tired look to him.	他看起来一脸疲惫。	examine	wiki_rescrape	wiki_rescrape
+It's not showing its age.	它没有显出老化的迹象。	examine	wiki_rescrape	wiki_rescrape
+A plant found underwater.	一种在水下发现的植物。	examine	wiki_rescrape	wiki_rescrape
+Looks like it is possible to balance across the fallen prow.	看来可以沿着断裂的船首保持平衡走过去。	examine	wiki_rescrape	wiki_rescrape
+A young snail. It looks lost.	一只小蜗牛。它看起来迷路了。	examine	wiki_rescrape	wiki_rescrape
+Dead as a doornail.	死透了。	examine	wiki_rescrape	wiki_rescrape
+A chip off the old block.	跟他老子一个模子刻出来的。	examine	wiki_rescrape	wiki_rescrape
+The pot is full of perfect cabbage stew.	罐子里装满了完美的卷心菜炖菜。	examine	wiki_rescrape	wiki_rescrape
+Clearly forgot his own spade.	显然忘了带自己的铲子。	examine	wiki_rescrape	wiki_rescrape
+For your graceful and toasty feet.	为你优雅又暖烘烘的双脚准备。	examine	wiki_rescrape	wiki_rescrape
+Overkilled.	过度击杀了。	examine	wiki_rescrape	wiki_rescrape
+Eats his food in diagonal lines across his plate, whilst contemplating the divinity of its deliciousness.	吃饭时在盘子上沿对角线进食，同时沉思其美味的神圣性。	examine	wiki_rescrape	wiki_rescrape
+It's a burnt-out fire pit.	这是一个烧尽的火坑。	examine	wiki_rescrape	wiki_rescrape
+Arctic pine shaped into an image of the hero V.	北极松雕刻成英雄V的形象。	examine	wiki_rescrape	wiki_rescrape
+I no longer have to wonder.	我不必再猜测了。	examine	wiki_rescrape	wiki_rescrape
+A sign of your grace in the frigid north.	你在严寒北方优雅的象征。	examine	wiki_rescrape	wiki_rescrape
+Less adventurous than Olaf or Volf.	不如奥拉夫或沃尔夫爱冒险。	examine	wiki_rescrape	wiki_rescrape
+Fresh enough to be soggy.	新鲜到湿透了。	examine	wiki_rescrape	wiki_rescrape
+Surveying the rocks.	正在勘测岩石。	examine	wiki_rescrape	wiki_rescrape
+Also known as a cloud of very, very, very, ouch, ouch, ouch.	也被称为一团非常、非常、非常、哎哟、哎哟、哎哟。	examine	wiki_rescrape	wiki_rescrape
+An outlaw with a bow who has failed to blend in.	一个持弓却未能融入人群的亡命徒。	examine	wiki_rescrape	wiki_rescrape
+Some sort of shadowy entity.	某种暗影实体。	examine	wiki_rescrape	wiki_rescrape
+A record of times achieved navigating the Prison of RÃ¦un.	在 Ræun 监狱中取得的时间记录。	examine	wiki_rescrape	wiki_rescrape
+Oh no! Someone is missing a hand!	哦不！有人少了一只手！	examine	wiki_rescrape	wiki_rescrape
+Melting ice, better be careful...	融化的冰，最好小心点……	examine	wiki_rescrape	wiki_rescrape
+Fremennik sails.	费明尼克帆。	examine	wiki_rescrape	wiki_rescrape
+She seems upset.	她似乎很难过。	examine	wiki_rescrape	wiki_rescrape
+The final lock to bind her.	束缚她的最后一道锁。	examine	wiki_rescrape	wiki_rescrape
+Tenderises meat whilst its still alive to make the whole process more efficient.	在肉还活着时将其嫩化，使整个过程更高效。	examine	wiki_rescrape	wiki_rescrape
+A dead body lying on a bed. You could say he's dead tired, but that would be a little insensitive.	一具躺在床上的尸体。你可以说他死得透透的，不过那样说有点不近人情。	examine	wiki_rescrape	wiki_rescrape
+Ghostly sails.	幽灵般的帆。	examine	wiki_rescrape	wiki_rescrape
+Shipwrecked!	遭遇海难！	examine	wiki_rescrape	wiki_rescrape
+Don't slip!	别滑倒！	examine	wiki_rescrape	wiki_rescrape
+There's some interesting items on here.	这上面有些有趣的物品。	examine	wiki_rescrape	wiki_rescrape
+You can probably pass through here.	你大概可以从这里穿过去。	examine	wiki_rescrape	wiki_rescrape
+A man who likes clue scrolls.	一个喜欢线索卷轴的男人。	examine	wiki_rescrape	wiki_rescrape
+I'm sure he died of natural causes. Like a massive shipwreck or something...	我确信他是自然死亡的。比如一场大规模海难之类的……	examine	wiki_rescrape	wiki_rescrape
+An old and tatty wolf pelt.	一张又旧又破的狼皮。	examine	wiki_rescrape	wiki_rescrape
+Whatever happened to its crew?	它的船员究竟遭遇了什么？	examine	wiki_rescrape	wiki_rescrape
+The local blacksmith. He looks a bit fiery.	当地的铁匠。他看起来有点火爆。	examine	wiki_rescrape	wiki_rescrape
+Has a few bones to pick with you.	有几根骨头要跟你算账。	examine	wiki_rescrape	wiki_rescrape
+I can climb over this.	我可以爬过这里。	examine	wiki_rescrape	wiki_rescrape
+I should stretch a fur on the rack before lighting this fire.	在点燃这堆火之前，我应该先把毛皮绷在架子上。	examine	wiki_rescrape	wiki_rescrape
+An expert at smithing.	一位锻造专家。	examine	wiki_rescrape	wiki_rescrape
+He's held firmly in place.	他被牢牢固定在原地。	examine	wiki_rescrape	wiki_rescrape
+It's ready to be lit.	它已经可以点燃了。	examine	wiki_rescrape	wiki_rescrape
+A warrior who has devoted their life to the craft.	一位将一生奉献给这门技艺的战士。	examine	wiki_rescrape	wiki_rescrape
+Gives me crate expectations.	让我对箱子充满期待。	examine	wiki_rescrape	wiki_rescrape
+Oh, how they long for a different story.	哦，它们多么渴望一个不同的故事。	examine	wiki_rescrape	wiki_rescrape
+Out on adventures a bit above his head.	外出冒险有点超出他的能力。	examine	wiki_rescrape	wiki_rescrape
+A big box of smelly, old onions.	一大箱气味难闻的旧洋葱。	examine	wiki_rescrape	wiki_rescrape
+Salty.	咸的。	examine	wiki_rescrape	wiki_rescrape
+Some friendships last beyond a lifetime.	有些友谊能超越一生。	examine	wiki_rescrape	wiki_rescrape
+These can be taken to Deadman Nigel in Varrock.	这些可以交给维洛克城的亡命者奈杰尔。	examine	wiki_rescrape	wiki_rescrape
+Chains of RÃ¦un trying to bind a soul.	Ræun的锁链正试图束缚一个灵魂。	examine	wiki_rescrape	wiki_rescrape
+Bee prepared.	做好准备。	examine	wiki_rescrape	wiki_rescrape
+A dying man's last words.	一个垂死之人的遗言。	examine	wiki_rescrape	wiki_rescrape
+An abomination of flesh and eyes.	一个由血肉和眼睛组成的憎恶怪。	examine	wiki_rescrape	wiki_rescrape
+Looks like it could be hollowed out easily.	看起来很容易就能挖空。	examine	wiki_rescrape	wiki_rescrape
+An echo of RÃ¦un's power now sealed with a binding stake.	Ræun力量的回响，现已被束缚木桩封印。	examine	wiki_rescrape	wiki_rescrape
+An ornament kit which can be used to redesign a piece of graceful clothing.	一个可用于重新设计一件优雅服饰的装饰品套装。	examine	wiki_rescrape	wiki_rescrape
+Fremenniks. Not axe resistant.	费明尼克人。不抗斧。	examine	wiki_rescrape	wiki_rescrape
+An outlaw with a staff who is trying to blend in.	一个手持法杖、试图混入人群的亡命徒。	examine	wiki_rescrape	wiki_rescrape
+To be applied to arctic pine stakes.	用于北极松木桩。	examine	wiki_rescrape	wiki_rescrape
+A desk with some questionable things on it.	一张放着些可疑物品的书桌。	examine	wiki_rescrape	wiki_rescrape
+I can see myself, and more!	我能看见我自己，还有更多！	examine	wiki_rescrape	wiki_rescrape
+He's always happy to provide useful information.	他总是乐于提供有用的信息。	examine	wiki_rescrape	wiki_rescrape
+A comfy looking big bed.	一张看起来很舒适的大床。	examine	wiki_rescrape	wiki_rescrape
+An ancient magical device.	一个古老的魔法装置。	examine	wiki_rescrape	wiki_rescrape
+She doesn't seem so upset now.	她现在看起来没那么难过了。	examine	wiki_rescrape	wiki_rescrape
+A dead body hanging on an armour stand. Given the body is armoured, the stand is technically still serving its purpose.	一具挂在装备架上的尸体。鉴于尸体穿着盔甲，这个架子严格来说仍在发挥它的作用。	examine	wiki_rescrape	wiki_rescrape
+Looks like it's reached the end of the road.	看来它已经走到路的尽头了。	examine	wiki_rescrape	wiki_rescrape
+This should lead me underground.	这应该能带我进入地下。	examine	wiki_rescrape	wiki_rescrape
+A local forester.	一名当地护林员。	examine	wiki_rescrape	wiki_rescrape
+An odd-looking tree.	一棵样子奇怪的树。	examine	wiki_rescrape	wiki_rescrape
+A censer in the colours of an ancient god.	一个带有远古神明色彩的香炉。	examine	wiki_rescrape	wiki_rescrape
+A dead body lying on a table. Not the most ideal place for a dead body, but then again, where is?	一具躺在桌子上的尸体。对尸体来说不是最理想的地方，不过话说回来，哪里才是呢？	examine	wiki_rescrape	wiki_rescrape
+Something has broken free.	有东西挣脱了。	examine	wiki_rescrape	wiki_rescrape
+Won't be useful for smithing anything apart from bronze.	除了青铜之外，锻造任何东西都用不上。	examine	wiki_rescrape	wiki_rescrape
+Was the Odd Old Man carrying that on his back?!	怪异的老人一直把那东西背在背上？！	examine	wiki_rescrape	wiki_rescrape
+This is supposed to be where bees live.	这里应该是蜜蜂居住的地方。	examine	wiki_rescrape	wiki_rescrape
+A slimy ship mast.	一根黏滑的船桅杆。	examine	wiki_rescrape	wiki_rescrape
+I can probably walk across this without falling.	我大概能走过去而不掉下来。	examine	wiki_rescrape	wiki_rescrape
+Taken out by the tides.	被潮水卷走了。	examine	wiki_rescrape	wiki_rescrape
+I can't believe the Odd Old Man was carrying that on his back!	真不敢相信怪异的老人竟然把那东西背在背上！	examine	wiki_rescrape	wiki_rescrape
+Freed from the chains of RÃ¦un, now fighting on your side.	从蕾恩的锁链中解脱，如今为你而战。	examine	wiki_rescrape	wiki_rescrape
+Looks a bit rickety but walkable.	看起来有点摇摇晃晃，但能走过去。	examine	wiki_rescrape	wiki_rescrape
+The pot is full of water.	罐子里装满了水。	examine	wiki_rescrape	wiki_rescrape
+This doesnt look very sturdy.	这看起来不太结实。	examine	wiki_rescrape	wiki_rescrape
+It's a bit messy.	有点乱。	examine	wiki_rescrape	wiki_rescrape
+Yep, that's a wall...	没错，那是一堵墙……	examine	wiki_rescrape	wiki_rescrape
+Will they ever get off this island?	他们还能离开这座岛吗？	examine	wiki_rescrape	wiki_rescrape
+The trap has been sprung, but has failed to catch anything.	陷阱已被触发，但什么也没抓到。	examine	wiki_rescrape	wiki_rescrape
+A crate of tools.	一箱工具。	examine	wiki_rescrape	wiki_rescrape
+Oddly... slimy.	奇怪地……黏滑。	examine	wiki_rescrape	wiki_rescrape
+An echo of RÃ¦un's power.	蕾恩力量的回响。	examine	wiki_rescrape	wiki_rescrape
+If he could read this he'd be very upset.	要是他能读到这个，一定会非常难过。	examine	wiki_rescrape	wiki_rescrape
+Likes to be in a corner.	喜欢待在角落里。	examine	wiki_rescrape	wiki_rescrape
+If you ever wondered how wine became zamorakian, here is your answer.	如果你曾好奇葡萄酒是如何变成扎莫拉克风格的，答案就在这里。	examine	wiki_rescrape	wiki_rescrape
+It's been left open.	它被敞开着。	examine	wiki_rescrape	wiki_rescrape
+Leading lady.	女主角。	examine	wiki_rescrape	wiki_rescrape
+No pulse, nor any other kind of legume.	没有脉搏，也没有任何其他种类的豆类。	examine	wiki_rescrape	wiki_rescrape
+So, even the skeletons have a command structure.	看来连骷髅都有指挥体系。	examine	wiki_rescrape	wiki_rescrape
+Do not fear the Reaper, or his messenger.	不要畏惧收割者，也不要畏惧他的信使。	examine	wiki_rescrape	wiki_rescrape
+Somewhere for a small animal to hide.	供小动物躲藏的地方。	examine	wiki_rescrape	wiki_rescrape
+Never do it.	永远别这么做。	examine	wiki_rescrape	wiki_rescrape
+Formerly part of a militia, now a member of the Myreque.	曾是民兵的一员，现在是迈雷克的一员。	examine	wiki_rescrape	wiki_rescrape
+Adventurous son of Olaf Hradson.	奥拉夫.赫拉德森爱冒险的儿子。	examine	wiki_rescrape	wiki_rescrape
+Some treasure recovered from a fleet that sailed to Acheron.	从一支驶往阿刻戎的舰队中打捞出的宝藏。	examine	wiki_rescrape	wiki_rescrape
+A note defining the ownership of the treasure.	一份界定宝藏所有权的笔记。	examine	wiki_rescrape	wiki_rescrape
+He looks relaxed.	他看起来很放松。	examine	wiki_rescrape	wiki_rescrape
+Looks like I can jump down this one.	看来我可以从这根桅杆上跳下去。	examine	wiki_rescrape	wiki_rescrape
+Also known as a cloud of ouch.	又名“哎哟云”。	examine	wiki_rescrape	wiki_rescrape
+Backstabbed from a distance.	从远处被背刺。	examine	wiki_rescrape	wiki_rescrape
+A barrel of supplies.	一桶补给品。	examine	wiki_rescrape	wiki_rescrape
+Mending some nets.	在修补一些网。	examine	wiki_rescrape	wiki_rescrape
+The final lock about to bind her.	即将束缚她的最后一道锁。	examine	wiki_rescrape	wiki_rescrape
+Some crates for shipping goods.	一些用来运送货物的板条箱。	examine	wiki_rescrape	wiki_rescrape
+A crate of coiled rope.	一箱盘绕的绳子。	examine	wiki_rescrape	wiki_rescrape
+There's a gap at the top of it.	它顶部有一个缝隙。	examine	wiki_rescrape	wiki_rescrape
+It's spent years at sea.	它在海上度过了许多年。	examine	wiki_rescrape	wiki_rescrape
+Bea believes bees be bringing big bucks.	比娅相信蜜蜂能带来大把钞票。	examine	wiki_rescrape	wiki_rescrape
+A tough-looking gardener.	一个看起来很强悍的园丁。	examine	wiki_rescrape	wiki_rescrape
+Just Joe.	只是乔。	examine	wiki_rescrape	wiki_rescrape
+When bees behave they be hidden in the bee hive.	蜜蜂乖的时候会藏在蜂箱里。	examine	wiki_rescrape	wiki_rescrape
+Also known as a cloud of very ouch.	也被称为一团非常哎哟的云。	examine	wiki_rescrape	wiki_rescrape
+Well, at least he didn't drown.	好吧，至少他没淹死。	examine	wiki_rescrape	wiki_rescrape

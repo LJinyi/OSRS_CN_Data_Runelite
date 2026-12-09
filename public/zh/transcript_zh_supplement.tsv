@@ -1117,7 +1117,7 @@ Catch a Leaping Sturgeon.	捕捉一条跃起的鲟鱼。	ai_baked	ai_cache	deeps
 Catch a Mackerel at Catherby.	在凯瑟比镇捕捉一条鲭鱼。	ai_baked	ai_cache	deepseek_20260704
 Catch a Sabre-toothed Kyatt.	捕捉一只剑齿虎。	ai_baked	ai_cache	deepseek_20260704
 Catch a Snowy knight.	捕捉一只雪白骑士蝶。	ai_baked	ai_cache	deepseek_20260704
-Catch a karambwan.	捕捉一只卡拉姆万蟹。	ai_baked	ai_cache	deepseek_20260704
+Catch a karambwan.	捕捉一只卡拉姆班蟹。	ai_baked	ai_cache	deepseek_20260704
 Catch a swamp lizard.	捕捉一只沼泽蜥蜴。	ai_baked	ai_cache	deepseek_20260704
 Catch an Essence or Eclectic impling in Puro-Puro.	在普罗-普罗捕捉一只精华小精灵或奇特小精灵。	ai_baked	ai_cache	deepseek_20260704
 Catch and cook a Bass in Catherby.	在凯瑟比镇捕捉并烹饪一条鲈鱼。	ai_baked	ai_cache	deepseek_20260704
@@ -1157,7 +1157,7 @@ Complete a lap of the Seers' Village agility course.	完成一圈先知村的敏
 Complete a lap of the Wilderness Agility course.	完成一圈荒野的敏捷训练场。	ai_baked	ai_cache	deepseek_20260704
 Complete a temple trek with a hard companion.	与一名困难难度的同伴完成一次神庙远足。	ai_baked	ai_cache	deepseek_20260704
 Construct a Pyre ship from Magic Logs.	用魔法原木建造一艘火葬船。	ai_baked	ai_cache	deepseek_20260704
-Cook a karambwan thoroughly.	彻底煮熟一条卡拉姆万鱼。	ai_baked	ai_cache	deepseek_20260704
+Cook a karambwan thoroughly.	彻底煮熟一条卡拉姆班鱼。	ai_baked	ai_cache	deepseek_20260704
 Cook a spider on a stick.	烤一只串在棍子上的蜘蛛。	ai_baked	ai_cache	deepseek_20260704
 Cook a thin Snail on the Port Phasmatys range.	在法斯提斯港的炉灶上烹饪一只生瘦蜗牛肉。	ai_baked	ai_cache	deepseek_20260704
 Crack a wall safe within Rogues Den.	撬开盗贼巢穴内的一个墙壁保险箱。	ai_baked	ai_cache	deepseek_20260704
@@ -1856,7 +1856,7 @@ Ava's reward for me is an arrow attracting and creating backpack.	艾娃给我�
 Avan gave me his crest piece in return for a ruby ring and ruby necklace made of high quality 'perfect gold'.	阿凡给了我他的徽章碎片，作为用高品质“纯金”制作的红宝石戒指和红宝石项链的回报。	supplement	ai_reflow	deepseek_20260711
 Avan, Caleb and Jonathon didn't need anything done for them despite my greatest endeavours to help them out.	尽管我竭尽全力想帮忙，阿凡、卡莱布和乔纳森却什么都不需要我为他们做。	supplement	ai_reflow	deepseek_20260711
 Awusah asked me to look around Nardah for clues as to why the town's water source had dried up.	阿乌萨让我去纳尔达赫附近调查镇子水源干涸的原因。	supplement	ai_reflow	deepseek_20260711
-B: Champions' Guild	B: 勇士公会	supplement	ai_reflow	deepseek_20260711
+B: Champions' Guild	B: 冠军公会	supplement	ai_reflow	deepseek_20260711
 Baba Yaga told me to make a potion from Guam leaf, Marrentill leaf and a Suqah Tooth. I can then give this to the Oneiromancer I have given the potion to Oneiromancer to look after for me, she has told me to make a Lunar Staff. This I can do by using a Dramen staff on: the Air Altar then the Fire Altar then the Water Altar then the Earth Altar.	芭芭雅嘎让我用瓜姆叶、马兰蒂尔叶和一只苏卡赫之牙制作药水。之后我能把药水交给解梦者保管，她让我制作一根月之法杖。我只需将德拉门法杖依次注入：风之祭坛、火之祭坛、水之祭坛、地之祭坛即可。	supplement	ai_reflow	deepseek_20260711
 Back at the Myreque Hideout, Flaygian looked over the Old Notes to see if they contained any information about the vampyre weakness. However, the notes turned out to be bait planted by Vanstrom. With an attack potentially imminent, we decided to evacuate immediately.	回到麦尔奎特藏身处，弗莱吉恩翻阅了旧笔记，想从中找到关于吸血鬼弱点的线索。但那些笔记是范斯特罗姆设下的诱饵。迫在眉睫的威胁使我们必须立刻撤离。	supplement	ai_reflow	deepseek_20260711
 Back at the Myreque Hideout, Veliaf declared the Myreque dead and left in defeat. Ivan however, chose to remain in Meiyerditch.	回到密使的藏身处，维利夫宣布密使已死并沮丧离开。然而伊凡选择留在梅耶迪奇。	supplement	ai_reflow	deepseek_20260711
@@ -3577,7 +3577,7 @@ Take some supplies.	拿些补给。	supplement	ai_reflow	deepseek_20260711
 Take the pipe?	要拿管道吗？	supplement	ai_reflow	deepseek_20260711
 Take the scruffy notebook.	拿走那本破旧的笔记本。	supplement	ai_reflow	deepseek_20260711
 Talk in chat:	在聊天中说话：	supplement	ai_reflow	deepseek_20260711
-Tamayu has given me a Karambwan poisoned rune spear and has trained me in combat technique.	塔玛尤给了我一把卡鲁瓦姆毒符文矛，并传授了我战斗技巧。	supplement	ai_reflow	deepseek_20260711
+Tamayu has given me a Karambwan poisoned rune spear and has trained me in combat technique.	塔玛尤给了我一把卡拉姆班毒符文矛，并传授了我战斗技巧。	supplement	ai_reflow	deepseek_20260711
 Tarn's Lair now appears to be filled with terror dogs.	塔恩巢穴现在似乎满是恐怖猎犬。	supplement	ai_reflow	deepseek_20260711
 Task Completed: Peach Conjurer (6 points)	完成任务：召唤桃树 (6 分)	supplement	ai_reflow	deepseek_20260711
 Task Completed: Perfect Shellbane (2 points)	任务完成：完美的破壳者（2分）	supplement	ai_reflow	deepseek_20260711
@@ -3937,7 +3937,7 @@ This was when Viggora found himself fading too, as he became a ghost along with 
 Though it does beg the question... What was this work? All this time we've been fighting Drakan, and now we learn your kind were there as well. Why didn't you help?	但这确实引出一个问题……那项工程究竟是什么？我们一直与德雷坎战斗，而如今才得知你们的存在。为何你们不曾提供援助？	supplement	ai_reflow	deepseek_20260711
 Through the door that the boneguard had been blocking, there was an even larger boneguard! With my experience in prayer, I avoided getting hurt. The boneguard was impressed, and told me he was really a man called Akthanakos trapped against his will. He asked me for help in defeating his rival, Enakhra.	穿过骨卫之前挡着的那扇门，竟然还有一个更大的骨卫！凭借我的祈祷经验，我躲过了伤害。骨卫对此印象深刻，并告诉我他其实是一个叫阿卡那科斯的人，被强行困在这里。他请求我帮忙击败他的对手埃纳赫拉。	supplement	ai_reflow	deepseek_20260711
 Thurgo needed a picture of the sword before he could start work on a replacement. I took him a portrait of it. After bringing Thurgo two iron bars and some blurite ore he made me a fine replica of Sir Vyvin's Sword, which I returned to the Squire for a reward.	瑟尔戈需要剑的图样才能开始制作替代品。我给他带去了一幅剑的画像。在给了他两块铁锭和几块暗影矿石后，他为我打造了一柄精美的维文爵士之剑复制品。我将此剑归还给了侍从并获得了一份奖励。	supplement	ai_reflow	deepseek_20260711
-Tiadeche is willing to sell Karambwan at a low price, and has trained me in fishing technique.	提亚德奇愿意低价出售卡兰布万鱼，并传授了我钓鱼技巧。	supplement	ai_reflow	deepseek_20260711
+Tiadeche is willing to sell Karambwan at a low price, and has trained me in fishing technique.	提亚德奇愿意低价出售卡拉姆班鱼，并传授了我钓鱼技巧。	supplement	ai_reflow	deepseek_20260711
 Time for the THIRD digit.	该输入第三位数字了。	supplement	ai_reflow	deepseek_20260711
 Tinsay has shown me how to properly cook Karambwan, and has trained me in cooking technique. He also said he'd done something to the tribal statue, though he didn't say what.	Tinsay教了我如何正确烹饪Karambwan，并训练了我的烹饪技巧。他还说他对部落雕像动了手脚，但没透露具体做了什么。	supplement	ai_reflow	deepseek_20260711
 To Apsul they did travel,	他们踏上了前往阿普苏尔的旅途。	supplement	ai_reflow	deepseek_20260711
@@ -4368,8 +4368,8 @@ You drink the rank frothy potion. You feel oddly powerful.	你喝下了那瓶臭
 You eat a baked potato with mushroom and onion.	你吃了一个带有蘑菇和洋葱的烤土豆。	supplement	ai_reflow	deepseek_20260711
 You eat part of the chocolate cake.	你吃了一口巧克力蛋糕。	supplement	ai_reflow	deepseek_20260711
 You eat the Araxyte venom sac, It grants you immunity from venom.	你吞噬了阿拉克赛特毒囊，获得了对毒液的免疫。	supplement	ai_reflow	deepseek_20260711
-You eat the Karambwan.	你吃下了卡巴万。	supplement	ai_reflow	deepseek_20260711
-You eat the anglerfish.	你吃了角斗鱼。	supplement	ai_reflow	deepseek_20260711
+You eat the Karambwan.	你吃下了卡拉姆班。	supplement	ai_reflow	deepseek_20260711
+You eat the anglerfish.	你吃了安康鱼。	supplement	ai_reflow	deepseek_20260711
 You eat the banana.	你吃掉了香蕉。	supplement	ai_reflow	deepseek_20260711
 You eat the congealed blood. It tastes better than expected and leaves you feeling fully refreshed.	你吃下了凝固的血块。味道比预想的好，让你感到精神焕发。	supplement	ai_reflow	deepseek_20260711
 You eat the fruit.	你吃下了水果。	supplement	ai_reflow	deepseek_20260711
@@ -5415,7 +5415,7 @@ Chambers of Xeric : Challenge Mode	泽里克圣所：挑战模式	supplement	ai_
 Chaos rune: Really put it down?	混沌符石：真的要放下吗？	supplement	ai_reflow	deepseek_20260711
 Clan Size:	部落规模：	supplement	ai_reflow	deepseek_20260711
 Create some distance for me, <osrscn-name-0>!	给我拉开点距离，<osrscn-name-0>！	supplement	ai_reflow	deepseek_20260711
-Deadman - Permanent	永久死亡模式	supplement	ai_reflow	deepseek_20260711
+Deadman - Permanent	永久一条命模式	supplement	ai_reflow	deepseek_20260711
 Dunstan told me what he needs for the sled.	邓斯坦告诉我他做雪橇需要什么了。	supplement	ai_reflow	deepseek_20260711
 During that meeting, it was decided that we should investigate Baxtorian Falls to see if Baxtorian, the former king of the elves, left anything behind that might tell us more about the Fragment of Seren that Lord Iorwerth spoke of.	那次会议上，我们决定调查巴克斯托里安瀑布，看看精灵前国王巴克斯托里安是否留下了什么，能让我们更多了解伊尔沃斯领主提到的塞伦碎片。	supplement	ai_reflow	deepseek_20260711
 Efaritay shows you some hallowed marks.	埃法里泰向你展示了一些圣印。	supplement	ai_reflow	deepseek_20260711
@@ -6089,7 +6089,7 @@ Sugadinti... We do not like him. He has methods to hurt us... We should rule, no
 Suspicious of Ysgawyn, Baxtorian asked me to track him down to find out what he was up to.	巴克斯托里安对伊斯卡温起了疑心，让我跟踪他，看看他在搞什么鬼。	supplement	ai_reflow_rescue	deepseek_20260711
 Talk to me, BA For GP!	跟我说话，BA For GP！	supplement	ai_reflow_rescue	deepseek_20260711
 The Apothecary said that Unferth is a hypochondriac; Unferth only thinks he is ill.	药剂师说昂弗斯是个疑病症患者；昂弗斯只是觉得自己病了。	supplement	ai_reflow_rescue	deepseek_20260711
-The Champions' Guild Guildmaster told me I had to find three pieces of a map to Crandor, a ship, a captain to take me there and a shield to protect me from the dragon's breath.	勇士公会会长告诉我，我必须找到克兰多尔地图的三块碎片、一艘船、一位能载我去的船长，以及一面能保护我不受龙息伤害的盾。	supplement	ai_reflow_rescue	deepseek_20260711
+The Champions' Guild Guildmaster told me I had to find three pieces of a map to Crandor, a ship, a captain to take me there and a shield to protect me from the dragon's breath.	冠军公会会长告诉我，我必须找到克兰多尔地图的三块碎片、一艘船、一位能载我去的船长，以及一面能保护我不受龙息伤害的盾。	supplement	ai_reflow_rescue	deepseek_20260711
 The Dramen Tree was guarded by a powerful Tree Spirit.	德拉门树由一个强大的树精守护着。	supplement	ai_reflow_rescue	deepseek_20260711
 The Duke of Lumbridge gave me an anti-dragonbreath shield.	仑桥镇公爵给了我一面防龙息盾。	supplement	ai_reflow_rescue	deepseek_20260711
 The Eye of Ayak has been charged with demon tears. It currently has 7,931 charges.	阿亚克的眼已用恶魔之泪充能。目前有7,931次充能。	supplement	ai_reflow_rescue	deepseek_20260711

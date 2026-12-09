@@ -1010,7 +1010,7 @@ You can now use the Prayer Rapid Restore!	你现在可以使用祈祷：快速�
 Members can now wear Proselyte armour and Vestment robe tops & legs!	会员现在可以装备皈依者盔甲和祭司长袍上衣与祭司长袍下装！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
 You can now use the Prayer Rapid Heal!	你现在可以使用祈祷：快速治愈！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
 You can now use the Prayer Protect Item!	你现在可以使用祈祷：保护物品！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
-You can now use the Prayer Hawk Eye!	你现在可以使用祈祷：鹰眼！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
+You can now use the Prayer Hawk Eye!	你现在可以使用祈祷：隼眼！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
 You can now use the Prayer Mystic Lore!	你现在可以使用祈祷：神秘知识！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
 You can now use the Prayer Steel Skin!	你现在可以使用祈祷：钢铁皮肤！	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
 You can now use the Prayer Ultimate Strength and you can enter the Monastery	你现在可以使用祈祷：终极力量，你可以进入修道院	lvl_up_msg	Transcript of Prayer	Transcript of Prayer
@@ -1599,7 +1599,7 @@ You can now build a maximum of 29 rooms.	你现在最多可以建造29个房间�
 You can now build a maximum of 30 rooms.	你现在最多可以建造30个房间。	lvl_up_msg	Transcript of Construction	Transcript of Construction
 You can now build: Crystalline portal nexus Natural pet house	你现在可以建造：水晶传送枢纽、自然宠物屋。	lvl_up_msg	Transcript of Construction	Transcript of Construction
 You can now build a bronze cannon for your boat.	你现在可以为你的船建造一座青铜大炮。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
-You can now dock your boat at Dognose Island.	你现在可以将船停靠在狗鼻岛。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
+You can now dock your boat at Dognose Island.	你现在可以将船停靠在多格诺斯岛。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
 You can now recruit Jobless Jim as a crewmate.	你现在可以招募无业的吉姆作为船员。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
 You can now dock your boat at Musa Point and purchase a Kandarin small boat.	你现在可以将船停靠在穆萨角，并购买一艘坎达林小船。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
 You can now build a range facility on your boat.	你现在可以在你的船上建造一个炉灶设施。	lvl_up_msg	Transcript of Sailing	Transcript of Sailing
@@ -2057,7 +2057,7 @@ Members have unlocked: Common tench.	会员已解锁：普通的丁鲷。	lvl_up
 Members have unlocked: Leaping salmon.	会员已解锁：跃起的鲑鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Mycil fish.	会员已解锁：迈希尔鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Dragon harpoon.	会员已解锁：龙金鱼叉。	lvl_up_msg	wiki_rescrape	wiki_rescrape
-Members have unlocked: Karambwan.	会员已解锁：卡拉姆万。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Karambwan.	会员已解锁：卡拉姆班。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Giant krill shoal, Shimmering shoal, Jumbo squid, Giant krill shoal and Shimmering shoal.	会员已解锁：巨型磷虾群、闪烁的鱼群、巨型鱿鱼、巨型磷虾群和闪烁的鱼群。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Swordfish (barehanded and Leaping sturgeon.	会员已解锁：徒手剑鱼和跃起的鲟鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 Members have unlocked: Crystal harpoon.	会员已解锁：水晶鱼叉。	lvl_up_msg	wiki_rescrape	wiki_rescrape
@@ -2597,3 +2597,185 @@ You have unlocked: Jittery Jim - Port Khazard, Maximum crewmates: 3, Fathom ston
 You have unlocked: Cotton trawling net and Maximum port task: 5.	你已解锁：棉拖网和最大港口任务：5。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked: Jolly Jim - Brimhaven, Maximum crewmates: 4 and Rune keel.	你已解锁：快乐的吉姆 - 布尔哈文镇、最大船员数：4和符文龙骨。	lvl_up_msg	wiki_rescrape	wiki_rescrape
 You have unlocked Spotter Virginia - Ruins of Unkah.	你已解锁瞭望员弗吉尼亚 - 昂卡遗址。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Meat pie: Restore 11 Hitpoints	肉派：恢复11点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Crab meat: Restores 10 Hitpoints	会员：蟹肉：恢复10点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Ironwood hull and Brittle Isle.	你已解锁：铁木船体和脆裂岛。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Monkfish: Restores 16 Hitpoints	会员：僧侣鱼：恢复16点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Lobster: Restores 12 Hitpoints	龙虾：恢复12点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Rune helm, Merchant shipwrecks and Grimstone.	你已解锁：符文头盔、商人沉船和阴森石。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Wild kebbit: Restores 8 Hitpoints	会员：野生凯比特兔：恢复8点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Camphor hull, Tasks from Deepfin Point and Deepfin Point.	你已解锁：樟木船体、深鳍岬的任务和深鳍岬。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Brine rats.	你已解锁：盐水鼠。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Salvaging station, Chinchompa Island and Cairn Isle.	你已解锁：打捞站、炸弹鼠岛和凯恩岛。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Rune salvaging hook and Waterbirth Island.	你已解锁：符文打捞钩和水诞岛。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Greater teleport focus and Piscatoris.	你已解锁：强效传送核心和皮斯卡托里斯。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Disease stat drain - Drains a stat in regular intervals.	1=会员：疾病属性流失——定期流失一项属性。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Skillcape	1=技能斗篷	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Cotton trawling net and Maximum port tasks: 5.	你已解锁：棉拖网和最大港口任务数：5。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Alternate uncharge - Shows charge is being removed from something. Example: Crocodiles draining the Palm of Resourcefulness in the Tombs of Amascut.	1=会员：替代性充能移除——显示某物的充能正在被移除。例如：阿玛斯库特之墓中的鳄鱼吸取机智之掌。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Disease stat drain - Drains a stat in regular intervals. Can be reduced/cured with a cure disease effect. Example: Zogres in Jiggig.	1=会员：疾病属性流失 - 每隔一段时间流失一项属性。可通过治愈疾病效果减轻/治愈。例如：吉吉格的佐格雷食人魔。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example Shellbane gryphon.	例如破壳狮鹫。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Healing from certain sources. Example: The Blood Moon in Neypotzli.	1=会员：来自特定来源的治疗。例如：内波茨利监狱的血月。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Requires: Level 82 Magic	需要：82级魔法	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cod: Restores 7 Hitpoints	会员：鳕鱼：恢复7点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Can be cured with an anti-poison effect.	可通过抗毒效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Prayer drain - Shows drain to a player's Prayer. Example: Frost Nagua in the Ruins of Tapoyauik.	1=会员：祈祷流失 - 显示玩家祈祷值的流失。例如：塔波亚乌伊克废墟中的冰那伽。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Corrosion damage - Deals damage reduced by armour. May also apply a corrosion status effect, dealing damage in regular intervals.	1=腐蚀伤害 - 造成被护甲减免的伤害。还可能施加腐蚀状态效果，每隔一段时间造成伤害。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Kyatt: Restores 17 Hitpoints	会员：凯亚特：恢复17点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Nightmare Staff (with orb)	1=梦魇法杖（带宝珠）	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Red topaz necklace and Spiked vambraces.	会员已解锁：红托帕石项链和尖刺护腕。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Emerald amulet.	你已解锁：绿宝石护符。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Summer pie: Restores 22 Hitpoints	会员：夏日派：恢复22点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Bleed damage - Hitpoint damage dealt in regular intervals. Some types of bleed are more potent while moving.	1=会员：流血伤害 - 每隔一段时间造成生命值伤害。某些类型的流血在移动时更强烈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Moonlight Potion and Prayer restore potion.	你已解锁：月光药水和祈祷恢复药水。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Cold - Drains warmth.	1=会员：寒冷 - 流失温暖。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Sanity gain - Shows sanity gained form certain sources.	1=会员：理智值获取 - 显示从特定来源获得的理智值。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Hemp trawling net, Tasks from Lunar Isle, Buccaneers' Haven and Lunar Isle.	你已解锁：大麻拖网、来自月亮岛的任务、海盗避风港和月亮岛。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Oak cargo hold and Rimmington.	你已解锁：橡木货舱和里明顿村。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Vibrant shoal.	会员已解锁：鲜艳的鱼群。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Fish pie: Restore 12 Hitpoints	会员：鱼派：恢复12点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Lost Souls in the Whisperer encounter.	示例：低语者遭遇战中的迷失的灵魂。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Nightmare Staff (without orb) Requires: Level 72 Magic	1=梦魇法杖（无宝珠）需要：等级72魔法	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Steel crossbows.	会员已解锁：钢弩。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Sailor Jakob - Catherby and Maximum crewmates: 5.	你已解锁：水手雅各布 - 凯瑟比镇，以及最大船员数：5。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Iron cannon and Barracuda shipwrecks.	你已解锁：铁制大炮和梭鱼沉船。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Most damage hitsplats have a highlighted max hit version.	大多数伤害命中标记都有高亮的最高伤害版本。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Nightmare Staff (with orb) Requires: Level 82 Magic	1=梦魇法杖（带宝珠）需要：等级82魔法	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Larupia: Restores 11 Hitpoints	会员：棘刺狮：恢复11点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Crystal extractor, Mercenary shipwrecks and Ynysdail.	你已解锁：水晶提取器、雇佣兵沉船和伊尼斯代尔。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Anchovies: Restores 1 Hitpoint	凤尾鱼：恢复1点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Craft a crate from camphor logs., Fire battlestaff, Splitbark legs, Splitbark body and Green dragonhide shield.	会员已解锁：用樟木原木制作箱子、火元素战杖、裂皮腿、裂皮甲和绿龙皮盾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Sardine: Restores 3 Hitpoints	沙丁鱼：恢复3点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Void Knight equipment	1=虚空骑士装备	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Roast rabbit: Restores 7 Hitpoints	会员：烤兔子：恢复7点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Tempor Tantrum Barracuda - The Storm Tempor, Tasks from Port Khazard, Task type: Bounty and Port Khazard.	你已解锁：海灵狂怒梭鱼 - 风暴海域、卡扎德港任务，任务类型：赏金和卡扎德港。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Pyre fox: Restores 19 Hitpoints	会员：火葬狐：恢复19点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: The Hueycoatl's tail shield.	示例：休伊科特尔的尾巴盾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Ironwood mast and cotton sails.	你已解锁：铁木桅杆和棉帆。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Garden pie: Restores 12 Hitpoints	会员：蔬菜派：恢复12点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Burning Claws special attack.	示例：燃烧之爪战技。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Venom - A more powerful form of Poison. Can be cured with multiple anti-poison effects or a single anti-venom effect.	1=会员：剧毒 - 一种比毒药更强的形式。可用多种抗毒效果或单一抗毒效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Bosun Zarah - Etceteria, Rune cannon, Ironwood cargo hold, Fremennik shipwrecks and Weiss.	你已解锁：水手长扎拉 - 埃西特利亚岛、符文大炮、铁木货舱、费明尼克沉船和魏斯聚落。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: The Blood Moon in Neypotzli.	示例：内波茨利监狱的血月。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Burn damage - Hitpoint damage dealt in regular intervals. Stacks up to . Example: Burning Claws special attack.	1=会员：灼烧伤害 - 按固定间隔造成的生命值伤害。可叠加至。示例：燃烧之爪战技。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Demoinc Offering, Boost Potion Share and Carrallanger Teleport.	会员已解锁：恶魔祭品、增益药水共享和卡拉兰杰遗址传送术。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Maple bows. Members have unlocked: Adamant cannons, Ava's attractor, Snakeskin shield, Snakeskin armour, Adamant items, Ogre composite bows and Swamp lizard.	你已解锁：枫木弓。会员已解锁：精金大炮、艾娃的吸引器、蛇皮盾、蛇皮盔甲、精金物品、食人魔复合弓和沼泽蜥蜴。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Select a spell on the 'Magic' side-panel to begin casting it.	在“魔法”侧面板上选择一个法术即可开始施放。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Nightmare Staff (without orb)	1=梦魇法杖（无宝珠）	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Emerald bracelet, Spin yak hair into rope and Repair Piscarilius fishing cranes.	会员已解锁：绿宝石手镯、将牦牛毛纺成绳子以及修理皮斯卡里琉斯城钓鱼起重机。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Requires: Level 84 Crafting	需要：84 级制作	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Requires: Level 72 Magic	需要：72 级魔法	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Alternate charge - Shows something is being charged.	1=会员：替代充能 - 显示某物正在充能。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Necklace of Ruture	1=断裂项链	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: The Wardens in the Tombs of Amascut.	例如：阿玛斯库特之墓中的典狱长。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Ballistic attractor, Captain Siad - Desert Mining Camp, Tasks from Port Roberts, Tasks from the Void Knights' Outpost, Port Roberts, Void Knights' Outpost, Sloop and Maximum boats: 3.	你已解锁：弹道吸引器、西亚德船长 - 沙漠采矿营地、罗伯特港任务、虚空骑士前哨站任务、罗伯特港、虚空骑士前哨站、单桅帆船以及最大船只数：3。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Manta Ray: Restores 22 Hitpoints	会员：魔鬼鱼：恢复 22 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cooked karambwan: Restores 18 Hitpoints	会员：熟卡拉姆班鱼：恢复 18 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Chests found in the Prison of Ræun, Sorceress's Garden minigame - Summer, Spice Stall, Scimitar Stall, Magic Stall, Menaphite thugs and Watchmen.	你已解锁：Ræun 监狱中发现的宝箱、女巫的花园小游戏 - 夏季、香料摊位、弯刀摊位、魔法摊位、梅纳菲特暴徒和守夜人。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Shield damage - Shows damage to a boss' shield or that a player was protected from an attack. Example: The Hueycoatl's tail shield.	1=会员：盾牌伤害 - 显示对首领盾牌的伤害，或玩家受到攻击保护。例如：休伊科特尔的尾巴护盾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Super attack potion.	你已解锁：超级攻击药水。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cooked fishcake: Restores 11 Hitpoints	会员：熟鱼饼：恢复 11 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Zalcano's armour.	例如：扎尔卡诺的盔甲。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Graahk: Restores 14 Hitpoints	会员：格拉克：恢复 14 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Regular damage variant shown when you deal your maximum damage.	1=普通伤害变体，在你造成最大伤害时显示。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Uncharge - Shows charge is being removed from something. Example: Totems in The Nightmare of Ashihama encounter.	1=会员：卸能 - 表示某物正在失去充能。例如：阿什哈马梦魇遭遇战中的图腾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Barb-tailed kebbit: Restores 12 Hitpoints	会员：钩尾凯比特兔：恢复12点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Can be reduced/cured with a cure disease effect.	可通过治愈疾病效果减轻/治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Examples: Corruption spells and the Phantom Muspah encounter.	例如：腐化法术和幻影穆斯帕遭遇战。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Necklace of Ruture Requires: Level 84 Crafting	1=断裂项链 需要：84级制作	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Poison - Hitpoint damage dealt in regular interals, decrasing in potency over time. Can be cured with an anti-poison effect.	1=毒药 - 按固定间隔造成生命值伤害，效力随时间递减。可通过抗毒效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Teak hull.	你已解锁：柚木船体。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Eternal brazier and Maximum boats: 4.	你已解锁：永恒火盆和最大船只数：4。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Mackerel: Restores 6 Hitpoints	会员：鲭鱼：恢复6点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Ugthanki kebab: Restores 19 Hitpoints	会员：乌格坦基骆驼烤肉：恢复19点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Bleed damage - Hitpoint damage dealt in regular intervals. Some types of bleed are more potent while moving. Can be cured with an anti-bleed effect. Example: Custodian Stalkers.	1=会员：流血伤害 - 按固定间隔造成生命值伤害。某些类型的流血在移动时效力更强。可通过抗流血效果治愈。例如：卡斯托迪亚潜行者。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Mushroom Potato: Restores 20 Hitpoints	会员：蘑菇土豆：恢复20点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Tasks from Rellekka, Rellekka and Wyrmscraig.	你已解锁：来自雷勒卡城的任务、雷勒卡城和蛇龙崖。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Armour damage - Shows damage to a boss' armour.	1=会员：盔甲损伤 - 显示首领盔甲受到的损伤。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Diamond ring and Cut diamond. Members have unlocked: Yak-hide leg armour.	你已解锁：钻石戒指和切割钻石。会员已解锁：牦牛皮腿甲。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Witchaven.	你已解锁：女巫港。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cave Eel: Restores 7-11 Hitpoints	会员：洞穴鳗：恢复7-11点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Prayer drain - Shows drain to a player's Prayer.	1=会员：祈祷值流失 - 显示玩家祈祷值的流失。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Energy potion.	你已解锁：能量药水。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Uncharge - Shows charge is being removed from something.	1=会员：卸能 - 显示某物正在被移除能量。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Disease damage - If the stat being drained by an active Disease reaches 1, you start taking Hitpoint damge instead. Can be reduced/cured with a cure disease effect.	1=会员：疾病伤害 - 如果正在被活跃疾病流失的属性降至1，你将开始受到生命值伤害。可通过治愈疾病效果减轻/治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Spotter Virginia - Ruins of Unkah.	你已解锁：瞭望员弗吉尼亚 - 昂卡遗址。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Botanical pie: Restores 6 Hitpoints	会员：植物派：恢复6点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Mithril daggers and Mithril.	你已解锁：秘银匕首和秘银。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Admiral pie: Restores 16 Hitpoints	会员：海军派：恢复16点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Charge - Shows something is being charged. Example: Totems in The Nightmare of Ashihama encounter.	1=会员：充能 - 显示某物正在被充能。示例：阿什哈马梦魇遭遇战中的图腾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Mahogany mast and canvas sails.	你已解锁：红木桅杆和帆布帆。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Corruption - Drains Prayer points over time. Examples: Corruption spells and the Phantom Muspah encounter.	1=会员：腐化 - 随时间流逝消耗祈祷值。示例：腐化法术和幻影穆斯帕遭遇战。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Egg Potato: Restores 16 Hitpoints	会员：鸡蛋土豆：恢复16点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Emerald necklace. Members have unlocked: Jade bracelet.	你已解锁：绿宝石项链。会员已解锁：翡翠手镯。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Chilli Potato: Restores 14 Hitpoints	会员：辣椒土豆：恢复14点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Zogres in Jiggig.	示例：吉吉格的佐格雷食人魔。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Tuna Potato: Restores 22 Hitpoints	会员：金枪鱼土豆：恢复22点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Access the God Wars Dungeon via the Strength route, Dragon warhammer, TzHaar-Ket-Om, Upgraded Ancient Spectre and Ancient Sceptre.	会员已解锁：通过力量路线进入神战地牢、龙金战锤、黑曜石战锤、升级版古代幽魂和古代权杖。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Charge - Shows something is being charged.	1=会员：充能 - 表示某物正在充能。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Wind catcher and Large shipwrecks.	你已解锁：捕风器和大沉船。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Lesser Nagua.	你已解锁：小那伽。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Armour damage - Shows damage to a boss' armour. Example: Zalcano's armour.	1=会员：盔甲损伤 - 显示首领盔甲受到的损伤。示例：扎尔卡诺的盔甲。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Anchor.	你已解锁：锚。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Corrupted Seeds in the Whisperer encounter.	示例：低语者遭遇战中的堕落种子。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Regular damage variant shown when you deal your maximum damage. Most damage hitsplats have a highlighted max hit version.	1=普通伤害变体，在你造成最大伤害时显示。大多数伤害命中标记都有高亮的最高伤害版本。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: The Fortis Colosseum Doom modifer.	示例：福蒂斯竞技场的厄运修正。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Crocodiles draining the Palm of Resourcefulness in the Tombs of Amascut.	示例：阿玛斯库特之墓中消耗机智之掌的鳄鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Fathom pearl and Maximum boats: 5.	你已解锁：测深珍珠和最大船只数：5。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Frost Nagua in the Ruins of Tapoyauik.	示例：塔波亚乌伊克废墟中的冰那伽。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Wild pie: Restores 22 Hitpoints	会员：野味派：恢复22点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Select a spell on the 'Magic' side-panel to begin casting it. If a spell is supposed to work on a nearby monster, player or object, you should select the spell, the select the target on which you wish to cast the spell.	在“魔法”侧面板中选择一个法术即可开始施放。如果某个法术应对附近的怪物、玩家或物体生效，你应先选择该法术，再选择你希望施放该法术的目标。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Can be cured with an anti-bleed effect.	可用抗流血效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Alternate uncharge - Shows charge is being removed from something.	1=会员：备用充能移除 - 显示某物正在被移除充能。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Corruption - Drains Prayer points over time.	1=会员：腐化 - 随时间消耗祈祷值。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Poise damage - Shows damage to a boss' poise, usually used to transition a boss to another phase.	1=会员：韧性伤害 - 显示对首领韧性的伤害，通常用于使首领进入下一阶段。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Lava Eel: Restores 11 Hitpoints	会员：熔岩鳗：恢复 11 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Sea Turtle: Restore 21 Hitpoints	会员：海龟：恢复 21 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Custodian Stalkers.	例如：卡斯托迪亚潜行者。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Poise damage - Shows damage to a boss' poise, usually used to transition a boss to another phase. Example: The Wardens in the Tombs of Amascut.	1=会员：韧性伤害 - 显示对首领韧性的伤害，通常用于使首领进入下一阶段。例如：阿玛斯库特之墓中的典狱长。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Potato with cheese: Restores 16 Hitpoints	会员：乳酪土豆：恢复 16 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Gryphons.	你已解锁：狮鹫。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Cold - Drains warmth. Example: The cold in the Wintertodt encounter.	1=会员：寒冷 - 消耗温暖。例如：冬将军遭遇战中的寒冷。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Mithril crossbows.	会员已解锁：秘银弩。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Alternate charge - Shows something is being charged. Example: Kephri's shield restore in the Tombs of Amascut.	1=会员：备用充能 - 显示某物正在被充能。例如：阿玛斯库特之墓中凯弗里的护盾恢复。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Slimy Eel: Restores 6-10 Hitpoints	会员：黏滑鳗：恢复 6-10 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Poison - Hitpoint damage dealt in regular interals, decrasing in potency over time.	1=毒药 - 按固定间隔造成生命值伤害，效力随时间递减。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cooked rabbit: Restores 5 Hitpoints	会员：熟兔子肉：恢复 5 生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Vial.	会员已解锁：小瓶。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Dragon salvaging hook.	你已解锁：龙金打捞钩。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Sunlight antelope: Restores 21 Hitpoints	会员：日光羚羊：恢复21点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Can be cured with multiple anti-poison effects or a single anti-venom effect.	可通过多种抗毒效果或单一抗毒液效果治愈。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Colossal pouch and Medium pouch.	会员已解锁：特大精华袋和中型精华袋。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Sanity drain - Shows sanity lost form certain sources. Example: Lost Souls in the Whisperer encounter.	1=会员：理智流失 - 显示从某些来源损失的理智。例如：低语者遭遇战中的迷失的灵魂。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+If a spell is supposed to work on a nearby monster, player or object, you should select the spell, the select the target on which you wish to cast the spell.	如果某个法术应当作用于附近的怪物、玩家或物体，你应先选中该法术，再选择你希望施放该法术的目标。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Steel salvaging hook.	你已解锁：钢制打捞钩。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Dragon cannon.	你已解锁：龙金大炮。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Void Knight mace	1=虚空骑士钉锤	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Sanity gain - Shows sanity gained form certain sources. Example: Corrupted Seeds in the Whisperer encounter.	1=会员：理智恢复 - 显示从某些来源获得的理智。例如：低语者遭遇战中的堕落种子。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Oak hull, Tasks from Catherby and Catherby.	你已解锁：橡木船体、来自凯瑟比镇的任务以及凯瑟比镇。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Disease damage - If the stat being drained by an active Disease reaches 1, you start taking Hitpoint damge instead.	1=会员：疾病伤害 - 如果正在生效的疾病所流失的属性降至1，你就会开始受到生命值伤害。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Pineapple pizza: Restores 22 Hitpoints	会员：菠萝披萨：恢复22点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Doom - Shows amount of Doom stacks. A certain amount instantly kills the player.	1=会员：厄运 - 显示厄运层数。达到一定层数会立即杀死玩家。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Gale catcher and Drumstick Isle.	你已解锁：狂风收集器和鸡腿岛。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Trims, Flags,Tasks from Brimhaven and Brimhaven.	你已解锁：装饰、旗帜、来自布尔哈文镇的任务和布尔哈文镇。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Healing from certain sources.	1=会员：来自某些来源的治疗。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: The cold in the Wintertodt encounter.	例如：冬将军遭遇战中的寒冷。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Kephri's shield restore in the Tombs of Amascut.	例如：凯弗里在阿玛斯库特之墓中的护盾恢复。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Venom - A more powerful form of Poison.	1=会员：剧毒 - 一种更强力的毒药。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Shark: Restores 20 Hitpoints	会员：鲨鱼：恢复20生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Example: Totems in The Nightmare of Ashihama encounter.	例如：阿希哈玛梦魇遭遇战中的图腾。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Burn damage - Hitpoint damage dealt in regular intervals. Stacks up to .	1=会员：灼烧伤害 - 按固定间隔造成的生命值伤害。最多叠加至 。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Doom - Shows amount of Doom stacks. A certain amount instantly kills the player. Example: The Fortis Colosseum Doom modifer.	1=会员：厄运 - 显示厄运层数。达到一定层数会立即杀死玩家。例如：福蒂斯竞技场的厄运修正。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Craft a birdhouse trap with maple logs, Red topaz amulets and Snakeskin boots.	会员已解锁：用枫木原木制作鸟屋陷阱、托帕石护符和蛇皮靴。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Dark Crab: Restores 22 Hitpoints	会员：黑暗蟹：恢复22生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Sanity drain - Shows sanity lost form certain sources.	1=会员：理智流失 - 显示从某些来源损失的理智。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Halibut shoal.	会员已解锁：大比目鱼群。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Potato with butter: Restores 14 Hitpoints	会员：黄油土豆：恢复14点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Members: Shield damage - Shows damage to a boss' shield or that a player was protected from an attack.	1=会员：护盾伤害 - 显示对首领护盾造成的伤害，或表示玩家受到攻击保护。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Cooked mystery meat: Restores 5 Hitpoints	会员：熟的''神秘''肉块：恢复5点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Snake weed, Rogue's purse, Guam leaf and Attack potion.	你已解锁：蛇草、盗贼草、瓜姆叶和攻击药水。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Toadflax and Defence potion.	你已解锁：亚麻蟾蜍草和防御药水。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+1=Corrosion damage - Deals damage reduced by armour. May also apply a corrosion status effect, dealing damage in regular intervals. Example Shellbane gryphon.	1=腐蚀伤害 - 造成的伤害会被盔甲减免。还可能施加腐蚀状态效果，定期造成伤害。示例：破壳狮鹫。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+You have unlocked: Keg.	你已解锁：酒桶。	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members: Purple sweets: Restores 1-3 Hitpoints	会员：紫色糖果：恢复1-3点生命值	lvl_up_msg	wiki_rescrape	wiki_rescrape
+Members have unlocked: Swordfish (barehanded) and Leaping sturgeon.	会员已解锁：剑鱼（徒手）和跃起的鲟鱼。	lvl_up_msg	wiki_rescrape	wiki_rescrape
