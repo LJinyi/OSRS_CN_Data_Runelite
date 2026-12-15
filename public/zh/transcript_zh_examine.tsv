@@ -9344,7 +9344,7 @@ A cargo crate of fruit destined for Port Khazard.	一箱运往卡扎德港的水
 A cargo crate of gunpowder destined for Port Khazard.	一箱运往卡扎德港的火药。	examine	item	Crate of gunpowder
 A cargo crate of herbs destined for Port Khazard.	一箱运往卡扎德港的草药。	examine	item	Crate of herbs
 A cargo crate of huasca destined for Port Khazard.	一箱运往卡扎德港的死藤。	examine	item	Crate of huasca
-A cargo crate of kyatt teeth destined for Port Khazard.	一箱运往卡扎德港的凯亚特牙齿。	examine	item	Crate of kyatt teeth
+A cargo crate of kyatt teeth destined for Port Khazard.	一箱运往卡扎德港的剑齿虎牙齿。	examine	item	Crate of kyatt teeth
 A cargo crate of planks destined for Port Khazard.	一箱运往卡扎德港的木板。	examine	item	Crate of planks
 A cargo crate of platebodies destined for Port Khazard.	一箱运往卡扎德港的胸甲。	examine	item	Crate of platebodies
 A cargo crate of red coral destined for Port Khazard.	一箱运往卡扎德港的红珊瑚。	examine	item	Crate of red coral
@@ -14878,7 +14878,7 @@ Used to squeeze moisture from the hide.	用于挤干兽皮中的水分。	examin
 Danger!	危险！	examine	object	Danger sign
 This tells you which way is which.	这个告诉你方向。	examine	object	Signpost
 Ye olde Shrimp and Parrot.	古式虾与鹦鹉酒馆。	examine	object	Sign
-The Blue Moon Inn - Licensed to sell intoxicating liquor.	蓝月酒馆——获准销售烈酒。	examine	object	Sign
+The Blue Moon Inn - Licensed to sell intoxicating liquor.	蓝月旅馆——获准销售烈酒。	examine	object	Sign
 The Jolly Boar - Purveyors of fine brews.	快乐野猪酒馆——佳酿供应商。	examine	object	Sign
 The Rusty Anchor - Licensed to sell intoxicating beverages.	生锈铁锚酒馆——获准销售含酒精饮料。	examine	object	Sign
 The Shrimp and Parrot - Licensed to sell dangerous liquids.	虾与鹦鹉酒馆——获准销售危险液体。	examine	object	Sign
@@ -15187,7 +15187,7 @@ The Dancing Donkey Inn.	跳舞驴酒馆。	examine	object	Sign
 The Jolly Boar Inn.	快乐野猪酒馆。	examine	object	Sign
 Varrock Swords.	维洛克城的剑铺。	examine	object	Sign
 Horvik's Smithy.	霍维克的铁匠铺。	examine	object	Sign
-The Blue Moon Inn.	蓝月酒馆。	examine	object	Sign
+The Blue Moon Inn.	蓝月旅馆。	examine	object	Sign
 Bank of Gielinor.	基利诺尔银行。	examine	object	Sign
 Some kind of training facility.	某种训练设施。	examine	object	Sign
 'Aris, fortune-teller. Guaranteed no waiting.'	'阿里斯，占卜师。保证随到随占。''	examine	object	Sign
@@ -23838,7 +23838,7 @@ A display showing the Armour of the Cloud Titan.	一个展示云泰坦盔甲的�
 A display showing a statue built by the Old Ones.	一个展示古老者建造雕像的展柜。	examine	object	Old One Statue
 A display showing the Fang of the Colossal Wyrm.	一个展示巨型蛇龙毒牙的展柜。	examine	object	Fang of the Colossal Wyrm
 A statue of King Maximus. It was he who ordered the construction of the Fortis Colosseum.	一尊马克西穆斯国王的雕像。正是他下令建造了福蒂斯竞技场。	examine	object	Statue of King Maximus
-A statue of the mighty Sun Queen, Zyanyi Arkan.	一尊强大的太阳女王齐安伊.阿坎的雕像。	examine	object	Statue of Queen Zyanyi
+A statue of the mighty Sun Queen, Zyanyi Arkan.	一尊强大的太阳女王齐扬伊.阿坎的雕像。	examine	object	Statue of Queen Zyanyi
 A statue of the glorious Prince of Varlamore, Itzla Arkan.	一尊荣耀的瓦拉莫尔王子伊茨拉.阿坎的雕像。	examine	object	Statue of Prince Itzla
 A statue of the ferocious Fremennik warrior, Freja the Kyatess.	一尊凶猛的费明尼克战士弗雷娅.凯亚特斯的雕像。	examine	object	Statue of Freja
 The statue seems to have been beheaded... How strange.	雕像似乎被斩首了……真奇怪。	examine	object	Statue of Emperor Imafore
@@ -26783,3 +26783,26 @@ Just Joe.	只是乔。	examine	wiki_rescrape	wiki_rescrape
 When bees behave they be hidden in the bee hive.	蜜蜂乖的时候会藏在蜂箱里。	examine	wiki_rescrape	wiki_rescrape
 Also known as a cloud of very ouch.	也被称为一团非常哎哟的云。	examine	wiki_rescrape	wiki_rescrape
 Well, at least he didn't drown.	好吧，至少他没淹死。	examine	wiki_rescrape	wiki_rescrape
+Not to be confused with one of those "strangled" plants.	别和那些“绞杀者”植物搞混了。	examine	wiki_rescrape	wiki_rescrape
+The only creature with a mouth big enough to fit a cannonball into.	唯一嘴巴大到能塞进炮弹的生物。	examine	wiki_rescrape	wiki_rescrape
+Carved into the cave wall is the word "Artio".	洞穴墙壁上刻着“阿提奥”一词。	examine	wiki_rescrape	wiki_rescrape
+Celebrating the 25th Anniversary of RuneScape.	庆祝符文大陆25周年。	examine	wiki_rescrape	wiki_rescrape
+A set containing Demonic Pacts boots (t2), Demonic Pacts trousers (t2), Demonic Pacts top (t2) and Demonic Pacts hood (t2).	一套包含恶魔契约靴子（t2）、恶魔契约裤子（t2）、恶魔契约上衣（t2）和恶魔契约兜帽（t2）的套装。	examine	wiki_rescrape	wiki_rescrape
+A set containing Demonic Pacts boots (t3), Demonic Pacts trousers (t3), Demonic Pacts top (t3) and Demonic Pacts hood (t3).	一套包含恶魔契约靴子（t3）、恶魔契约裤子（t3）、恶魔契约上衣（t3）和恶魔契约兜帽（t3）的套装。	examine	wiki_rescrape	wiki_rescrape
+It looks as hard as a rock. Not very inviting.	它看起来硬得像块岩石。不太吸引人。	examine	wiki_rescrape	wiki_rescrape
+An oak outfit stand displaying a set of Demonic Pacts Relic Hunter (T2)	一个橡木服装架，展示着一套恶魔契约联赛遗物猎人（T2）装备	examine	wiki_rescrape	wiki_rescrape
+Bones and webs are laid out to shape the word "Venenatis".	骨头和蛛网摆成了“维内纳蒂斯”这个词。	examine	wiki_rescrape	wiki_rescrape
+The webs sticking to the entrance weirdly form a word: "Spindel".	粘在入口处的蛛网诡异地组成了一个词：“斯平德尔”。	examine	wiki_rescrape	wiki_rescrape
+From the crevice you can hear a faint whisper. It sounds like "Vet'Ion".	从裂缝中你能听到微弱的低语。听起来像是“维提翁”。	examine	wiki_rescrape	wiki_rescrape
+'Ingredients; Ground Guam and Ground Seaweed.' Well, I have the Seaweed...	'配料；瓜姆叶粉和海藻粉。' 嗯，我有海藻……	examine	wiki_rescrape	wiki_rescrape
+An oak outfit stand displaying a set of Demonic Pacts Relic Hunter (T3)	一个展示着一套恶魔契约联赛遗物猎人（T3）的橡木服装架	examine	wiki_rescrape	wiki_rescrape
+'Ingredients; Ground Guam and Ground Seaweed.'	“原料：瓜姆叶粉和海藻粉。”	examine	wiki_rescrape	wiki_rescrape
+A tome of experience that awards 30,000 XP per chapter.	一本经验之书，每章可获得30,000经验值。	examine	wiki_rescrape	wiki_rescrape
+'Ingredients; Ground Guam and Ground Seaweed.' Well, I have the Guam Leaf...	“配料：瓜姆叶粉和海藻粉。”嗯，我有瓜姆叶……	examine	wiki_rescrape	wiki_rescrape
+A mahogany outfit stand displaying a set of Demonic Pacts Relic Hunter (T3)	一个红木服装架，展示着一套恶魔契约遗物猎人（T3）装备	examine	wiki_rescrape	wiki_rescrape
+Engraved within, it reads "Ranked or not: We stand alone - together".	上面刻着：“无论排名与否：我们独自而立——并肩同行”。	examine	wiki_rescrape	wiki_rescrape
+It reads "Calvar'Ion's resting place".	上面写着“卡尔瓦里昂的安息之地”。	examine	wiki_rescrape	wiki_rescrape
+A mahogany outfit stand displaying a set of Demonic Pacts Relic Hunter (T2)	一个红木服装架，展示着一套恶魔契约遗物猎人（T2）装备	examine	wiki_rescrape	wiki_rescrape
+Blood stains on the wall make out the word "Callisto".	墙上的血迹拼出了“卡利斯托”这个词。	examine	wiki_rescrape	wiki_rescrape
+Engraved within, it reads "We stand alone - together".	内部刻着“我们独自而立——并肩同行”。	examine	wiki_rescrape	wiki_rescrape
+It seems to say "hongorer lure"...	上面似乎写着“hongorer lure”……	examine	wiki_rescrape	wiki_rescrape
